@@ -88,6 +88,7 @@ const errors = [];
 
 const validRoutes = [
   "/",
+  "/aria-coffe/",
   "/privacy/",
   "/apps/subtitle-generator-pro/privacy/",
   "/apps/subtitle-generator-pro/support/",
@@ -101,6 +102,7 @@ for (const route of validRoutes) {
 }
 
 const expectedRedirects = [
+  ["/aria-coffe", "/aria-coffe/"],
   ["/apps/voice-to-text/", "/apps/voice-to-text-converter-pro/"],
   ["/apps/pyinstaller/guides/", "/apps/pyinstaller/"],
 ];

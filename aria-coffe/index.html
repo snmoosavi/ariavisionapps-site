@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <base href="/aria-coffe/">
+  <link rel="canonical" href="https://ariavisionapps.com/aria-coffe/">
+  <meta name="theme-color" content="#F7F3EA">
+  <meta name="description" content="Find your daily ritual at Aria Coffe. Explore specialty coffee, creamy matcha, and golden pastries. Customize your favorites in our demo ordering experience.">
+  <title>Aria Coffe — Your daily ritual</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/dm-serif-text.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#menu">Skip to menu</a>
+  <svg class="icon-definitions" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs>
+    <symbol id="icon-cup" viewBox="0 0 32 32"><path d="M6 11h17v8a8 8 0 0 1-8 8h-1a8 8 0 0 1-8-8zM23 12h2a4 4 0 0 1 0 8h-2M4 29h23M11 3c-3 3 3 3 0 6M18 2c-3 3 3 3 0 6"/></symbol>
+    <symbol id="icon-bag" viewBox="0 0 24 24"><path d="M5 7h14l1 14H4zM8 8V6a4 4 0 0 1 8 0v2"/></symbol>
+    <symbol id="icon-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="icon-minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+    <symbol id="icon-close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+    <symbol id="icon-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></symbol>
+    <symbol id="icon-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 1v3M12 20v3M1 12h3M20 12h3m-4.2-8.8-2 2m-9.6 9.6-2 2m0-13.6 2 2m9.6 9.6 2 2"/></symbol>
+    <symbol id="icon-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+    <symbol id="icon-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 6v6l4 2"/></symbol>
+  </defs></svg>
+  <header class="site-header shell">
+    <a class="brand" href="#" aria-label="Aria Coffe home"><svg class="brand-icon"><use href="#icon-cup"/></svg><span>Aria Coffe<small>COFFEE & GOOD THINGS</small></span></a>
+    <span class="header-note">A little pause. A lovely coffee.</span>
+    <button class="header-order" data-action="cart"><svg class="icon"><use href="#icon-bag"/></svg><span>Your order</span><b id="header-count">0</b></button>
+  </header>
+  <main>
+    <section class="hero shell" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <span class="eyebrow"><svg class="icon"><use href="#icon-sun"/></svg> BARISTA’S PICK</span>
+        <h1 id="hero-title">Pistachio<br>Iced Latte<span class="serif-star" aria-hidden="true">✳</span></h1>
+        <p>Double espresso, pistachio cream,<br class="desktop-break"> and cold milk over ice.</p>
+        <div class="hero-action"><button class="primary" data-product="pistachio-latte">Customize drink <svg class="icon"><use href="#icon-plus"/></svg></button><span class="hero-price">$6.50<small>12 oz</small></span></div>
+        <span class="hero-footnote">Your new favorite little ritual.</span>
+      </div>
+      <div class="hero-photo"><img src="assets/pistachio-latte-1200.webp" srcset="assets/pistachio-latte-480.webp 480w, assets/pistachio-latte-800.webp 800w, assets/pistachio-latte-1200.webp 1200w" sizes="(max-width: 599px) 43vw, (max-width: 1000px) 50vw, 670px" width="1200" height="800" fetchpriority="high" alt="Pistachio iced latte, with espresso curling through creamy milk and glistening ice on a walnut counter."><span class="photo-note">A sip of something special.</span></div>
+    </section>
+    <div class="menu-top shell" id="menu"><div><span class="eyebrow">MADE WITH CARE. ENJOYED YOUR WAY.</span><h2>Find your daily ritual.</h2></div><label class="search"><svg class="icon"><use href="#icon-search"/></svg><input type="search" id="search" placeholder="Find your favorite…" aria-label="Search menu"><button id="clear-search" aria-label="Clear search" hidden><svg class="icon"><use href="#icon-close"/></svg></button></label></div>
+    <nav class="category-nav" aria-label="Menu categories"><div class="shell category-inner" id="categories"></div></nav>
+    <div class="ordering-layout shell">
+      <div class="menu-content"><p id="search-status" class="sr-only" role="status"></p><div id="menu-sections"></div><div id="empty-search" class="empty-search" hidden><svg class="icon"><use href="#icon-search"/></svg><h3>No matching favorites.</h3><p>Try “latte”, “chocolate”, or another ingredient.</p><button class="secondary" data-action="clear-search">See the full menu</button></div></div>
+      <aside class="desktop-ticket" aria-label="Your order"><div id="cart-desktop"></div></aside>
+    </div>
+    <section class="closing-note shell"><svg class="icon"><use href="#icon-sun"/></svg><p>Good coffee. Small moments.<br><span>That’s the Aria way.</span></p></section>
+  </main>
+  <footer class="site-footer shell"><span>Aria Coffe <span class="footer-dot">·</span> Made for your daily ritual.</span><span>Demo menu · Illustrative prices in USD</span></footer>
+  <button id="mobile-cart" class="mobile-cart" data-action="cart" hidden><span class="mobile-count" id="mobile-count">0</span><span>View order</span><strong id="mobile-total">$0.00</strong></button>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <dialog id="customize-dialog" aria-labelledby="customize-title"><div id="customize-content"></div></dialog>
+  <dialog id="cart-dialog" class="cart-dialog" aria-labelledby="mobile-ticket-title"><div id="cart-mobile"></div></dialog>
+  <dialog id="checkout-dialog" class="checkout-dialog" aria-labelledby="checkout-title"><div id="checkout-content"></div></dialog>
+  <dialog id="confirmation-dialog" class="confirmation-dialog" aria-labelledby="confirmation-title"><div id="confirmation-content"></div></dialog>
+  <noscript><div class="noscript">Please enable JavaScript to browse the menu and place a demo order.</div></noscript>
+</body>
+</html>
