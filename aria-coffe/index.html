@@ -11,8 +11,9 @@
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preload" href="assets/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/dm-serif-text.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="styles.css">
-  <script type="module" src="app.js"></script>
+  <script src="theme.js?v=20261125-2"></script>
+  <link rel="stylesheet" href="styles.css?v=20261125-2">
+  <script type="module" src="app.js?v=20261125-2"></script>
 </head>
 <body>
   <a class="skip-link" href="#menu">Skip to menu</a>
@@ -26,30 +27,34 @@
     <symbol id="icon-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 1v3M12 20v3M1 12h3M20 12h3m-4.2-8.8-2 2m-9.6 9.6-2 2m0-13.6 2 2m9.6 9.6 2 2"/></symbol>
     <symbol id="icon-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
     <symbol id="icon-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 6v6l4 2"/></symbol>
+    <symbol id="icon-moon" viewBox="0 0 24 24"><path d="M20.5 14.2A8.8 8.8 0 0 1 9.8 3.5 8.8 8.8 0 1 0 20.5 14.2Z"/></symbol>
+    <symbol id="icon-ice" viewBox="0 0 24 24"><path d="m5 3 14 2-1 16H6ZM5 8h14M9 3l1 5m5-4-1 4M9 12l3-1 1 3-3 1z"/></symbol>
+    <symbol id="icon-leaf" viewBox="0 0 24 24"><path d="M20 3C8 2 3 8 5 15c6 5 15 0 15-12ZM4 21l11-12"/></symbol>
+    <symbol id="icon-pastry" viewBox="0 0 24 24"><path d="m9 5 6 0 2 10-5 3-5-3ZM9 6 4 9l3 6m8-9 5 3-3 6M4 9 2 17l5-2m13-6 2 8-5-2"/></symbol>
   </defs></svg>
   <header class="site-header shell">
     <a class="brand" href="#" aria-label="Aria Coffe home"><svg class="brand-icon"><use href="#icon-cup"/></svg><span>Aria Coffe<small>COFFEE & GOOD THINGS</small></span></a>
-    <span class="header-note">A little pause. A lovely coffee.</span>
-    <button class="header-order" data-action="cart"><svg class="icon"><use href="#icon-bag"/></svg><span>Your order</span><b id="header-count">0</b></button>
+    <nav class="header-nav" aria-label="Main navigation"><a href="#menu">The menu</a><a href="#our-ritual">Our ritual</a></nav>
+    <div class="header-actions"><div class="theme-switch" role="group" aria-label="Color theme"><button type="button" data-theme-choice="light" aria-label="Light mode" aria-pressed="true" title="Light mode"><svg class="icon" aria-hidden="true"><use href="#icon-sun"/></svg><span>Light</span></button><button type="button" data-theme-choice="dark" aria-label="Dark mode" aria-pressed="false" title="Dark mode"><svg class="icon" aria-hidden="true"><use href="#icon-moon"/></svg><span>Dark</span></button></div><button class="header-order" data-action="cart"><svg class="icon" aria-hidden="true"><use href="#icon-bag"/></svg><span>Your order</span><b id="header-count">0</b></button></div>
   </header>
   <main>
     <section class="hero shell" aria-labelledby="hero-title">
       <div class="hero-copy">
-        <span class="eyebrow"><svg class="icon"><use href="#icon-sun"/></svg> BARISTA’S PICK</span>
-        <h1 id="hero-title">Pistachio<br>Iced Latte<span class="serif-star" aria-hidden="true">✳</span></h1>
+        <span class="eyebrow hero-kicker"><svg class="icon" aria-hidden="true"><use href="#icon-sun"/></svg> THE BARISTA’S PICK</span>
+        <h1 id="hero-title">Pistachio<br><em>Iced Latte.</em></h1>
         <p>Double espresso, pistachio cream,<br class="desktop-break"> and cold milk over ice.</p>
         <div class="hero-action"><button class="primary" data-product="pistachio-latte">Customize drink <svg class="icon"><use href="#icon-plus"/></svg></button><span class="hero-price">$6.50<small>12 oz</small></span></div>
-        <span class="hero-footnote">Your new favorite little ritual.</span>
+        <div class="hero-footnote"><span>Nutty & creamy</span><span>Made your way</span></div>
       </div>
-      <div class="hero-photo"><img src="assets/pistachio-latte-1200.webp" srcset="assets/pistachio-latte-480.webp 480w, assets/pistachio-latte-800.webp 800w, assets/pistachio-latte-1200.webp 1200w" sizes="(max-width: 599px) 43vw, (max-width: 1000px) 50vw, 670px" width="1200" height="800" fetchpriority="high" alt="Pistachio iced latte, with espresso curling through creamy milk and glistening ice on a walnut counter."><span class="photo-note">A sip of something special.</span></div>
+      <div class="hero-photo"><img src="assets/pistachio-latte-1200.webp" srcset="assets/pistachio-latte-480.webp 480w, assets/pistachio-latte-800.webp 800w, assets/pistachio-latte-1200.webp 1200w" sizes="(max-width: 599px) 43vw, (max-width: 1000px) 50vw, 670px" width="1200" height="800" fetchpriority="high" alt="Pistachio iced latte, with espresso curling through creamy milk and glistening ice on a walnut counter."><div class="hero-seal" aria-hidden="true"><svg viewBox="0 0 100 100"><defs><path id="seal-circle" d="M50,50m-36,0a36,36 0 1,1 72,0a36,36 0 1,1-72,0"/></defs><text><textPath href="#seal-circle" textLength="222">GOOD COFFEE · LITTLE MOMENTS · </textPath></text></svg><span>✳</span></div><div class="photo-note"><div><span>THE SIGNATURE SIP</span><strong>A little extraordinary.</strong></div><svg class="icon" aria-hidden="true"><use href="#icon-leaf"/></svg></div></div>
     </section>
-    <div class="menu-top shell" id="menu"><div><span class="eyebrow">MADE WITH CARE. ENJOYED YOUR WAY.</span><h2>Find your daily ritual.</h2></div><label class="search"><svg class="icon"><use href="#icon-search"/></svg><input type="search" id="search" placeholder="Find your favorite…" aria-label="Search menu"><button id="clear-search" aria-label="Clear search" hidden><svg class="icon"><use href="#icon-close"/></svg></button></label></div>
+    <div class="menu-top shell" id="menu"><div><span class="eyebrow">A CUP. A TREAT. A MOMENT FOR YOU.</span><h2>Find your <em>daily ritual.</em></h2></div><label class="search"><svg class="icon" aria-hidden="true"><use href="#icon-search"/></svg><input type="search" id="search" placeholder="Find your favorite…" aria-label="Search menu"><button id="clear-search" aria-label="Clear search" hidden><svg class="icon"><use href="#icon-close"/></svg></button></label></div>
     <nav class="category-nav" aria-label="Menu categories"><div class="shell category-inner" id="categories"></div></nav>
     <div class="ordering-layout shell">
       <div class="menu-content"><p id="search-status" class="sr-only" role="status"></p><div id="menu-sections"></div><div id="empty-search" class="empty-search" hidden><svg class="icon"><use href="#icon-search"/></svg><h3>No matching favorites.</h3><p>Try “latte”, “chocolate”, or another ingredient.</p><button class="secondary" data-action="clear-search">See the full menu</button></div></div>
       <aside class="desktop-ticket" aria-label="Your order"><div id="cart-desktop"></div></aside>
     </div>
-    <section class="closing-note shell"><svg class="icon"><use href="#icon-sun"/></svg><p>Good coffee. Small moments.<br><span>That’s the Aria way.</span></p></section>
+    <section class="closing-note shell" id="our-ritual" aria-labelledby="ritual-title"><div class="closing-copy"><span class="eyebrow">THE ARIA WAY</span><h2 id="ritual-title">Good coffee.<br><em>Even better moments.</em></h2><p>Pick your favorite. Make it yours.<br>Take a little moment for yourself.</p><a class="secondary" href="#menu">Find your favorite <svg class="icon" aria-hidden="true"><use href="#icon-cup"/></svg></a></div><div class="ritual-art" aria-hidden="true"><span class="ritual-ring"></span><svg class="icon"><use href="#icon-cup"/></svg><span class="ritual-star">✳</span><span class="ritual-caption">SLOW DOWN. SIP SOMETHING GOOD.</span></div></section>
   </main>
   <footer class="site-footer shell"><span>Aria Coffe <span class="footer-dot">·</span> Made for your daily ritual.</span><span>Demo menu · Illustrative prices in USD</span></footer>
   <button id="mobile-cart" class="mobile-cart" data-action="cart" hidden><span class="mobile-count" id="mobile-count">0</span><span>View order</span><strong id="mobile-total">$0.00</strong></button>

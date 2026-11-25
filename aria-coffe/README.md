@@ -27,8 +27,18 @@ Checkout is explicitly **Place demo order**. No payment is collected, no order i
 
 Eight original generated photographs are included in `assets/`, each in 240, 480, 800, and 1200 pixel WebP variants. Total WebP size is approximately 1.70 MB. DM Sans and DM Serif Text are hosted locally with their font licenses. `IMAGE-PROMPTS.md` records the photography prompts.
 
+The italic DM Serif Text font is a Latin WOFF subset of the official [Google Fonts source](https://github.com/google/fonts/blob/main/ofl/dmseriftext/DMSerifText-Italic.ttf), covered by the included DM Serif Text OFL license.
+
+## Appearance and motion
+
+`styles.css` defines warm ivory and deep espresso themes through shared color tokens. `theme.js` applies the saved choice before the stylesheet loads, follows the device preference on first visit, and keeps open tabs in sync. If storage is blocked, the theme still works for the current session.
+
+The redesign includes an editorial featured drink, image cards, a sliding category indicator, restrained image and button hover effects, scroll entrances, animated dialogs, and a receipt confirmation. All transitions and animations are disabled when the device requests reduced motion. Mobile uses compact menu rows and a bottom sheet; desktop keeps the order ticket beside the menu.
+
 ## Validation
 
 From this folder, run `npm test` for seven cart/pricing tests. From the repository root, run `node scripts/route-audit.mjs` for the existing route checks, including the café page and redirect.
 
 The original ordering experience was checked at 360 × 640, 360 × 800, 768 × 1024, and 1440 × 1000 in Chromium. Extra-shot pricing, size/milk selection, quantity changes, search, pastries, cart persistence, and demo checkout were exercised. All 32 image files decoded correctly. Testing used viewport emulation on Windows, not physical mobile devices or every browser.
+
+The theme redesign was reviewed in light and dark modes at 360, 768, and 1440 pixels. Browser checks covered saved theme/cart restoration, empty search recovery through category navigation, one-tap pastries, extra-shot and oat-milk pricing, quantity changes, required-name validation, and completed demo orders in both themes. At 360 × 640, the category bar and beginning of the first menu card fit on the first screen; the final menu item remains accessible above the mobile cart bar.
