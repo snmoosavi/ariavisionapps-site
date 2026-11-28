@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="de" dir="ltr" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <base href="/aria-food/">
+  <title>Aria Food — Großer Geschmack. Dein Moment.</title>
+  <meta name="description" content="Entdecke Aria Food: 32 Streetfood-Favoriten, individuelle Extras und ein komplettes Demo-Bestellerlebnis. Auf Deutsch und Englisch.">
+  <meta name="theme-color" content="#f8f7f3">
+  <meta property="og:title" content="Aria Food — Großer Geschmack. Dein Moment.">
+  <meta property="og:description" content="Burger, Pizza und richtig gute Food-Momente. Entdecke die interaktive Restaurant-Demo von Aria Vision.">
+  <meta property="og:image" content="https://ariavisionapps.com/aria-food/assets/smash-burger-1200.webp">
+  <meta property="og:url" content="https://ariavisionapps.com/aria-food/">
+  <meta property="og:type" content="website">
+  <link rel="canonical" href="https://ariavisionapps.com/aria-food/">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <script src="preferences.js?v=20261128"></script>
+  <link rel="stylesheet" href="styles.css?v=20261128">
+  <script type="module" src="app.js?v=20261128"></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#menu" data-i18n="skip">Zur Speisekarte</a>
+  <svg class="icon-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs>
+    <symbol id="i-burger" viewBox="0 0 24 24"><path d="M3 10a9 9 0 0 1 18 0ZM3 17h18v1a3 3 0 0 1-3 3H6a3 3 0 0 1-3-3ZM2 13l4 2 4-2 4 2 4-2 4 2M8 6h.1M12 4h.1M16 6h.1"/></symbol>
+    <symbol id="i-pizza" viewBox="0 0 24 24"><path d="m3 21 6-18a22 22 0 0 1 12 12ZM8 6a20 20 0 0 1 10 10"/><circle cx="9" cy="12" r="1"/><circle cx="12" cy="16" r="1"/></symbol>
+    <symbol id="i-chicken" viewBox="0 0 24 24"><path d="m12 15-5 5a2.5 2.5 0 0 1-4-3 2.5 2.5 0 0 1 3-4l4-4c-1-3 0-6 3-7s6 1 7 4-1 7-4 8z"/></symbol>
+    <symbol id="i-wrap" viewBox="0 0 24 24"><path d="m5 9 5 13h4l5-13M5 9l7 7 7-7M5 9C2 5 7 1 10 4c2-4 6-2 6 1 4-1 6 3 3 4M8 6l2 2m5-1-2 3"/></symbol>
+    <symbol id="i-fries" viewBox="0 0 24 24"><path d="m4 10 2 12h12l2-12M5 10V3h4v7m1 0V1h4v9m1 0V4h4v6M4 10c5 3 11 3 16 0M10 16h4"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M20 3C8 2 3 8 5 15c6 5 15 0 15-12ZM4 21l11-12"/></symbol>
+    <symbol id="i-dessert" viewBox="0 0 24 24"><path d="M3 11h18v10H3zM3 15c3-4 5 4 9 0s6 4 9 0M5 11V8h14v3M12 8V5M12 5c-3-1-2-3 0-4 2 2 3 3 0 4"/></symbol>
+    <symbol id="i-drink" viewBox="0 0 24 24"><path d="m5 7 2 15h10l2-15ZM4 7h16M12 13l3-11h5M8 12h8"/></symbol>
+    <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></symbol>
+    <symbol id="i-bag" viewBox="0 0 24 24"><path d="M5 7h14l1 14H4zM8 8V6a4 4 0 0 1 8 0v2"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24"><path d="M20.7 4.7a5.5 5.5 0 0 0-7.8 0L12 6l-.9-1.3a5.5 5.5 0 0 0-7.8 7.8L12 21l8.7-8.5a5.5 5.5 0 0 0 0-7.8Z"/></symbol>
+    <symbol id="i-fire" viewBox="0 0 24 24"><path d="M13 2c1 7-6 6-4 12 1-3 3-3 4-5 6 5 7 9 3 12-5 4-13-1-11-7 1-4 6-5 8-12Z"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 6v6l4 2"/></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24"><path d="m12 2 2.5 7.5L22 12l-7.5 2.5L12 22l-2.5-7.5L2 12l7.5-2.5Z"/></symbol>
+    <symbol id="i-palette" viewBox="0 0 24 24"><path d="M12 3a9 9 0 0 0 0 18h1a2 2 0 0 0 2-2c0-1-2-2-1-3 1-2 7 1 7-5a9 9 0 0 0-9-8Z"/><circle cx="7" cy="11" r=".8"/><circle cx="10" cy="7" r=".8"/><circle cx="15" cy="7" r=".8"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M19 9c0 6-7 13-7 13S5 15 5 9a7 7 0 0 1 14 0Z"/><circle cx="12" cy="9" r="2"/></symbol>
+    <symbol id="i-bike" viewBox="0 0 24 24"><circle cx="5" cy="17" r="4"/><circle cx="19" cy="17" r="4"/><path d="m5 17 4-8 5 8H5m9-12h3l2 12M9 9h9M7 6h4"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m7 10 5 5 5-5"/></symbol>
+  </defs></svg>
+  <header class="site-header shell">
+    <a class="brand" href="#top" aria-label="Aria Food"><span class="brand-symbol"><svg class="icon"><use href="#i-burger"/></svg></span><span>aria<span class="brand-dot">.</span>food<small data-i18n="tagline">GUT ESSEN. GUT DRAUF.</small></span></a>
+    <nav class="header-nav"><a href="#menu" data-i18n="menu">Speisekarte</a><a href="#how" data-i18n="how">So funktioniert’s</a><a href="#business" data-i18n="business">Für dein Restaurant</a></nav>
+    <div class="header-actions">
+      <div class="language-switch" role="group" data-i18n-aria="language"><button data-lang="de" aria-pressed="true" lang="de" aria-label="Deutsch">DE</button><button data-lang="en" aria-pressed="false" lang="en" aria-label="English">EN</button></div>
+      <div class="theme-picker"><button class="icon-button" id="theme-toggle" aria-expanded="false" aria-controls="theme-menu" data-i18n-aria="appearance"><svg class="icon"><use href="#i-palette"/></svg></button><div id="theme-menu" class="theme-menu" hidden><p data-i18n="themeLabel">Dein Look. Dein Geschmack.</p><button data-theme-choice="light"><span class="swatch light"></span><span data-i18n="light">Original</span></button><button data-theme-choice="dark"><span class="swatch dark"></span><span data-i18n="dark">Mitternacht</span></button><button data-theme-choice="forest"><span class="swatch forest"></span><span data-i18n="forest">Botanisch</span></button></div></div>
+      <button class="header-cart" data-action="cart"><svg class="icon"><use href="#i-bag"/></svg><span id="header-count">0</span></button>
+    </div>
+  </header>
+  <main>
+    <section class="hero shell" aria-labelledby="hero-title">
+      <div class="hero-copy"><span class="eyebrow"><svg class="icon"><use href="#i-spark"/></svg><span data-i18n="heroKicker">STREETFOOD. MIT CHARAKTER.</span></span><h1 id="hero-title"><span data-i18n="heroLine1">GROSSER</span><span class="accent-text" data-i18n="heroLine2">GESCHMACK.</span><span data-i18n="heroLine3">DEIN MOMENT.</span></h1><p data-i18n="heroDescription">Saftige Burger, knusprige Pizza und alles, worauf du gerade Lust hast. Stell dir deinen Lieblingsmoment zusammen.</p><div class="hero-actions"><a class="button primary" href="#menu"><svg class="icon"><use href="#i-grid"/></svg><span data-i18n="explore">Jetzt entdecken</span></a><button class="text-button" data-product="smash-burger" data-i18n="signature">Signature Burger</button></div><div class="hero-facts"><span><b>32</b><span data-i18n="favoritesCount">32 Favoriten</span></span><span><b>8</b><span data-i18n="categoriesCount">8 Kategorien</span></span><span class="hero-fact-last"><svg class="icon"><use href="#i-spark"/></svg><span data-i18n="yourWay">Deine Extras. Deine Wahl.</span></span></div></div>
+      <div class="hero-visual"><div class="hero-photo"><img src="assets/smash-burger-1200.webp" srcset="assets/smash-burger-480.webp 480w, assets/smash-burger-800.webp 800w, assets/smash-burger-1200.webp 1200w" sizes="(max-width: 700px) 90vw, 48vw" width="1200" height="1200" alt="Double Smash Burger mit geschmolzenem Cheddar und knusprigen Rändern" fetchpriority="high" id="hero-image"></div><span class="hero-stamp" aria-hidden="true"><svg class="icon"><use href="#i-spark"/></svg><span data-i18n="heroStamp">EIN RICHTIG GUTER BISS</span></span><button class="hero-product" data-product="smash-burger"><span><small data-i18n="heroPhotoLabel">IM RAMPENLICHT</small><strong data-i18n="heroPhotoName">Der Smash-Klassiker</strong><span id="hero-price"></span></span><span class="round-plus"><svg class="icon"><use href="#i-plus"/></svg></span></button><span class="hero-side-label" aria-hidden="true">ARIA FOOD · FOOD FOR YOUR MOOD</span></div>
+    </section>
+    <div class="flavour-strip" aria-hidden="true"><div>BURGER <span>✳</span> PIZZA <span>✳</span> GOOD FOOD <span>✳</span> GOOD MOOD <span>✳</span> ARIA FOOD <span>✳</span> BURGER <span>✳</span> PIZZA <span>✳</span> GOOD FOOD <span>✳</span> GOOD MOOD</div></div>
+    <section id="menu" class="menu-intro shell"><div><span class="eyebrow" data-i18n="discoverEyebrow">WORAUF HAST DU LUST?</span><h2 data-i18n="discoverTitle">Finde deinen nächsten Lieblingsbiss.</h2></div><label class="search-box"><svg class="icon"><use href="#i-search"/></svg><input id="search" type="search" data-i18n-placeholder="search" data-i18n-aria="searchLabel" placeholder="Essen, Zutaten, Lieblingsgerichte …"><button id="clear-search" class="icon-button" data-i18n-aria="clearSearch" hidden><svg class="icon"><use href="#i-close"/></svg></button></label></section>
+    <nav class="category-nav" data-i18n-aria="categories"><div class="category-list shell" id="categories"></div></nav>
+    <div class="ordering-layout shell">
+      <section class="menu-content" aria-labelledby="result-heading"><div class="filter-toolbar"><div class="diet-filters" id="diet-filters"></div><button class="saved-filter" id="saved-filter" aria-pressed="false"><svg class="icon"><use href="#i-heart"/></svg><span data-i18n="saved">Merkliste</span><span id="saved-count">0</span></button></div><div class="results-toolbar"><h3 id="result-heading" aria-live="polite"></h3><div class="sort-wrap"><label for="sort" class="sr-only" data-i18n="sort">Sortieren</label><select id="sort"><option value="recommended" data-i18n="recommended">Unsere Auswahl</option><option value="low" data-i18n="priceLow">Preis: aufsteigend</option><option value="high" data-i18n="priceHigh">Preis: absteigend</option></select><svg class="icon"><use href="#i-chevron"/></svg></div></div><div id="products" class="product-grid"></div><div id="empty-state" class="empty-state" hidden></div></section>
+      <aside class="desktop-cart" data-i18n-aria="order"><div id="cart-desktop"></div></aside>
+    </div>
+    <section class="combo shell"><div class="combo-photo"><img src="assets/classic-fries-800.webp" srcset="assets/classic-fries-480.webp 480w, assets/classic-fries-800.webp 800w" sizes="(max-width:700px) 90vw, 35vw" loading="lazy" width="800" height="800" alt="Goldene Pommes mit einem Dip" id="combo-image"></div><div class="combo-copy"><span class="eyebrow" data-i18n="comboEyebrow">BESSER ZUSAMMEN</span><h2 data-i18n="comboTitle">Mach deinen Hunger zum Menü.</h2><p data-i18n="comboDescription">Smash-Klassiker, goldene Pommes und frische Zitronenlimonade. Dein Trio für einen richtig guten Moment.</p><div class="combo-action"><button class="button primary" data-action="combo"><svg class="icon"><use href="#i-plus"/></svg><span data-i18n="comboButton">Trio hinzufügen</span></button><strong id="combo-price"></strong></div><small data-i18n="comboFine">Drei Gerichte zum regulären Gesamtpreis. Mit ARIA10 erhältst du 10 % Demo-Rabatt.</small></div><span class="combo-decoration" aria-hidden="true">✳</span></section>
+    <section id="how" class="how-section shell"><span class="eyebrow" data-i18n="stepsEyebrow">SO EINFACH GEHT GUT ESSEN</span><h2 data-i18n="stepsTitle">Dein Hunger hat einen Plan.</h2><div class="steps"><article><span class="step-icon"><svg class="icon"><use href="#i-search"/></svg></span><h3 data-i18n="step1Title">Entdecken.</h3><p data-i18n="step1Text"></p></article><article><span class="step-icon"><svg class="icon"><use href="#i-spark"/></svg></span><h3 data-i18n="step2Title">Deins machen.</h3><p data-i18n="step2Text"></p></article><article><span class="step-icon"><svg class="icon"><use href="#i-bag"/></svg></span><h3 data-i18n="step3Title">Vorfreuen.</h3><p data-i18n="step3Text"></p></article></div></section>
+    <section class="faq-section shell"><h2 data-i18n="faqTitle">Noch eine Frage?</h2><div><details><summary><span data-i18n="faq1"></span><svg class="icon"><use href="#i-plus"/></svg></summary><p data-i18n="faq1Answer"></p></details><details><summary><span data-i18n="faq2"></span><svg class="icon"><use href="#i-plus"/></svg></summary><p data-i18n="faq2Answer"></p></details><details><summary><span data-i18n="faq3"></span><svg class="icon"><use href="#i-plus"/></svg></summary><p data-i18n="faq3Answer"></p></details></div></section>
+    <section id="business" class="business-section shell"><div><span class="eyebrow" data-i18n="businessEyebrow"></span><h2 data-i18n="businessTitle"></h2><p data-i18n="businessText"></p><a class="button business-button" href="https://ariavisionapps.com/#contact" data-i18n="businessCta"></a></div><div class="business-art" aria-hidden="true"><span>aria.food</span><svg><use href="#i-burger"/></svg><small>YOUR BRAND. YOUR RULES.</small></div></section>
+  </main>
+  <footer class="site-footer shell"><a class="footer-brand" href="#top">aria<span>.</span>food</a><div><p data-i18n="footerNote"></p><small data-i18n="footerDemo"></small></div><a href="#top" data-i18n="backTop"></a></footer>
+  <button class="mobile-cart" id="mobile-cart" data-action="cart" hidden><span id="mobile-count"></span><span data-i18n="viewOrder">Bestellung ansehen</span><strong id="mobile-total"></strong><svg class="icon"><use href="#i-bag"/></svg></button>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <dialog id="product-dialog" aria-labelledby="product-title"><div id="product-dialog-content"></div></dialog>
+  <dialog id="cart-dialog" class="cart-dialog" aria-labelledby="mobile-cart-title"><div id="cart-mobile"></div></dialog>
+  <dialog id="checkout-dialog" class="checkout-dialog" aria-labelledby="checkout-title"><div id="checkout-content"></div></dialog>
+  <dialog id="confirmation-dialog" class="confirmation-dialog" aria-labelledby="confirmation-title"><div id="confirmation-content"></div></dialog>
+  <noscript><p class="noscript">Bitte aktiviere JavaScript, um die interaktive Speisekarte zu nutzen. / Please enable JavaScript to use the interactive menu.</p></noscript>
+</body>
+</html>

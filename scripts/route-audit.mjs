@@ -89,6 +89,7 @@ const errors = [];
 const validRoutes = [
   "/",
   "/aria-coffe/",
+  "/aria-food/",
   "/privacy/",
   "/apps/subtitle-generator-pro/privacy/",
   "/apps/subtitle-generator-pro/support/",
@@ -103,6 +104,7 @@ for (const route of validRoutes) {
 
 const expectedRedirects = [
   ["/aria-coffe", "/aria-coffe/"],
+  ["/aria-food", "/aria-food/"],
   ["/apps/voice-to-text/", "/apps/voice-to-text-converter-pro/"],
   ["/apps/pyinstaller/guides/", "/apps/pyinstaller/"],
 ];
@@ -122,6 +124,14 @@ for (const route of ["/apps/not-a-real-app/", "/old-page-that-does-not-exist/", 
 }
 
 assert(await exists(path.join(ROOT, "404.html")), "404.html is missing at project root", errors);
+
+const foodPage = await fs.readFile(path.join(ROOT, "aria-food", "index.html"), "utf8");
+assert(foodPage.includes('<link rel="canonical" href="https://ariavisionapps.com/aria-food/">'),
+  "Aria Food should declare the trailing-slash production canonical URL", errors);
+assert(foodPage.includes('<base href="/aria-food/">'),
+  "Aria Food assets should resolve within /aria-food/", errors);
+assert(sitemapUrls.filter(url => url === `${SITE_URL}/aria-food/`).length === 1,
+  "Aria Food should appear exactly once in sitemap.xml", errors);
 
 if (errors.length) {
   console.error(`Route audit failed with ${errors.length} error(s):`);
