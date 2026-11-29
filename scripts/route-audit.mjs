@@ -91,6 +91,7 @@ const validRoutes = [
   "/aria-coffe/",
   "/aria-food/",
   "/area-food-Lieferando/",
+  "/area-food-Wolt/",
   "/privacy/",
   "/apps/subtitle-generator-pro/privacy/",
   "/apps/subtitle-generator-pro/support/",
@@ -109,6 +110,9 @@ const expectedRedirects = [
   ["/area-food-Lieferando", "/area-food-Lieferando/"],
   ["/area-food-lieferando", "/area-food-Lieferando/"],
   ["/area-food-lieferando/", "/area-food-Lieferando/"],
+  ["/area-food-Wolt", "/area-food-Wolt/"],
+  ["/area-food-wolt", "/area-food-Wolt/"],
+  ["/area-food-wolt/", "/area-food-Wolt/"],
   ["/apps/voice-to-text/", "/apps/voice-to-text-converter-pro/"],
   ["/apps/pyinstaller/guides/", "/apps/pyinstaller/"],
 ];
@@ -150,6 +154,19 @@ assert(marketplaceApp.includes('area-food-Lieferando.') && !marketplaceApp.inclu
   "Marketplace cart and history must use an independent storage namespace", errors);
 assert(marketplacePreferences.includes('area-food-Lieferando.') && !marketplacePreferences.includes('aria-food.'),
   "Marketplace preferences must use an independent storage namespace", errors);
+
+const woltPage = await fs.readFile(path.join(ROOT, "area-food-Wolt", "index.html"), "utf8");
+assert(woltPage.includes('<link rel="canonical" href="https://ariavisionapps.com/area-food-Wolt/">'),
+  "Wolt-inspired edition should declare its own canonical URL", errors);
+assert(woltPage.includes('<base href="/area-food-Wolt/">'),
+  "Wolt-inspired edition assets should resolve in their own directory", errors);
+assert(sitemapUrls.filter(url => url === `${SITE_URL}/area-food-Wolt/`).length === 1,
+  "Wolt-inspired edition should appear exactly once in sitemap.xml", errors);
+for (const filename of ["app.js", "preferences.js"]) {
+  const source = await fs.readFile(path.join(ROOT, "area-food-Wolt", filename), "utf8");
+  assert(source.includes('area-food-Wolt.') && !source.includes('aria-food.') && !source.includes('area-food-Lieferando.'),
+    `Wolt-inspired ${filename} must use a storage namespace separate from both existing food demos`, errors);
+}
 
 if (errors.length) {
   console.error(`Route audit failed with ${errors.length} error(s):`);
