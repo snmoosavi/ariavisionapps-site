@@ -90,6 +90,7 @@ const validRoutes = [
   "/",
   "/aria-coffe/",
   "/aria-food/",
+  "/area-food-Lieferando/",
   "/privacy/",
   "/apps/subtitle-generator-pro/privacy/",
   "/apps/subtitle-generator-pro/support/",
@@ -105,6 +106,9 @@ for (const route of validRoutes) {
 const expectedRedirects = [
   ["/aria-coffe", "/aria-coffe/"],
   ["/aria-food", "/aria-food/"],
+  ["/area-food-Lieferando", "/area-food-Lieferando/"],
+  ["/area-food-lieferando", "/area-food-Lieferando/"],
+  ["/area-food-lieferando/", "/area-food-Lieferando/"],
   ["/apps/voice-to-text/", "/apps/voice-to-text-converter-pro/"],
   ["/apps/pyinstaller/guides/", "/apps/pyinstaller/"],
 ];
@@ -132,6 +136,20 @@ assert(foodPage.includes('<base href="/aria-food/">'),
   "Aria Food assets should resolve within /aria-food/", errors);
 assert(sitemapUrls.filter(url => url === `${SITE_URL}/aria-food/`).length === 1,
   "Aria Food should appear exactly once in sitemap.xml", errors);
+
+const marketplacePage = await fs.readFile(path.join(ROOT, "area-food-Lieferando", "index.html"), "utf8");
+assert(marketplacePage.includes('<link rel="canonical" href="https://ariavisionapps.com/area-food-Lieferando/">'),
+  "Marketplace edition should declare its own canonical URL", errors);
+assert(marketplacePage.includes('<base href="/area-food-Lieferando/">'),
+  "Marketplace edition assets should resolve in their own directory", errors);
+assert(sitemapUrls.filter(url => url === `${SITE_URL}/area-food-Lieferando/`).length === 1,
+  "Marketplace edition should appear exactly once in sitemap.xml", errors);
+const marketplaceApp = await fs.readFile(path.join(ROOT, "area-food-Lieferando", "app.js"), "utf8");
+const marketplacePreferences = await fs.readFile(path.join(ROOT, "area-food-Lieferando", "preferences.js"), "utf8");
+assert(marketplaceApp.includes('area-food-Lieferando.') && !marketplaceApp.includes('aria-food.'),
+  "Marketplace cart and history must use an independent storage namespace", errors);
+assert(marketplacePreferences.includes('area-food-Lieferando.') && !marketplacePreferences.includes('aria-food.'),
+  "Marketplace preferences must use an independent storage namespace", errors);
 
 if (errors.length) {
   console.error(`Route audit failed with ${errors.length} error(s):`);

@@ -1,6 +1,6 @@
 # Aria Food
 
-A bilingual restaurant marketplace demo at **https://ariavisionapps.com/aria-food/**, built to showcase a complete customer ordering journey to prospective clients. The address-first discovery layout, orange-and-white visual direction, restaurant cards, filters, and menu/basket arrangement follow the public Lieferando Germany customer experience, while the identity, fictional venues, copy, recipes, and generated photos belong to Aria Food.
+A bilingual restaurant ordering demo at **https://ariavisionapps.com/aria-food/**, built to showcase an engaging restaurant website to prospective clients.
 
 German is the default language. English is available throughout the menu, options, cart, checkout, validation messages, and confirmation. Both languages use a left-to-right layout. Three themes are available: Original, Midnight, and Botanical.
 
@@ -22,28 +22,20 @@ Open `http://127.0.0.1:4181/aria-food/`.
 The menu contains 32 dishes in eight categories: burgers, pizza, chicken, wraps, sides, plant-based food, desserts, and drinks. Prices are illustrative EUR amounts stored as integer cents. Ingredients, allergens, and calorie estimates describe sample recipes and require restaurant approval before real-world use.
 
 - `menu.js` defines bilingual categories, product copy, prices, image IDs, dietary tags, and customization groups. Single-choice options use a choice ID; multiple-choice options use an array of choice IDs. Default selections match each displayed starting price.
-- `order.js` validates choices, merges identical configurations, and enforces a maximum quantity of 20 per configuration. Stored prices are never trusted. Its original single-menu totals remain covered by regression tests.
-- `market.js` defines eight fictional restaurants, four suggested city areas, venue-specific delivery fees/free thresholds/minimums, and sanitized history. The Aria Food Kitchen venue preserves all 32 original products. Minimums and free-delivery thresholds apply after discount; pickup is free. `ARIA10` gives 10% off; five completed tracking simulations unlock the independent Aria `ARIA20` 20% demo reward.
-- `i18n.js` and `market-i18n.js` own interface translations and interpolation tokens. German and English strings use matching tokens.
+- `order.js` validates choices, merges identical configurations, enforces a maximum quantity of 20 per configuration, and calculates totals from the current menu. Stored prices are never trusted. `ARIA10` applies a 10% demo discount; demo delivery costs EUR 2.90 below EUR 30 after discounts and is free from EUR 30. Pickup is free.
+- `i18n.js` owns interface translations and interpolation tokens. German and English strings use matching tokens.
 - `preferences.js` restores the selected language and theme before the first paint, with German and Original as first-visit defaults.
-- `app.js` connects address selection, restaurant/menu search, filters, sorting, favorites, options, basket ownership, editing, coupons, scheduling, checkout, local reviews/profile/group basket, history, and simulated tracking. It guards basket replacement when changing restaurant or reordering. Dietary restaurant filters require suitable main dishes, not merely drinks.
-- `secondary.js` renders profile, history, receipts, rewards, help, and tracking screens without mutating state.
-- `styles.css` preserves the existing ordering components; `market.css` supplies the marketplace layout, three themes, responsive breakpoints, and restrained motion. Reduced-motion preferences disable animation.
+- `app.js` connects search, categories, dietary filters, sorting, saved favorites, customization, the cart, and demo checkout.
+- `styles.css` contains layout, responsive breakpoints, theme tokens, and restrained motion. Reduced-motion preferences disable decorative animation.
 - `index.html` provides the page structure, metadata, canonical URL, and accessible controls.
 
-Language, theme, favorites, basket, city/postcode, optional display-name profile, local reviews, reward stamps, and the last 20 demo orders use browser local storage. Earned stamps are capped at five and retained when older history is trimmed. Checkout name, street address, email, phone, and notes remain only in page memory and are excluded from persisted history. Group participant names last only for the open session. No order or review is transmitted.
-
-Hash routes (`#home`, `#restaurants`, `#restaurant/aria-kitchen`, `#orders`, `#tracking/AF-…`, `#profile`, `#rewards`, `#help`) support browser back/forward navigation and direct links without server route rewrites.
+Language, theme, saved favorites, and cart state use browser local storage. The checkout form keeps customer name, address, and order notes only in page memory; they are not sent to a restaurant or stored by a backend.
 
 ## Demo checkout
 
 The final action is explicitly **Demo-Bestellung aufgeben** / **Place demo order**. It produces a local demo confirmation. No payment is collected, no real order is submitted, and no food is prepared or delivered. Pickup and delivery choices demonstrate the intended experience.
 
 Before enabling real orders, connect a restaurant-approved ordering and payment backend, validate product IDs, options, prices, fulfillment, and availability on the server, and replace the illustrative menu, recipes, and policies with approved business information.
-
-The city selector does not geocode or confirm serviceability. The map is a labeled schematic, ratings/availability/times are sample data, payment choices collect no payment credentials, the profile is not authentication, reviews are local, and group ordering is a shared basket on one device without invitations. Tracking changes only when the user advances the simulation. This is not the operational Lieferando network: merchant onboarding, real accounts, card processing, refunds, live courier dispatch, cross-device group orders, notifications, geocoding, and real reviews require backend services and business agreements.
-
-Reference pages inspected on 2026-11-29: [Lieferando home](https://www.lieferando.de/), [Berlin restaurant discovery](https://www.lieferando.de/lieferservice/essen/berlin-10115), [restaurant menu](https://www.lieferando.de/speisekarte/sando-street-burger-berlin-gotzskowsky-strasse), and [Food Tracker explanation](https://www.lieferando.de/kundenservice/artikel/was-ist-der-food-tracker). No Lieferando logo, proprietary photography, or restaurant customer data is included.
 
 ## Local assets
 
@@ -54,7 +46,7 @@ Original AI-generated food photography is included locally in `assets/`. Each pr
 No dependency installation is needed. From this directory, run the data, order logic, and localization tests:
 
 ```powershell
-node --test tests/*.test.mjs
+node --test tests/order.test.mjs
 ```
 
 From the repository root, check the existing and new routes:
@@ -75,13 +67,3 @@ The tests cover menu and translation completeness, unique product image IDs, def
 - All 106 public local assets responded with HTTP 200 and matched their file sizes, including 97 WebP variants (6,524,026 bytes total), scripts, CSS, the local font, and favicon.
 
 Photo prompts and generation provenance are recorded in `assets/PHOTO-SOURCES-A.md` and `assets/PHOTO-SOURCES-B.md`.
-
-### Marketplace release checks — 2026-11-29
-
-- 21 automated tests pass, including 10 new tests for restaurant coverage, delivery/minimum calculations, discount eligibility, area validation, and history sanitization. Route audit: 48 valid routes, four redirects, three deliberately invalid routes.
-- Browser checked at 360 × 800, 768 × 1024, and 1440 × 1000 without horizontal page overflow. A fresh browser origin defaults to German, left-to-right, Original theme. All three themes inspected.
-- Verified restaurant search/no-results, open-now and vegan-main filters, map/list switching, mobile filter dismissal, all 32 menu items, customization, extra cheese pricing, quantity changes, item editing, and basket ownership confirmation/keep/switch.
-- Completed German pickup/delivery and English pickup checkouts. Verified name/address errors, delivery minimum blocking, scheduled time, separate preparation/delivery notes, all three demo payment choices, ARIA10, and detailed receipts.
-- Verified tracking completion/cancellation, history/reorder, local profile, group participants, and local reviews. Completed five tracking simulations to unlock ARIA20, reloaded, then verified EUR 10.90 − EUR 2.18 = EUR 8.72.
-- Mobile cart reserves bottom space; the final menu item can be opened while the cart bar is visible. Browser console was free of errors/warnings during tested flows.
-- All 97 local WebP files decoded successfully (6,524,026 bytes). Product images loaded in tested views. No new external photo/font requests or package dependencies were introduced.
