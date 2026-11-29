@@ -1,5 +1,6 @@
+import { marketStrings } from './market-i18n.js';
 export const strings = {
-  skip: ['Zur Speisekarte', 'Skip to menu'],
+  skip: ['Zum Inhalt', 'Skip to content'],
   tagline: ['GUT ESSEN. GUT DRAUF.', 'GOOD FOOD. GOOD MOOD.'],
   menu: ['Speisekarte', 'Menu'], how: ['So funktioniert’s', 'How it works'],
   business: ['Für dein Restaurant', 'For your restaurant'],
@@ -99,6 +100,8 @@ export const strings = {
   storageNote: ['Deine Auswahl funktioniert, kann aber in diesem Browser nicht gespeichert werden.', 'Your selection works, but cannot be saved in this browser.'],
   cartUpdated: ['Deine Bestellung wurde in einem anderen Tab geändert. Bitte prüfe sie erneut.', 'Your order changed in another tab. Please review it again.'],
 };
+
+Object.assign(strings, marketStrings);
 
 export function translate(key, lang = 'de', values = {}) {
   const pair = strings[key];
