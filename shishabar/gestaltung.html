@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#14120f">
+  <title>Bildgestaltung · Black &amp; White</title>
+  <link rel="stylesheet" href="./gestaltung.css">
+  <link rel="stylesheet" href="./fokus.css">
+  <script src="./gestaltung.js" defer></script>
+</head>
+<body>
+  <header class="masthead">
+    <span class="wordmark">Black <i>&amp;</i> White</span>
+    <a href="./">Zur Menükarte <span aria-hidden="true">↗</span></a>
+  </header>
+  <main>
+    <h1>Bildausschnitt wählen</h1>
+    <p class="intro">Bestimme für jedes Bild, welcher Ausschnitt auf der Menükarte zu sehen ist.</p>
+    <p id="load-status" role="status">Die Bilder der Menükarte werden geladen …</p>
+    <noscript><p>Für die Bildgestaltung bitte JavaScript aktivieren.</p></noscript>
+    <div id="editor" class="editor" hidden>
+      <figure>
+        <div class="frame"><img id="preview" alt=""></div>
+        <figcaption><span id="preview-name"></span><span>Vorschau · 4 : 3</span></figcaption>
+      </figure>
+      <div class="controls">
+        <label for="entry">Menüeintrag</label>
+        <select id="entry"></select>
+        <fieldset>
+          <legend>Bildposition</legend>
+          <label for="horizontal">Horizontal <span id="horizontal-value" aria-hidden="true"></span></label>
+          <input type="range" id="horizontal" min="0" max="100" step="1" value="50">
+          <label for="vertical">Vertikal <span id="vertical-value" aria-hidden="true"></span></label>
+          <input type="range" id="vertical" min="0" max="100" step="1" value="50">
+          <p>Die Regler verschieben das Bild dort, wo es über den Rahmen hinausragt.</p>
+          <button type="button" class="secondary" id="reset">Veröffentlichten Ausschnitt laden</button>
+        </fieldset>
+        <fieldset>
+          <legend>Bewegung</legend>
+          <label class="check" for="photo-entry"><input type="checkbox" id="photo-entry" checked> Kartenbilder beim Scrollen sanft einblenden</label>
+          <p>Die Einstellung „Bewegung reduzieren“ auf dem Gerät hat Vorrang.</p>
+        </fieldset>
+        <p id="storage-note">Änderungen werden in diesem Browser gespeichert.</p>
+        <button type="button" class="primary" id="download">fokus.css herunterladen <span aria-hidden="true">↓</span></button>
+        <p>Zum Veröffentlichen die Datei <code>shishabar/fokus.css</code> im Website-Repository ersetzen und die Website bereitstellen.</p>
+        <p><a href="./menue-qr.png" download>QR-Code für den Tisch herunterladen</a></p>
+      </div>
+    </div>
+  </main>
+</body>
+</html>

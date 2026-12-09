@@ -1,0 +1,58 @@
+:root {
+  color-scheme: dark;
+  --paper: #f4eddd;
+  --muted: #bdb4a6;
+  --gold: #e8c988;
+  --rule: #494037;
+  font: 100%/1.5 system-ui, sans-serif;
+  background: #14120f;
+  color: var(--paper);
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; }
+.masthead, main { width: min(64rem, 92%); margin-inline: auto; }
+.masthead {
+  min-height: 4.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  border-bottom: 1px solid var(--rule);
+}
+.wordmark, h1, figcaption > :first-child { font-family: Georgia, serif; }
+.wordmark { font-size: 1.4rem; }
+.wordmark i, a, figcaption > :last-child { color: var(--gold); }
+a { text-underline-offset: .3em; }
+main { padding-block: clamp(2rem, 6vw, 4.2rem); }
+h1 { margin: 0; font-size: clamp(2.2rem, 5.5vw, 4.3rem); line-height: 1.1; font-weight: 400; }
+.intro, .controls p { color: var(--muted); }
+.intro { margin: .8rem 0 2rem; }
+.editor { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: clamp(1.75rem, 5vw, 4rem); align-items: start; }
+figure { margin: 0; }
+.frame { aspect-ratio: 4 / 3; overflow: hidden; background: #221e1a; border: 1px solid var(--rule); border-radius: .5rem; }
+.frame img { display: block; width: 100%; height: 100%; object-fit: cover; }
+figcaption, .controls label { display: flex; justify-content: space-between; gap: .75rem; align-items: baseline; }
+figcaption { margin-top: .75rem; }
+figcaption > :first-child { font-size: 1.55rem; }
+figcaption > :last-child { font-size: .82rem; white-space: nowrap; }
+.controls label { font-weight: 600; }
+select, button { font: inherit; border-radius: .35rem; min-height: 2.8rem; }
+select { width: 100%; margin-top: .4rem; padding: .5rem .7rem; background: #231f1a; color: var(--paper); border: 1px solid #736555; }
+fieldset { margin: 1.5rem 0; padding: 1rem; border: 1px solid var(--rule); border-radius: .4rem; min-width: 0; }
+legend { padding-inline: .4rem; color: var(--gold); }
+fieldset label span { font-variant-numeric: tabular-nums; color: var(--gold); }
+.controls .check { justify-content: flex-start; align-items: center; cursor: pointer; }
+.check input { accent-color: var(--gold); width: 1.15rem; height: 1.15rem; flex-shrink: 0; }
+input[type=range] { width: 100%; min-height: 2.7rem; margin: 0; accent-color: var(--gold); cursor: pointer; }
+.controls p { margin: .5rem 0 .85rem; font-size: .89rem; }
+button { cursor: pointer; padding: .5rem .9rem; }
+.secondary { background: transparent; color: var(--paper); border: 1px solid #736555; }
+.primary { display: inline-flex; gap: 1.2rem; align-items: center; background: var(--gold); color: #201b12; border: 1px solid transparent; font-weight: 650; }
+.primary:hover { background: #f4dbae; }
+.secondary:hover { border-color: var(--gold); }
+:focus-visible { outline: 2px solid #f7ce73; outline-offset: 3px; }
+@media (max-width: 45rem) {
+  .editor { grid-template-columns: 1fr; }
+  .intro { margin-bottom: 1.3rem; }
+}

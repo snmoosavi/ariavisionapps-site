@@ -92,6 +92,7 @@ const validRoutes = [
   "/aria-food/",
   "/area-food-Lieferando/",
   "/area-food-Wolt/",
+  "/shishabar/",
   "/privacy/",
   "/apps/subtitle-generator-pro/privacy/",
   "/apps/subtitle-generator-pro/support/",
@@ -113,6 +114,7 @@ const expectedRedirects = [
   ["/area-food-Wolt", "/area-food-Wolt/"],
   ["/area-food-wolt", "/area-food-Wolt/"],
   ["/area-food-wolt/", "/area-food-Wolt/"],
+  ["/shishabar", "/shishabar/"],
   ["/apps/voice-to-text/", "/apps/voice-to-text-converter-pro/"],
   ["/apps/pyinstaller/guides/", "/apps/pyinstaller/"],
 ];
