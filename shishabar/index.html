@@ -8,14 +8,17 @@
   <link rel="canonical" href="https://ariavisionapps.com/shishabar/">
   <title>Black &amp; White · Shisha Lounge | Menükarte</title>
   <link rel="icon" href="assets/krone.svg" type="image/svg+xml">
-  <link rel="preload" href="assets/lounge-hero.webp" as="image" fetchpriority="high">
-  <link rel="stylesheet" href="menu.css">
+  <link rel="preload" href="assets/lounge-hero.webp" as="image" fetchpriority="high"
+        imagesrcset="assets/lounge-hero-small.webp 864w, assets/lounge-hero.webp 1472w"
+        imagesizes="(max-width: 560px) 100vw, (max-width: 780px) 720px, 75vw">
+  <script src="design.js"></script>
+  <link rel="stylesheet" href="menu.css?v=2">
   <link rel="stylesheet" href="fokus.css">
-  <script defer src="menu.js"></script>
+  <script defer src="menu.js?v=2"></script>
 </head>
 <body id="anfang">
   <a class="skip" href="#karte">Zur Menükarte springen</a>
-  <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true"><defs><symbol id="i-crown" viewBox="0 0 24 24"><path d="m3 8 4.3 4L12 5l4.7 7L21 8l-2.2 9H5.2L3 8ZM6 20h12"/><circle cx="3" cy="7" r=".7"/><circle cx="12" cy="4" r=".7"/><circle cx="21" cy="7" r=".7"/></symbol><symbol id="i-book" viewBox="0 0 24 24"><path d="M3 5.5c3.1-1 6-.6 9 1.1 3-1.7 6-2.1 9-1.1v13c-3-1-6-.7-9 1-3-1.7-5.9-2-9-1zM12 7v12"/></symbol><symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 6.7v5.6l3.7 2.2"/></symbol><symbol id="i-arrow" viewBox="0 0 24 24"><path d="M12 4v15m-6-6 6 6 6-6"/></symbol><symbol id="i-up" viewBox="0 0 24 24"><path d="M12 20V5m-6 6 6-6 6 6"/></symbol><symbol id="i-expand" viewBox="0 0 24 24"><path d="M14 4h6v6m0-6-7 7M10 20H4v-6m0 6 7-7"/></symbol><symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol><symbol id="i-shisha" viewBox="0 0 24 24"><path d="M7.5 3.5h5l-1.2 3h-2.6l-1.2-3Zm-.7 5h6.4M10 7v6c0 2.5-3.1 3-3.1 5.4 0 1.5 1.1 2.1 3.1 2.1s3.2-.6 3.2-2.1c0-2.4-3.2-2.9-3.2-5.4Zm2.4 9.5h2.5c2.2 0 3.2-1.4 3.2-3.3V10m0 0 1.4-3.7"/></symbol><symbol id="i-cocktails" viewBox="0 0 24 24"><path d="M3 5h18l-9 9L3 5Zm9 9v6m-4 0h8M7 9h10"/></symbol><symbol id="i-longdrinks" viewBox="0 0 24 24"><path d="m6 6 1.5 14h9L18 6H6Zm7 1 1.6-4h3.5M7 11h10"/></symbol><symbol id="i-alkoholfrei" viewBox="0 0 24 24"><rect x="7" y="3.7" width="10" height="16.6" rx="2"/><path d="M8 6.5h8M8 17.7h8m-3-9.2-2.4 3.8h2.8l-2.4 3.6"/></symbol><symbol id="i-saft" viewBox="0 0 24 24"><path d="M4.5 11h15a7.5 7.5 0 0 1-15 0Zm7.5.5v5.4m-.5-5.7-4.1 3.4m5.1-3.4 4.1 3.4M12 10c0-4 2-6 6-6-.5 3.7-2.2 5.4-6 5.5"/></symbol><symbol id="i-kaffee-tee" viewBox="0 0 24 24"><path d="M4 8h13v6.2A5.2 5.2 0 0 1 11.8 19H9.2A5.2 5.2 0 0 1 4 14V8Zm13 1h1.7a2.8 2.8 0 1 1 0 5.6H17M3 21h16M8 3v2m4-3v3"/></symbol><symbol id="i-wein" viewBox="0 0 24 24"><path d="M8 3h8l1.2 6.4a5.3 5.3 0 1 1-10.4 0L8 3Zm4 12.6V21m-4 0h8M7 9.5h10"/></symbol><symbol id="i-bier" viewBox="0 0 24 24"><path d="M4 8h12v10.5a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8Zm12 .8h2.6a2 2 0 0 1 2 2v3.4a2 2 0 0 1-2 2H16M8 10.5v6.2m4-6.2v6.2M4.2 8a2.3 2.3 0 0 1-.2-4c.9-.5 1.8-.4 2.4.2a2.8 2.8 0 0 1 5.3-.1 2.4 2.4 0 0 1 4.3 1.7c0 1.3-.9 2.2-2 2.2"/></symbol></defs></svg>
+  <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true"><defs><symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v3m0 14v3M2 12h3m14 0h3M5 5l2 2m10 10 2 2M5 19l2-2M17 7l2-2"/></symbol><symbol id="i-moon" viewBox="0 0 24 24"><path d="M20.2 14A8.4 8.4 0 0 1 10 3.8 8.5 8.5 0 1 0 20.2 14Z"/></symbol><symbol id="i-crown" viewBox="0 0 24 24"><path d="m3 8 4.3 4L12 5l4.7 7L21 8l-2.2 9H5.2L3 8ZM6 20h12"/><circle cx="3" cy="7" r=".7"/><circle cx="12" cy="4" r=".7"/><circle cx="21" cy="7" r=".7"/></symbol><symbol id="i-book" viewBox="0 0 24 24"><path d="M3 5.5c3.1-1 6-.6 9 1.1 3-1.7 6-2.1 9-1.1v13c-3-1-6-.7-9 1-3-1.7-5.9-2-9-1zM12 7v12"/></symbol><symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 6.7v5.6l3.7 2.2"/></symbol><symbol id="i-arrow" viewBox="0 0 24 24"><path d="M12 4v15m-6-6 6 6 6-6"/></symbol><symbol id="i-up" viewBox="0 0 24 24"><path d="M12 20V5m-6 6 6-6 6 6"/></symbol><symbol id="i-expand" viewBox="0 0 24 24"><path d="M14 4h6v6m0-6-7 7M10 20H4v-6m0 6 7-7"/></symbol><symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol><symbol id="i-shisha" viewBox="0 0 24 24"><path d="M7.5 3.5h5l-1.2 3h-2.6l-1.2-3Zm-.7 5h6.4M10 7v6c0 2.5-3.1 3-3.1 5.4 0 1.5 1.1 2.1 3.1 2.1s3.2-.6 3.2-2.1c0-2.4-3.2-2.9-3.2-5.4Zm2.4 9.5h2.5c2.2 0 3.2-1.4 3.2-3.3V10m0 0 1.4-3.7"/></symbol><symbol id="i-cocktails" viewBox="0 0 24 24"><path d="M3 5h18l-9 9L3 5Zm9 9v6m-4 0h8M7 9h10"/></symbol><symbol id="i-longdrinks" viewBox="0 0 24 24"><path d="m6 6 1.5 14h9L18 6H6Zm7 1 1.6-4h3.5M7 11h10"/></symbol><symbol id="i-alkoholfrei" viewBox="0 0 24 24"><rect x="7" y="3.7" width="10" height="16.6" rx="2"/><path d="M8 6.5h8M8 17.7h8m-3-9.2-2.4 3.8h2.8l-2.4 3.6"/></symbol><symbol id="i-saft" viewBox="0 0 24 24"><path d="M4.5 11h15a7.5 7.5 0 0 1-15 0Zm7.5.5v5.4m-.5-5.7-4.1 3.4m5.1-3.4 4.1 3.4M12 10c0-4 2-6 6-6-.5 3.7-2.2 5.4-6 5.5"/></symbol><symbol id="i-kaffee-tee" viewBox="0 0 24 24"><path d="M4 8h13v6.2A5.2 5.2 0 0 1 11.8 19H9.2A5.2 5.2 0 0 1 4 14V8Zm13 1h1.7a2.8 2.8 0 1 1 0 5.6H17M3 21h16M8 3v2m4-3v3"/></symbol><symbol id="i-wein" viewBox="0 0 24 24"><path d="M8 3h8l1.2 6.4a5.3 5.3 0 1 1-10.4 0L8 3Zm4 12.6V21m-4 0h8M7 9.5h10"/></symbol><symbol id="i-bier" viewBox="0 0 24 24"><path d="M4 8h12v10.5a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8Zm12 .8h2.6a2 2 0 0 1 2 2v3.4a2 2 0 0 1-2 2H16M8 10.5v6.2m4-6.2v6.2M4.2 8a2.3 2.3 0 0 1-.2-4c.9-.5 1.8-.4 2.4.2a2.8 2.8 0 0 1 5.3-.1 2.4 2.4 0 0 1 4.3 1.7c0 1.3-.9 2.2-2 2.2"/></symbol></defs></svg>
   <header class="masthead">
     <div class="wrap masthead-inner">
       <a class="brand" href="#anfang" aria-label="Black &amp; White Shisha Lounge – Seitenanfang">
@@ -24,13 +27,19 @@
       </a>
       <nav class="header-links" aria-label="Hauptnavigation">
         <a class="top-menu" href="#karte"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-book"></use></svg>Menükarte</a>
-        <a href="#zeiten"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-clock"></use></svg>Öffnungszeiten</a>
+        <a href="#zeiten" class="header-hours" aria-label="Öffnungszeiten"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-clock"></use></svg><span>Öffnungszeiten</span></a>
+        <div class="theme-switch" role="group" aria-label="Farbschema">
+          <button type="button" data-theme-choice="light" title="Helles Design" aria-label="Helles Design"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-sun"></use></svg></button>
+          <button type="button" data-theme-choice="dark" title="Dunkles Design" aria-label="Dunkles Design"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-moon"></use></svg></button>
+        </div>
       </nav>
     </div>
   </header>
   <main>
     <div class="hero">
-      <img class="hero-photo" src="assets/lounge-hero.webp" alt="" width="1600" height="850" fetchpriority="high">
+      <img class="hero-photo" src="assets/lounge-hero.webp" alt="" width="1472" height="782" fetchpriority="high"
+           srcset="assets/lounge-hero-small.webp 864w, assets/lounge-hero.webp 1472w"
+           sizes="(max-width: 560px) 100vw, (max-width: 780px) 720px, 75vw">
       <div class="hero-shade"></div>
       <div class="hero-frame" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
       <div class="wrap hero-inner">
@@ -58,53 +67,63 @@
       <div class="section-heading"><span class="section-glyph"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-shisha"></use></svg></span><h2 id="title-shisha">Shisha</h2><span class="heading-rule"></span><span class="section-count">10 Sorten</span></div>
       <div class="section-content">
       <ul class="items">
-        <li><button type="button" class="item" data-key="shisha-1" aria-haspopup="dialog">
-          <span class="item-photo"><img src="assets/flavor-01.webp" width="76" height="51" loading="eager" decoding="async" alt="" data-caption="Motiv der Sorte DoppelApfel"></span>
+        <li><button type="button" class="item" data-key="shisha-1" aria-haspopup="dialog"
+          data-photo="assets/produkte/doppelapfel.webp" data-description="Süßer roter Apfel trifft auf grüne Apfelfrische. Eine feine Anisnote rundet den klassischen Doppelapfel-Geschmack ab.">
+          <span class="item-photo"><img src="assets/produkte/klein/doppelapfel.webp" width="255" height="238" loading="eager" decoding="async" alt="" data-caption="Shisha und Aromanote der Sorte DoppelApfel"></span>
           <span class="item-copy"><span class="item-name">DoppelApfel</span></span>
           <span class="item-price">13 €</span><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-expand"></use></svg>
         </button></li>
-        <li><button type="button" class="item" data-key="shisha-2" aria-haspopup="dialog">
-          <span class="item-photo"><img src="assets/flavor-02.webp" width="76" height="56" loading="eager" decoding="async" alt="" data-caption="Motiv der Sorte Traube &amp; Minze"></span>
+        <li><button type="button" class="item" data-key="shisha-2" aria-haspopup="dialog"
+          data-photo="assets/produkte/traube-minze.webp" data-description="Saftige Traubensüße trifft auf einen kühlen, klaren Minzton im Ausklang.">
+          <span class="item-photo"><img src="assets/produkte/klein/traube-minze.webp" width="255" height="191" loading="eager" decoding="async" alt="" data-caption="Shisha und Aromanote der Sorte Traube &amp; Minze"></span>
           <span class="item-copy"><span class="item-name">Traube &amp; Minze</span></span>
           <span class="item-price">13 €</span><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-expand"></use></svg>
         </button></li>
-        <li><button type="button" class="item" data-key="shisha-3" aria-haspopup="dialog">
-          <span class="item-photo"><img src="assets/flavor-03.webp" width="76" height="47" loading="lazy" decoding="async" alt="" data-caption="Motiv der Sorte Ice Lemon"></span>
+        <li><button type="button" class="item" data-key="shisha-3" aria-haspopup="dialog"
+          data-photo="assets/produkte/ice-lemon.webp" data-description="Zitronig und leicht säuerlich, mit einer kühlen Note, die nach der Zitrusfrucht lange bleibt.">
+          <span class="item-photo"><img src="assets/produkte/klein/ice-lemon.webp" width="255" height="238" loading="lazy" decoding="async" alt="" data-caption="Shisha und Aromanote der Sorte Ice Lemon"></span>
           <span class="item-copy"><span class="item-name">Ice Lemon</span></span>
           <span class="item-price">13 €</span><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-expand"></use></svg>
         </button></li>
-        <li><button type="button" class="item" data-key="shisha-4" aria-haspopup="dialog">
-          <span class="item-photo"><img src="assets/flavor-04.webp" width="76" height="54" loading="lazy" decoding="async" alt="" data-caption="Motiv der Sorte African Queen"></span>
+        <li><button type="button" class="item" data-key="shisha-4" aria-haspopup="dialog"
+          data-photo="assets/produkte/african-queen.webp" data-description="Ein tropischer Fruchtmix mit süßen und säuerlichen Akzenten, die an Ananas und Passionsfrucht erinnern.">
+          <span class="item-photo"><img src="assets/produkte/klein/african-queen.webp" width="255" height="238" loading="lazy" decoding="async" alt="" data-caption="Shisha und Aromanote der Sorte African Queen"></span>
           <span class="item-copy"><span class="item-name">African Queen</span></span>
           <span class="item-price">13 €</span><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-expand"></use></svg>
         </button></li>
-        <li><button type="button" class="item" data-key="shisha-5" aria-haspopup="dialog">
-          <span class="item-photo"><img src="assets/flavor-05.webp" width="76" height="51" loading="lazy" decoding="async" alt="" data-caption="Motiv der Sorte Wassermelone"></span>
+        <li><button type="button" class="item" data-key="shisha-5" aria-haspopup="dialog"
+          data-photo="assets/produkte/wassermelone.webp" data-description="Der milde, saftige Geschmack reifer Wassermelone mit einer leichten, sommerlichen Süße.">
+          <span class="item-photo"><img src="assets/produkte/klein/wassermelone.webp" width="255" height="238" loading="lazy" decoding="async" alt="" data-caption="Shisha und Aromanote der Sorte Wassermelone"></span>
           <span class="item-copy"><span class="item-name">Wassermelone</span></span>
           <span class="item-price">13 €</span><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-expand"></use></svg>
         </button></li>
-        <li><button type="button" class="item" data-key="shisha-6" aria-haspopup="dialog">
-          <span class="item-photo"><img src="assets/flavor-06.webp" width="76" height="54" loading="lazy" decoding="async" alt="" data-caption="Motiv der Sorte Blueberry"></span>
+        <li><button type="button" class="item" data-key="shisha-6" aria-haspopup="dialog"
+          data-photo="assets/produkte/blueberry.webp" data-description="Dunkle Heidelbeere steht im Mittelpunkt, mit voller Beerensüße und einem fein säuerlichen Ausklang.">
+          <span class="item-photo"><img src="assets/produkte/klein/blueberry.webp" width="255" height="191" loading="lazy" decoding="async" alt="" data-caption="Shisha und Aromanote der Sorte Blueberry"></span>
           <span class="item-copy"><span class="item-name">Blueberry</span></span>
           <span class="item-price">13 €</span><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-expand"></use></svg>
         </button></li>
-        <li><button type="button" class="item" data-key="shisha-7" aria-haspopup="dialog">
-          <span class="item-photo"><img src="assets/flavor-07.webp" width="76" height="57" loading="lazy" decoding="async" alt="" data-caption="Motiv der Sorte Love66"></span>
+        <li><button type="button" class="item" data-key="shisha-7" aria-haspopup="dialog"
+          data-photo="assets/produkte/love66.webp" data-description="Ein fruchtig-kühler Mix. Melonensüße und tropische Noten treffen auf einen frischen Minzakzent.">
+          <span class="item-photo"><img src="assets/produkte/klein/love66.webp" width="255" height="238" loading="lazy" decoding="async" alt="" data-caption="Shisha und Aromanote der Sorte Love66"></span>
           <span class="item-copy"><span class="item-name">Love66</span></span>
           <span class="item-price">13 €</span><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-expand"></use></svg>
         </button></li>
-        <li><button type="button" class="item" data-key="shisha-8" aria-haspopup="dialog">
-          <span class="item-photo"><img src="assets/flavor-08.webp" width="76" height="52" loading="lazy" decoding="async" alt="" data-caption="Motiv der Sorte Mango Tango"></span>
+        <li><button type="button" class="item" data-key="shisha-8" aria-haspopup="dialog"
+          data-photo="assets/produkte/mango-tango.webp" data-description="Reife Mango gibt den Ton an. Ihr rundes, vollfruchtiges Aroma erinnert an frisch aufgeschnittenes Fruchtfleisch.">
+          <span class="item-photo"><img src="assets/produkte/klein/mango-tango.webp" width="255" height="191" loading="lazy" decoding="async" alt="" data-caption="Shisha und Aromanote der Sorte Mango Tango"></span>
           <span class="item-copy"><span class="item-name">Mango Tango</span></span>
           <span class="item-price">13 €</span><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-expand"></use></svg>
         </button></li>
-        <li><button type="button" class="item" data-key="shisha-9" aria-haspopup="dialog">
-          <span class="item-photo"><img src="assets/flavor-09.webp" width="76" height="56" loading="lazy" decoding="async" alt="" data-caption="Motiv der Sorte Island Vibes"></span>
+        <li><button type="button" class="item" data-key="shisha-9" aria-haspopup="dialog"
+          data-photo="assets/produkte/island-vibes.webp" data-description="Ananas bringt eine spritzige Fruchtnote, Kokos einen sanften, runden Ausklang.">
+          <span class="item-photo"><img src="assets/produkte/klein/island-vibes.webp" width="255" height="238" loading="lazy" decoding="async" alt="" data-caption="Shisha und Aromanote der Sorte Island Vibes"></span>
           <span class="item-copy"><span class="item-name">Island Vibes</span></span>
           <span class="item-price">13 €</span><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-expand"></use></svg>
         </button></li>
-        <li><button type="button" class="item" data-key="shisha-10" aria-haspopup="dialog">
-          <span class="item-photo"><img src="assets/flavor-10.webp" width="76" height="55" loading="lazy" decoding="async" alt="" data-caption="Motiv der Sorte Peach Breeze"></span>
+        <li><button type="button" class="item" data-key="shisha-10" aria-haspopup="dialog"
+          data-photo="assets/produkte/peach-breeze.webp" data-description="Weicher Pfirsichduft und eine helle Fruchtsüße erinnern an einen reifen Sommerpfirsich.">
+          <span class="item-photo"><img src="assets/produkte/klein/peach-breeze.webp" width="255" height="191" loading="lazy" decoding="async" alt="" data-caption="Shisha und Aromanote der Sorte Peach Breeze"></span>
           <span class="item-copy"><span class="item-name">Peach Breeze</span></span>
           <span class="item-price">13 €</span><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-expand"></use></svg>
         </button></li>
@@ -114,23 +133,27 @@
       <div class="section-heading"><span class="section-glyph"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-cocktails"></use></svg></span><h2 id="title-cocktails">Cocktails</h2><span class="heading-rule"></span><span class="section-count">4 Getränke</span></div>
       <div class="section-content"><div class="section-image"><img src="assets/cocktails.webp" alt="Getränkeauswahl: Cocktails" loading="lazy" decoding="async"></div>
       <ul class="items">
-        <li><button type="button" class="item" data-key="cocktails-1" aria-haspopup="dialog">
-          <span class="item-photo"><img src="assets/item-mojito.webp" width="215" height="471" loading="lazy" decoding="async" alt="" data-caption="Mojito"></span>
+        <li><button type="button" class="item" data-key="cocktails-1" aria-haspopup="dialog"
+          data-photo="assets/produkte/mojito.webp" data-description="Limette und Minze geben diesem Rumklassiker seine Frische. Soda und ein Hauch Süße machen ihn spritzig.">
+          <span class="item-photo"><img src="assets/produkte/klein/mojito.webp" width="255" height="129" loading="lazy" decoding="async" alt="" data-caption="Mojito · Servierbeispiel"></span>
           <span class="item-copy"><span class="item-name">Mojito</span><span class="item-size">250 ml</span></span>
           <span class="item-price">8 €</span><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-expand"></use></svg>
         </button></li>
-        <li><button type="button" class="item" data-key="cocktails-2" aria-haspopup="dialog">
-          <span class="item-photo"><img src="assets/item-margarita.webp" width="270" height="449" loading="lazy" decoding="async" alt="" data-caption="Margarita"></span>
+        <li><button type="button" class="item" data-key="cocktails-2" aria-haspopup="dialog"
+          data-photo="assets/produkte/margarita.webp" data-description="Ein klarer, säuerlicher Klassiker aus Tequila, Limette und Orangenlikör. Die Zitrusnoten stehen im Vordergrund.">
+          <span class="item-photo"><img src="assets/produkte/klein/margarita.webp" width="255" height="383" loading="lazy" decoding="async" alt="" data-caption="Margarita · Servierbeispiel"></span>
           <span class="item-copy"><span class="item-name">Margarita</span><span class="item-size">250 ml</span></span>
           <span class="item-price">8 €</span><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-expand"></use></svg>
         </button></li>
-        <li><button type="button" class="item" data-key="cocktails-3" aria-haspopup="dialog">
-          <span class="item-photo"><img src="assets/item-pina-colada.webp" width="216" height="534" loading="lazy" decoding="async" alt="" data-caption="Pina Colada"></span>
+        <li><button type="button" class="item" data-key="cocktails-3" aria-haspopup="dialog"
+          data-photo="assets/produkte/pina-colada.webp" data-description="Ananas, Kokos und Rum ergeben einen cremigen Cocktail mit tropischer Frucht und weichem Abgang.">
+          <span class="item-photo"><img src="assets/produkte/klein/pina-colada.webp" width="255" height="170" loading="lazy" decoding="async" alt="" data-caption="Pina Colada · Servierbeispiel"></span>
           <span class="item-copy"><span class="item-name">Pina Colada</span><span class="item-size">250 ml</span></span>
           <span class="item-price">8 €</span><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-expand"></use></svg>
         </button></li>
-        <li><button type="button" class="item" data-key="cocktails-4" aria-haspopup="dialog">
-          <span class="item-photo"><img src="assets/item-gin-tonic-cocktail.webp" width="238" height="435" loading="lazy" decoding="async" alt="" data-caption="Gin Tonic"></span>
+        <li><button type="button" class="item" data-key="cocktails-4" aria-haspopup="dialog"
+          data-photo="assets/produkte/gin-tonic-cocktail.webp" data-description="Wacholdernoten von Gin und die herbe Frische von Tonic Water teilen sich hier ein Cocktailglas.">
+          <span class="item-photo"><img src="assets/produkte/klein/gin-tonic-cocktail.webp" width="255" height="383" loading="lazy" decoding="async" alt="" data-caption="Gin Tonic · Servierbeispiel"></span>
           <span class="item-copy"><span class="item-name">Gin Tonic</span><span class="item-size">250 ml</span></span>
           <span class="item-price">8 €</span><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-expand"></use></svg>
         </button></li>
@@ -140,23 +163,27 @@
       <div class="section-heading"><span class="section-glyph"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-longdrinks"></use></svg></span><h2 id="title-longdrinks">Long Drinks</h2><span class="heading-rule"></span><span class="section-count">4 Getränke</span></div>
       <div class="section-content"><div class="section-image"><img src="assets/longdrinks.webp" alt="Getränkeauswahl: Long Drinks" loading="lazy" decoding="async"></div>
       <ul class="items">
-        <li><button type="button" class="item" data-key="longdrinks-1" aria-haspopup="dialog">
-          <span class="item-photo"><img src="assets/longdrinks.webp" width="958" height="560" loading="lazy" decoding="async" alt="" data-caption="Getränkeauswahl: Long Drinks"></span>
+        <li><button type="button" class="item" data-key="longdrinks-1" aria-haspopup="dialog"
+          data-photo="assets/produkte/vodka-energy.webp" data-description="Wodka trifft auf die markante Süße eines Energy-Drinks. Als kühler, spritziger Longdrink serviert.">
+          <span class="item-photo"><img src="assets/produkte/klein/vodka-energy.webp" width="255" height="383" loading="lazy" decoding="async" alt="" data-caption="Vodka Energy · Servierbeispiel"></span>
           <span class="item-copy"><span class="item-name">Vodka Energy</span><span class="item-size">4 cl</span></span>
           <span class="item-price">7 €</span><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-expand"></use></svg>
         </button></li>
-        <li><button type="button" class="item" data-key="longdrinks-2" aria-haspopup="dialog">
-          <span class="item-photo"><img src="assets/longdrinks.webp" width="958" height="560" loading="lazy" decoding="async" alt="" data-caption="Getränkeauswahl: Long Drinks"></span>
+        <li><button type="button" class="item" data-key="longdrinks-2" aria-haspopup="dialog"
+          data-photo="assets/produkte/whisky-cola.webp" data-description="Whisky bringt würzige Noten mit, Cola ergänzt Karamellsüße und Kohlensäure.">
+          <span class="item-photo"><img src="assets/produkte/klein/whisky-cola.webp" width="255" height="170" loading="lazy" decoding="async" alt="" data-caption="Whisky Cola · Servierbeispiel"></span>
           <span class="item-copy"><span class="item-name">Whisky Cola</span><span class="item-size">4 cl</span></span>
           <span class="item-price">7 €</span><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-expand"></use></svg>
         </button></li>
-        <li><button type="button" class="item" data-key="longdrinks-3" aria-haspopup="dialog">
-          <span class="item-photo"><img src="assets/longdrinks.webp" width="958" height="560" loading="lazy" decoding="async" alt="" data-caption="Getränkeauswahl: Long Drinks"></span>
+        <li><button type="button" class="item" data-key="longdrinks-3" aria-haspopup="dialog"
+          data-photo="assets/produkte/rum-cola.webp" data-description="Runder Rum und prickelnde Cola verbinden sich zu einem unkomplizierten Longdrink mit karamelligem Ausklang.">
+          <span class="item-photo"><img src="assets/produkte/klein/rum-cola.webp" width="255" height="340" loading="lazy" decoding="async" alt="" data-caption="Rum Cola · Servierbeispiel"></span>
           <span class="item-copy"><span class="item-name">Rum Cola</span><span class="item-size">4 cl</span></span>
           <span class="item-price">7 €</span><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-expand"></use></svg>
         </button></li>
-        <li><button type="button" class="item" data-key="longdrinks-4" aria-haspopup="dialog">
-          <span class="item-photo"><img src="assets/item-gin-tonic-longdrink.webp" width="204" height="454" loading="lazy" decoding="async" alt="" data-caption="Gin Tonic"></span>
+        <li><button type="button" class="item" data-key="longdrinks-4" aria-haspopup="dialog"
+          data-photo="assets/produkte/gin-tonic-longdrink.webp" data-description="Ein herber Longdrink aus Gin und Tonic Water. Der Wacholder bleibt neben der feinen Bitterkeit deutlich spürbar.">
+          <span class="item-photo"><img src="assets/produkte/klein/gin-tonic-longdrink.webp" width="255" height="340" loading="lazy" decoding="async" alt="" data-caption="Gin Tonic · Servierbeispiel"></span>
           <span class="item-copy"><span class="item-name">Gin Tonic</span><span class="item-size">4 cl</span></span>
           <span class="item-price">7 €</span><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-expand"></use></svg>
         </button></li>
@@ -166,33 +193,39 @@
       <div class="section-heading"><span class="section-glyph"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-alkoholfrei"></use></svg></span><h2 id="title-alkoholfrei">Alkoholfrei</h2><span class="heading-rule"></span><span class="section-count">6 Getränke</span></div>
       <div class="section-content"><div class="section-image"><img src="assets/softdrinks.webp" alt="Getränkeauswahl: Alkoholfrei" loading="lazy" decoding="async"></div>
       <ul class="items">
-        <li><button type="button" class="item" data-key="alkoholfrei-1" aria-haspopup="dialog">
-          <span class="item-photo"><img src="assets/item-red-bull.webp" width="145" height="415" loading="lazy" decoding="async" alt="" data-caption="Red Bull"></span>
+        <li><button type="button" class="item" data-key="alkoholfrei-1" aria-haspopup="dialog"
+          data-photo="assets/produkte/red-bull.webp" data-description="Der klassische Energy-Drink mit seinem charakteristischen süß-säuerlichen Geschmack und feiner Kohlensäure.">
+          <span class="item-photo"><img src="assets/produkte/klein/red-bull.webp" width="255" height="382" loading="lazy" decoding="async" alt="" data-caption="Red Bull · Servierbeispiel"></span>
           <span class="item-copy"><span class="item-name">Red Bull</span><span class="item-size">250 ml</span></span>
           <span class="item-price">4 €</span><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-expand"></use></svg>
         </button></li>
-        <li><button type="button" class="item" data-key="alkoholfrei-2" aria-haspopup="dialog">
-          <span class="item-photo"><img src="assets/item-monster.webp" width="163" height="427" loading="lazy" decoding="async" alt="" data-caption="Monster"></span>
+        <li><button type="button" class="item" data-key="alkoholfrei-2" aria-haspopup="dialog"
+          data-photo="assets/produkte/monster.webp" data-description="Ein kräftig-süßer Energy-Drink mit Zitrusnoten und dem unverwechselbaren Geschmack des Originals.">
+          <span class="item-photo"><img src="assets/produkte/klein/monster.webp" width="255" height="382" loading="lazy" decoding="async" alt="" data-caption="Monster · Servierbeispiel"></span>
           <span class="item-copy"><span class="item-name">Monster</span><span class="item-size">250 ml</span></span>
           <span class="item-price">4 €</span><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-expand"></use></svg>
         </button></li>
-        <li><button type="button" class="item" data-key="alkoholfrei-3" aria-haspopup="dialog">
-          <span class="item-photo"><img src="assets/item-moloko.webp" width="162" height="461" loading="lazy" decoding="async" alt="" data-caption="Moloko"></span>
+        <li><button type="button" class="item" data-key="alkoholfrei-3" aria-haspopup="dialog"
+          data-photo="assets/produkte/moloko-klein.webp" data-description="Kühle Schokoladenmilch mit mildem Kakao, cremiger Textur und einer sanften Süße.">
+          <span class="item-photo"><img src="assets/produkte/klein/moloko-klein.webp" width="255" height="170" loading="lazy" decoding="async" alt="" data-caption="Moloko · Servierbeispiel"></span>
           <span class="item-copy"><span class="item-name">Moloko</span><span class="item-size">250 ml</span></span>
           <span class="item-price">4 €</span><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-expand"></use></svg>
         </button></li>
-        <li><button type="button" class="item" data-key="alkoholfrei-4" aria-haspopup="dialog">
-          <span class="item-photo"><img src="assets/item-cola.webp" width="185" height="386" loading="lazy" decoding="async" alt="" data-caption="Cola"></span>
+        <li><button type="button" class="item" data-key="alkoholfrei-4" aria-haspopup="dialog"
+          data-photo="assets/produkte/cola.webp" data-description="Dunkle, prickelnde Cola mit Karamellnoten und der typischen Balance aus Süße und Säure.">
+          <span class="item-photo"><img src="assets/produkte/klein/cola.webp" width="255" height="170" loading="lazy" decoding="async" alt="" data-caption="Cola · Servierbeispiel"></span>
           <span class="item-copy"><span class="item-name">Cola</span><span class="item-size">330 ml</span></span>
           <span class="item-price">4 €</span><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-expand"></use></svg>
         </button></li>
-        <li><button type="button" class="item" data-key="alkoholfrei-5" aria-haspopup="dialog">
-          <span class="item-photo"><img src="assets/item-fanta.webp" width="187" height="383" loading="lazy" decoding="async" alt="" data-caption="Fanta"></span>
+        <li><button type="button" class="item" data-key="alkoholfrei-5" aria-haspopup="dialog"
+          data-photo="assets/produkte/fanta.webp" data-description="Orange steht im Mittelpunkt dieser fruchtigen Limonade mit spritziger Kohlensäure.">
+          <span class="item-photo"><img src="assets/produkte/klein/fanta.webp" width="255" height="340" loading="lazy" decoding="async" alt="" data-caption="Fanta · Servierbeispiel"></span>
           <span class="item-copy"><span class="item-name">Fanta</span><span class="item-size">330 ml</span></span>
           <span class="item-price">4 €</span><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-expand"></use></svg>
         </button></li>
-        <li><button type="button" class="item" data-key="alkoholfrei-6" aria-haspopup="dialog">
-          <span class="item-photo"><img src="assets/item-sprite.webp" width="186" height="370" loading="lazy" decoding="async" alt="" data-caption="Sprite"></span>
+        <li><button type="button" class="item" data-key="alkoholfrei-6" aria-haspopup="dialog"
+          data-photo="assets/produkte/sprite.webp" data-description="Klare Zitronen-Limetten-Limonade mit lebendiger Kohlensäure und einem frischen Ausklang.">
+          <span class="item-photo"><img src="assets/produkte/klein/sprite.webp" width="255" height="383" loading="lazy" decoding="async" alt="" data-caption="Sprite · Servierbeispiel"></span>
           <span class="item-copy"><span class="item-name">Sprite</span><span class="item-size">330 ml</span></span>
           <span class="item-price">4 €</span><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-expand"></use></svg>
         </button></li>
@@ -202,43 +235,51 @@
       <div class="section-heading"><span class="section-glyph"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-saft"></use></svg></span><h2 id="title-saft">Saft</h2><span class="heading-rule"></span><span class="section-count">8 Getränke</span></div>
       <div class="section-content"><div class="section-image"><img src="assets/juice.webp" alt="Getränkeauswahl: Saft" loading="lazy" decoding="async"></div>
       <ul class="items">
-        <li><button type="button" class="item" data-key="saft-1" aria-haspopup="dialog">
-          <span class="item-photo"><img src="assets/item-apfel.webp" width="240" height="228" loading="lazy" decoding="async" alt="" data-caption="Fruchtmotiv: Apfel"></span>
+        <li><button type="button" class="item" data-key="saft-1" aria-haspopup="dialog"
+          data-photo="assets/produkte/apfelsaft.webp" data-description="Ein goldener Apfelsaft mit milder Fruchtsüße und einer sanften, apfeltypischen Säure.">
+          <span class="item-photo"><img src="assets/produkte/klein/apfelsaft.webp" width="255" height="383" loading="lazy" decoding="async" alt="" data-caption="Apfel · Servierbeispiel"></span>
           <span class="item-copy"><span class="item-name">Apfel</span><span class="item-size">330 ml</span></span>
           <span class="item-price">4 €</span><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-expand"></use></svg>
         </button></li>
-        <li><button type="button" class="item" data-key="saft-2" aria-haspopup="dialog">
-          <span class="item-photo"><img src="assets/item-granatapfel.webp" width="239" height="183" loading="lazy" decoding="async" alt="" data-caption="Fruchtmotiv: Granatapfel"></span>
+        <li><button type="button" class="item" data-key="saft-2" aria-haspopup="dialog"
+          data-photo="assets/produkte/granatapfelsaft.webp" data-description="Tiefrot und fruchtig, mit der lebhaften Säure und der leicht herben Note des Granatapfels.">
+          <span class="item-photo"><img src="assets/produkte/klein/granatapfelsaft.webp" width="255" height="170" loading="lazy" decoding="async" alt="" data-caption="Granatapfel · Servierbeispiel"></span>
           <span class="item-copy"><span class="item-name">Granatapfel</span><span class="item-size">330 ml</span></span>
           <span class="item-price">4 €</span><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-expand"></use></svg>
         </button></li>
-        <li><button type="button" class="item" data-key="saft-3" aria-haspopup="dialog">
-          <span class="item-photo"><img src="assets/item-mango.webp" width="228" height="178" loading="lazy" decoding="async" alt="" data-caption="Fruchtmotiv: Mango"></span>
+        <li><button type="button" class="item" data-key="saft-3" aria-haspopup="dialog"
+          data-photo="assets/produkte/mangosaft.webp" data-description="Mango bringt eine satte goldene Farbe und ein weiches, tropisch-süßes Aroma ins Glas.">
+          <span class="item-photo"><img src="assets/produkte/klein/mangosaft.webp" width="255" height="382" loading="lazy" decoding="async" alt="" data-caption="Mango · Servierbeispiel"></span>
           <span class="item-copy"><span class="item-name">Mango</span><span class="item-size">330 ml</span></span>
           <span class="item-price">4 €</span><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-expand"></use></svg>
         </button></li>
-        <li><button type="button" class="item" data-key="saft-4" aria-haspopup="dialog">
-          <span class="item-photo"><img src="assets/item-ananas.webp" width="248" height="536" loading="lazy" decoding="async" alt="" data-caption="Fruchtmotiv: Ananas"></span>
+        <li><button type="button" class="item" data-key="saft-4" aria-haspopup="dialog"
+          data-photo="assets/produkte/ananassaft.webp" data-description="Goldgelber Ananassaft mit saftiger Süße und einem spritzig-säuerlichen Ausklang.">
+          <span class="item-photo"><img src="assets/produkte/klein/ananassaft.webp" width="255" height="173" loading="lazy" decoding="async" alt="" data-caption="Ananas · Servierbeispiel"></span>
           <span class="item-copy"><span class="item-name">Ananas</span><span class="item-size">330 ml</span></span>
           <span class="item-price">4 €</span><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-expand"></use></svg>
         </button></li>
-        <li><button type="button" class="item" data-key="saft-5" aria-haspopup="dialog">
-          <span class="item-photo"><img src="assets/item-pfirsich.webp" width="214" height="214" loading="lazy" decoding="async" alt="" data-caption="Fruchtmotiv: Pfirsich"></span>
+        <li><button type="button" class="item" data-key="saft-5" aria-haspopup="dialog"
+          data-photo="assets/produkte/pfirsichsaft.webp" data-description="Milde Pfirsichsüße und ein weiches, rundes Mundgefühl erinnern an reife Sommerfrüchte.">
+          <span class="item-photo"><img src="assets/produkte/klein/pfirsichsaft.webp" width="255" height="383" loading="lazy" decoding="async" alt="" data-caption="Pfirsich · Servierbeispiel"></span>
           <span class="item-copy"><span class="item-name">Pfirsich</span><span class="item-size">330 ml</span></span>
           <span class="item-price">4 €</span><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-expand"></use></svg>
         </button></li>
-        <li><button type="button" class="item" data-key="saft-6" aria-haspopup="dialog">
-          <span class="item-photo"><img src="assets/item-sauerkirsche.webp" width="193" height="164" loading="lazy" decoding="async" alt="" data-caption="Fruchtmotiv: Sauerkirsche"></span>
+        <li><button type="button" class="item" data-key="saft-6" aria-haspopup="dialog"
+          data-photo="assets/produkte/sauerkirschsaft.webp" data-description="Dunkle Kirschfrucht mit deutlicher Säure und einer kräftigen, rubinroten Farbe.">
+          <span class="item-photo"><img src="assets/produkte/klein/sauerkirschsaft.webp" width="255" height="374" loading="lazy" decoding="async" alt="" data-caption="Sauerkirsche · Servierbeispiel"></span>
           <span class="item-copy"><span class="item-name">Sauerkirsche</span><span class="item-size">330 ml</span></span>
           <span class="item-price">4 €</span><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-expand"></use></svg>
         </button></li>
-        <li><button type="button" class="item" data-key="saft-7" aria-haspopup="dialog">
-          <span class="item-photo"><img src="assets/juice.webp" width="987" height="485" loading="lazy" decoding="async" alt="" data-caption="Getränkeauswahl: Saft"></span>
+        <li><button type="button" class="item" data-key="saft-7" aria-haspopup="dialog"
+          data-photo="assets/produkte/moloko-gross.webp" data-description="Ein prickelnder Softdrink mit Zitrus, Ingwer und Holunderblüte, hier in der großen Portion.">
+          <span class="item-photo"><img src="assets/produkte/klein/moloko-gross.webp" width="255" height="678" loading="lazy" decoding="async" alt="" data-caption="Moloko · Servierbeispiel"></span>
           <span class="item-copy"><span class="item-name">Moloko</span><span class="item-size">330 ml</span></span>
           <span class="item-price">4 €</span><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-expand"></use></svg>
         </button></li>
-        <li><button type="button" class="item" data-key="saft-8" aria-haspopup="dialog">
-          <span class="item-photo"><img src="assets/juice.webp" width="987" height="485" loading="lazy" decoding="async" alt="" data-caption="Getränkeauswahl: Saft"></span>
+        <li><button type="button" class="item" data-key="saft-8" aria-haspopup="dialog"
+          data-photo="assets/produkte/ginger-ale.webp" data-description="Eine helle, prickelnde Limonade mit sanfter Ingwerwürze und einem leicht süßen Abgang.">
+          <span class="item-photo"><img src="assets/produkte/klein/ginger-ale.webp" width="255" height="383" loading="lazy" decoding="async" alt="" data-caption="Ginger Ale · Servierbeispiel"></span>
           <span class="item-copy"><span class="item-name">Ginger Ale</span><span class="item-size">330 ml</span></span>
           <span class="item-price">4 €</span><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-expand"></use></svg>
         </button></li>
@@ -248,28 +289,33 @@
       <div class="section-heading"><span class="section-glyph"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-kaffee-tee"></use></svg></span><h2 id="title-kaffee-tee">Kaffee &amp; Tee</h2><span class="heading-rule"></span><span class="section-count">5 Getränke</span></div>
       <div class="section-content"><div class="section-image"><img src="assets/coffee.webp" alt="Getränkeauswahl: Kaffee &amp; Tee" loading="lazy" decoding="async"></div>
       <ul class="items">
-        <li><button type="button" class="item" data-key="kaffee-tee-1" aria-haspopup="dialog">
-          <span class="item-photo"><img src="assets/item-cappuccino.webp" width="374" height="322" loading="lazy" decoding="async" alt="" data-caption="Cappuccino"></span>
+        <li><button type="button" class="item" data-key="kaffee-tee-1" aria-haspopup="dialog"
+          data-photo="assets/produkte/cappuccino.webp" data-description="Kräftiger Espresso, warme Milch und feinporiger Milchschaum. In der kleinen Tasse bleibt die Kaffeenote präsent.">
+          <span class="item-photo"><img src="assets/produkte/klein/cappuccino.webp" width="255" height="170" loading="lazy" decoding="async" alt="" data-caption="Cappuccino · Servierbeispiel"></span>
           <span class="item-copy"><span class="item-name">Cappuccino</span><span class="item-size">180 ml</span></span>
           <span class="item-price">4 €</span><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-expand"></use></svg>
         </button></li>
-        <li><button type="button" class="item" data-key="kaffee-tee-2" aria-haspopup="dialog">
-          <span class="item-photo"><img src="assets/item-milchkaffee.webp" width="329" height="326" loading="lazy" decoding="async" alt="" data-caption="MilchKaffee"></span>
+        <li><button type="button" class="item" data-key="kaffee-tee-2" aria-haspopup="dialog"
+          data-photo="assets/produkte/milchkaffee.webp" data-description="Kaffee mit reichlich warmer Milch. Mild, cremig und als große Portion zum langsamen Genießen.">
+          <span class="item-photo"><img src="assets/produkte/klein/milchkaffee.webp" width="255" height="170" loading="lazy" decoding="async" alt="" data-caption="MilchKaffee · Servierbeispiel"></span>
           <span class="item-copy"><span class="item-name">MilchKaffee</span><span class="item-size">300 ml</span></span>
           <span class="item-price">4 €</span><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-expand"></use></svg>
         </button></li>
-        <li><button type="button" class="item" data-key="kaffee-tee-3" aria-haspopup="dialog">
-          <span class="item-photo"><img src="assets/item-espresso.webp" width="287" height="224" loading="lazy" decoding="async" alt="" data-caption="Espresso"></span>
+        <li><button type="button" class="item" data-key="kaffee-tee-3" aria-haspopup="dialog"
+          data-photo="assets/produkte/espresso.webp" data-description="Ein kurzer, konzentrierter Kaffee mit intensiven Röstaromen und einer feinen Crema.">
+          <span class="item-photo"><img src="assets/produkte/klein/espresso.webp" width="255" height="170" loading="lazy" decoding="async" alt="" data-caption="Espresso · Servierbeispiel"></span>
           <span class="item-copy"><span class="item-name">Espresso</span><span class="item-size">30 ml</span></span>
           <span class="item-price">3 €</span><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-expand"></use></svg>
         </button></li>
-        <li><button type="button" class="item" data-key="kaffee-tee-4" aria-haspopup="dialog">
-          <span class="item-photo"><img src="assets/item-schwarzer-tee.webp" width="225" height="300" loading="lazy" decoding="async" alt="" data-caption="Schwarzer Tee"></span>
+        <li><button type="button" class="item" data-key="kaffee-tee-4" aria-haspopup="dialog"
+          data-photo="assets/produkte/schwarzer-tee.webp" data-description="Ein heißer Aufguss mit kräftigem, leicht herbem Aroma und einer tiefen Bernsteinfarbe.">
+          <span class="item-photo"><img src="assets/produkte/klein/schwarzer-tee.webp" width="255" height="191" loading="lazy" decoding="async" alt="" data-caption="Schwarzer Tee · Servierbeispiel"></span>
           <span class="item-copy"><span class="item-name">Schwarzer Tee</span><span class="item-size">250 ml</span></span>
           <span class="item-price">3 €</span><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-expand"></use></svg>
         </button></li>
-        <li><button type="button" class="item" data-key="kaffee-tee-5" aria-haspopup="dialog">
-          <span class="item-photo"><img src="assets/item-gruener-tee.webp" width="245" height="272" loading="lazy" decoding="async" alt="" data-caption="Grüner Tee"></span>
+        <li><button type="button" class="item" data-key="kaffee-tee-5" aria-haspopup="dialog"
+          data-photo="assets/produkte/gruener-tee.webp" data-description="Ein heller Aufguss mit zarter Pflanzennote und einem mild-herben Finish.">
+          <span class="item-photo"><img src="assets/produkte/klein/gruener-tee.webp" width="255" height="383" loading="lazy" decoding="async" alt="" data-caption="Grüner Tee · Servierbeispiel"></span>
           <span class="item-copy"><span class="item-name">Grüner Tee</span><span class="item-size">250 ml</span></span>
           <span class="item-price">3 €</span><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-expand"></use></svg>
         </button></li>
@@ -279,18 +325,21 @@
       <div class="section-heading"><span class="section-glyph"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-wein"></use></svg></span><h2 id="title-wein">Wein</h2><span class="heading-rule"></span><span class="section-count">3 Getränke</span></div>
       <div class="section-content"><div class="section-image"><img src="assets/wine.webp" alt="Getränkeauswahl: Wein" loading="lazy" decoding="async"></div>
       <ul class="items">
-        <li><button type="button" class="item" data-key="wein-1" aria-haspopup="dialog">
-          <span class="item-photo"><img src="assets/item-rotwein.webp" width="174" height="382" loading="lazy" decoding="async" alt="" data-caption="Rotwein"></span>
+        <li><button type="button" class="item" data-key="wein-1" aria-haspopup="dialog"
+          data-photo="assets/produkte/rotwein.webp" data-description="Rotwein im Glas mit dunkler Frucht und einer sanft herben Note am Gaumen.">
+          <span class="item-photo"><img src="assets/produkte/klein/rotwein.webp" width="255" height="383" loading="lazy" decoding="async" alt="" data-caption="Rotwein · Servierbeispiel"></span>
           <span class="item-copy"><span class="item-name">Rotwein</span><span class="item-size">0,2 L</span></span>
           <span class="item-price">5 €</span><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-expand"></use></svg>
         </button></li>
-        <li><button type="button" class="item" data-key="wein-2" aria-haspopup="dialog">
-          <span class="item-photo"><img src="assets/item-weisswein.webp" width="152" height="332" loading="lazy" decoding="async" alt="" data-caption="Weißwein"></span>
+        <li><button type="button" class="item" data-key="wein-2" aria-haspopup="dialog"
+          data-photo="assets/produkte/weisswein.webp" data-description="Ein Glas Weißwein mit heller Frucht und frischer Säure.">
+          <span class="item-photo"><img src="assets/produkte/klein/weisswein.webp" width="255" height="191" loading="lazy" decoding="async" alt="" data-caption="Weißwein · Servierbeispiel"></span>
           <span class="item-copy"><span class="item-name">Weißwein</span><span class="item-size">0,2 L</span></span>
           <span class="item-price">5 €</span><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-expand"></use></svg>
         </button></li>
-        <li><button type="button" class="item" data-key="wein-3" aria-haspopup="dialog">
-          <span class="item-photo"><img src="assets/wine.webp" width="352" height="541" loading="lazy" decoding="async" alt="" data-caption="Getränkeauswahl: Wein"></span>
+        <li><button type="button" class="item" data-key="wein-3" aria-haspopup="dialog"
+          data-photo="assets/produkte/sekt.webp" data-description="Fein perlender Schaumwein mit lebendiger Frische. Ein kleines Glas zum Anstoßen.">
+          <span class="item-photo"><img src="assets/produkte/klein/sekt.webp" width="255" height="382" loading="lazy" decoding="async" alt="" data-caption="Sekt · Servierbeispiel"></span>
           <span class="item-copy"><span class="item-name">Sekt</span><span class="item-size">0,2 L</span></span>
           <span class="item-price">5 €</span><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-expand"></use></svg>
         </button></li>
@@ -300,28 +349,33 @@
       <div class="section-heading"><span class="section-glyph"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-bier"></use></svg></span><h2 id="title-bier">Bier</h2><span class="heading-rule"></span><span class="section-count">5 Getränke</span></div>
       <div class="section-content"><div class="section-image"><img src="assets/beer.webp" alt="Getränkeauswahl: Bier" loading="lazy" decoding="async"></div>
       <ul class="items">
-        <li><button type="button" class="item" data-key="bier-1" aria-haspopup="dialog">
-          <span class="item-photo"><img src="assets/item-becks.webp" width="104" height="390" loading="lazy" decoding="async" alt="" data-caption="Becks"></span>
+        <li><button type="button" class="item" data-key="bier-1" aria-haspopup="dialog"
+          data-photo="assets/produkte/becks.webp" data-description="Ein norddeutsches Pils mit klarer Hopfenbittere und einem trockenen Ausklang.">
+          <span class="item-photo"><img src="assets/produkte/klein/becks.webp" width="255" height="191" loading="lazy" decoding="async" alt="" data-caption="Becks · Servierbeispiel"></span>
           <span class="item-copy"><span class="item-name">Becks</span><span class="item-size">0,5 L</span></span>
           <span class="item-price">3 €</span><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-expand"></use></svg>
         </button></li>
-        <li><button type="button" class="item" data-key="bier-2" aria-haspopup="dialog">
-          <span class="item-photo"><img src="assets/item-heineken.webp" width="105" height="373" loading="lazy" decoding="async" alt="" data-caption="Heineken"></span>
+        <li><button type="button" class="item" data-key="bier-2" aria-haspopup="dialog"
+          data-photo="assets/produkte/heineken.webp" data-description="Helles Lager mit ausgewogener Malznote, feiner Hopfenherbe und frischem Abgang.">
+          <span class="item-photo"><img src="assets/produkte/klein/heineken.webp" width="255" height="191" loading="lazy" decoding="async" alt="" data-caption="Heineken · Servierbeispiel"></span>
           <span class="item-copy"><span class="item-name">Heineken</span><span class="item-size">0,3 L</span></span>
           <span class="item-price">3 €</span><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-expand"></use></svg>
         </button></li>
-        <li><button type="button" class="item" data-key="bier-3" aria-haspopup="dialog">
-          <span class="item-photo"><img src="assets/item-mixery.webp" width="103" height="373" loading="lazy" decoding="async" alt="" data-caption="Mixery"></span>
+        <li><button type="button" class="item" data-key="bier-3" aria-haspopup="dialog"
+          data-photo="assets/produkte/mixery.webp" data-description="MiXery verbindet Bier und Cola. Auf die Karamellsüße folgt eine leichte malzige Note.">
+          <span class="item-photo"><img src="assets/produkte/klein/mixery.webp" width="159" height="680" loading="lazy" decoding="async" alt="" data-caption="Mixery · Servierbeispiel"></span>
           <span class="item-copy"><span class="item-name">Mixery</span><span class="item-size">0,3 L</span></span>
           <span class="item-price">3 €</span><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-expand"></use></svg>
         </button></li>
-        <li><button type="button" class="item" data-key="bier-4" aria-haspopup="dialog">
-          <span class="item-photo"><img src="assets/item-desperados.webp" width="101" height="374" loading="lazy" decoding="async" alt="" data-caption="Desperados"></span>
+        <li><button type="button" class="item" data-key="bier-4" aria-haspopup="dialog"
+          data-photo="assets/produkte/desperados.webp" data-description="Ein helles Bier mit Tequila-Aroma. Leichte Süße verbindet sich mit einer würzigen Note.">
+          <span class="item-photo"><img src="assets/produkte/klein/desperados.webp" width="255" height="340" loading="lazy" decoding="async" alt="" data-caption="Desperados · Servierbeispiel"></span>
           <span class="item-copy"><span class="item-name">Desperados</span><span class="item-size">0,3 L</span></span>
           <span class="item-price">3 €</span><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-expand"></use></svg>
         </button></li>
-        <li><button type="button" class="item" data-key="bier-5" aria-haspopup="dialog">
-          <span class="item-photo"><img src="assets/item-corona.webp" width="86" height="355" loading="lazy" decoding="async" alt="" data-caption="Corona"></span>
+        <li><button type="button" class="item" data-key="bier-5" aria-haspopup="dialog"
+          data-photo="assets/produkte/corona.webp" data-description="Ein leichtes, goldfarbenes Lager mit zurückhaltender Bitterkeit und mildem Malzgeschmack.">
+          <span class="item-photo"><img src="assets/produkte/klein/corona.webp" width="255" height="490" loading="lazy" decoding="async" alt="" data-caption="Corona · Servierbeispiel"></span>
           <span class="item-copy"><span class="item-name">Corona</span><span class="item-size">0,3 L</span></span>
           <span class="item-price">3 €</span><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-expand"></use></svg>
         </button></li>
@@ -331,16 +385,19 @@
   </main>
   <footer id="zeiten" tabindex="-1">
     <div class="wrap footer-inner">
-      <div class="footer-brand"><span class="brand-crest"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-crown"></use></svg></span><div><span class="footer-wordmark">Black <i>&amp;</i> White</span><span class="footer-sub">Shisha Lounge</span></div></div>
+      <div class="footer-brand"><span class="brand-crest"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-crown"></use></svg></span><div><span class="footer-wordmark">Black <i>&amp;</i> White</span><span class="footer-sub">Shisha Lounge</span><a class="credits-link" href="bildnachweise.html">Bildnachweise</a></div></div>
       <div class="hours"><h2>Öffnungszeiten</h2><dl><div><dt>Sonntag – Donnerstag</dt><dd>15:00 – 00:00</dd></div><div><dt>Freitag &amp; Samstag</dt><dd>15:00 – 02:00</dd></div></dl></div>
       <a class="to-top" href="#anfang" aria-label="Zum Seitenanfang"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-up"></use></svg></a>
     </div>
   </footer>
-  <dialog id="detail" aria-labelledby="detail-name" aria-describedby="detail-meta">
+  <dialog id="detail" aria-labelledby="detail-name" aria-describedby="detail-description detail-meta detail-price">
     <div class="dialog-shell">
       <button class="dialog-close" type="button" aria-label="Details schließen" autofocus><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-close"></use></svg></button>
-      <div class="detail-visual"><img class="detail-image" alt=""></div>
-      <div class="detail-body"><span class="detail-category"></span><h2 id="detail-name"></h2><div class="detail-line"><span id="detail-meta"></span><strong class="detail-price"></strong></div></div>
+      <div class="detail-visual"><img class="detail-image" alt=""><button type="button" class="photo-retry" hidden>Großes Foto erneut laden</button></div>
+      <div class="detail-body"><span class="detail-category"></span><h2 id="detail-name"></h2>
+        <p id="detail-description"></p>
+        <div class="detail-line"><span id="detail-meta"></span><strong id="detail-price" class="detail-price"></strong></div>
+      </div>
     </div>
   </dialog>
 </body>

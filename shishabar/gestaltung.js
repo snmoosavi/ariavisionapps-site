@@ -101,7 +101,7 @@
       for (const card of menu.querySelectorAll(".item[data-key]")) {
         const key = card.dataset.key;
         const image = card.querySelector(".item-photo img");
-        const src = image?.getAttribute("src");
+        const src = card.dataset.photo || image?.getAttribute("src");
         const name = card.querySelector(".item-name")?.textContent.trim();
         if (!key || !src || !name || entries.has(key)) continue;
         probe.dataset.key = key;

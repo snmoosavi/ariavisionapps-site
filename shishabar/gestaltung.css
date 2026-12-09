@@ -52,6 +52,15 @@ button { cursor: pointer; padding: .5rem .9rem; }
 .primary:hover { background: #f4dbae; }
 .secondary:hover { border-color: var(--gold); }
 :focus-visible { outline: 2px solid #f7ce73; outline-offset: 3px; }
+:root[data-theme="light"] {
+  color-scheme: light; --paper: #2b261e; --muted: #60594d; --gold: #795424; --rule: #cabb9f;
+  background: #faf7f0;
+}
+[data-theme="light"] select { background: #fffdf7; border-color: #b7a688; }
+[data-theme="light"] .frame { background: #ece5d7; }
+[data-theme="light"] .primary { color: #fffaf0; }
+[data-theme="light"] .primary:hover { background: #654624; }
+[data-theme="light"] :focus-visible { outline-color: #835c28; }
 @media (max-width: 45rem) {
   .editor { grid-template-columns: 1fr; }
   .intro { margin-bottom: 1.3rem; }

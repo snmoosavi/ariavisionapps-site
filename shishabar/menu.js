@@ -106,32 +106,54 @@
 
   const dialog = document.getElementById("detail");
   const detailPhoto = dialog.querySelector(".detail-image");
+  const visual = dialog.querySelector(".detail-visual");
+  const retryPhoto = dialog.querySelector(".photo-retry");
   const closeButton = dialog.querySelector(".dialog-close");
   const price = dialog.querySelector(".detail-price");
   const modalSupport = typeof dialog.showModal === "function";
-  price.id = "detail-price";
-  dialog.setAttribute("aria-describedby", "detail-meta detail-price");
   let openedItem = null;
   let requestedItem = null;
   let busy = false;
   let transition;
+  let photoRequest = 0;
+  let largePhotoURL;
+
+  function loadLargePhoto(isRetry = false) {
+    const request = ++photoRequest;
+    retryPhoto.hidden = true;
+    const image = new Image();
+    image.decoding = "async";
+    image.onload = () => {
+      if (request === photoRequest) detailPhoto.src = image.src;
+    };
+    image.onerror = () => {
+      if (request === photoRequest) retryPhoto.hidden = false;
+    };
+    const url = new URL(largePhotoURL, document.baseURI);
+    if (isRetry) url.searchParams.set("retry", Date.now());
+    image.src = url.href;
+  }
+  retryPhoto.addEventListener("click", () => loadLargePhoto(true));
 
   function fillDetails(item, photo) {
     const section = item.closest(".menu-section");
     const caption = photo.dataset.caption || "";
     const size = item.querySelector(".item-size")?.textContent;
-    const note = caption.startsWith("Getränkeauswahl") ? "Foto der Getränkeauswahl" :
-      caption.startsWith("Fruchtmotiv") ? "Fruchtmotiv" : "";
     dialog.dataset.category = section.id;
     dialog.querySelector(".detail-category").textContent = section.querySelector("h2").textContent;
     dialog.querySelector("#detail-name").textContent = item.querySelector(".item-name").textContent;
+    dialog.querySelector("#detail-description").textContent = item.dataset.description;
     dialog.querySelector("#detail-meta").textContent = section.id === "shisha"
       ? "Preis pro Shisha"
-      : [size, note].filter(Boolean).join(" · ");
+      : size;
     price.textContent = item.querySelector(".item-price").textContent;
     detailPhoto.src = photo.currentSrc || photo.src;
     detailPhoto.alt = caption;
-    dialog.style.setProperty("--focus", getComputedStyle(photo).objectPosition);
+    visual.style.setProperty("--photo-background", "url(" + JSON.stringify(detailPhoto.src) + ")");
+    const ratio = Number(photo.getAttribute("width")) / Number(photo.getAttribute("height"));
+    visual.style.setProperty("--detail-ratio", Math.max(1.05, Math.min(1.85, ratio)));
+    largePhotoURL = item.dataset.photo;
+    loadLargePhoto();
   }
 
   function show() {
@@ -148,6 +170,7 @@
   }
 
   function hide(item) {
+    photoRequest++;
     if (modalSupport) dialog.close();
     else dialog.removeAttribute("open");
     document.documentElement.classList.remove("dialog-open");
