@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#155d49">
+<title>همو هترو | محاسبه‌گر پرورش گوسفند افشاری</title>
+<meta name="description" content="برآورد تعداد گوسفندان افشاری همو و هترو، سرمایه اولیه، هزینه خوراک و نگهداری، درآمد فروش و جریان نقدی سالانه با تنظیم پارامترهای گله.">
+<link rel="canonical" href="https://ariavisionapps.com/hemohetro/">
+<link rel="preload" href="vazirmatn.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="main.css">
+<script defer src="model.js"></script><script defer src="app.js"></script>
+</head>
+<body>
+<header><div class="wrap bar">
+  <a class="brand" href="#home"><img src="mark.svg" width="43" height="43" alt="">همو هترو</a>
+  <nav aria-label="بخش‌ها"><a class="current" href="#home">نمای کلی</a><a href="#report">گزارش سالانه</a><button data-action="help">راهنما</button></nav>
+  <div class="actions">
+    <button class="btn" data-action="save" aria-label="ذخیره و بازیابی طرح"><i data-icon="save"></i><span>ذخیره طرح</span></button>
+    <button class="btn primary" data-action="export"><i data-icon="download"></i>خروجی<span> گزارش</span></button>
+    <button class="mobile iconBtn" data-action="menu" aria-label="منو"><i data-icon="menu"></i></button>
+  </div>
+</div></header>
+<main class="wrap" id="home">
+  <section class="banner">
+    <div><h1>محاسبه‌گر پرورش گوسفند افشاری</h1>
+    <p>برآورد رشد گله، هزینه‌ها و درآمد فروش دام‌های همو و هترو</p>
+    <div class="scenario"><i data-icon="layers"></i><select id="scenario" aria-label="انتخاب سناریو"><option value="base">سناریوی پایه</option><option value="meat">فروش گوشتی</option><option value="old">بدون حذف و تلفات</option><option value="custom" hidden>سناریوی سفارشی</option></select><i data-icon="down"></i></div></div>
+  </section>
+  <noscript>برای اجرای محاسبات جاوااسکریپت مرورگر را فعال کنید.</noscript>
+  <div class="work">
+    <aside class="card settings" id="parameters">
+      <div class="settingsHead"><h2><i data-icon="sliders"></i>پارامترهای طرح</h2><button class="plain" data-action="reset"><i data-icon="rotate"></i>بازنشانی</button></div>
+      <div id="inputs"></div>
+      <p class="sideNote">قیمت‌ها برآورد نمونه به ارزش آذر ۱۴۰۵ هستند. مبالغ را با قیمت‌های محل پرورش جایگزین کنید.</p>
+    </aside>
+    <div class="results" id="results">
+      <div id="error" role="alert" hidden></div>
+      <div class="metrics" id="metrics" aria-live="polite"></div>
+      <section class="card chartCard" aria-labelledby="chartTitle">
+        <div class="chartHead"><h2 id="chartTitle">روند رشد گله</h2><div class="tabs" id="tabs" aria-label="نوع نمودار">
+          <button data-chart="flock" aria-pressed="true">تعداد دام</button><button data-chart="money" aria-pressed="false">هزینه و درآمد</button><button data-chart="cash" aria-pressed="false">جریان نقدی</button>
+        </div></div>
+        <div class="keyRow"><div id="legend"></div><span id="unit"></span></div>
+        <div class="plot" id="plot" tabindex="0" role="img" aria-label="نمودار سالانه"><canvas id="canvas"></canvas><div id="hover" hidden></div></div>
+      </section>
+      <section class="card finance"><div class="sectionHead"><h2><i data-icon="wallet"></i>جمع‌بندی مالی</h2><span id="range"></span></div><div id="balance"></div></section>
+      <section class="card report" id="report">
+        <div class="sectionHead"><h2><i data-icon="table"></i>گزارش سالانه</h2><button class="plain" data-action="csv"><i data-icon="download"></i>دانلود CSV</button></div>
+        <div class="tableWrap"><table><thead><tr><th>پایان دوره</th><th>بره سالم</th><th>کل گله</th><th>هزینه</th><th>درآمد</th><th>خالص نقدی</th><th></th></tr></thead><tbody id="data"></tbody></table></div>
+        <p class="fine">مبالغ به میلیون تومان است. برای دیدن جزئیات، ردیف هر سال را انتخاب کنید. تعداد دام میانگین آماری است.</p>
+      </section>
+    </div>
+  </div>
+  <div id="printParams"></div>
+  <footer><span>همو هترو · ابزار برنامه‌ریزی پرورش دام</span><button class="plain" data-action="help"><i data-icon="info"></i>فرض‌ها و روش محاسبه</button></footer>
+</main>
+<dialog id="dialog" aria-labelledby="dialogTitle"><div class="dialogHead"><h2 id="dialogTitle"></h2><button class="iconBtn" aria-label="بستن" data-action="close"><i data-icon="x"></i></button></div><div id="dialogBody"></div></dialog>
+<div id="toast" role="status" hidden></div>
+</body></html>
