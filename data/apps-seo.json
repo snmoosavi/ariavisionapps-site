@@ -1267,150 +1267,133 @@
       "slug": "voice-to-text-converter-pro",
       "appName": "Voice to Text Converter Pro",
       "shortName": "Voice to Text Converter Pro",
-      "primaryKeyword": "Transcribe Audio for Windows",
+      "primaryKeyword": "Offline transcription for Windows",
       "secondaryKeywords": [
-        "Utilities & tools",
-        "Voice to Text Converter Pro Windows app",
-        "🎙️ Accurate Speech-to-Text for audio & video",
-        "🌍 100+ Languages Supported",
-        "📁 Folder Batch Transcription (convert all files in a folder in one run)"
+        "speech to text",
+        "audio to Word",
+        "video subtitles",
+        "Whisper transcription"
       ],
-      "seoTitle": "Voice to Text Converter Pro - Transcribe Audio for Windows | Aria Vision",
-      "metaDescription": "Convert speech to text on Windows for notes, drafts, transcripts, and everyday documentation with a focused desktop app.",
+      "seoTitle": "Voice to Text Converter Pro | Offline Transcription for Windows",
+      "metaDescription": "Turn audio or video into Word, PDF and timed subtitles on Windows. Preview version 13’s offline model comparison and transcript playback.",
       "h1": "Voice to Text Converter Pro",
-      "shortDescription": "Transcribe audio and video into editable text, subtitles, translations, and export-ready document packs from a practical Windows workflow.",
-      "fullDescription": "Voice to Text Converter Pro helps convert meetings, lectures, interviews, podcasts, tutorials, and videos into text that can be edited, translated, subtitled, and exported.\n\nIt supports a workflow from media file to transcript, subtitle files, document exports, and organized output packs. That makes it useful for creators, students, researchers, and teams that work with recorded speech.\n\nInstead of juggling separate tools for transcription, subtitles, and exports, users can manage the process in one desktop app.",
+      "shortDescription": "Turn a recorded interview, lecture or video into an editable transcript on your PC. Save it as a Word document or export timed captions.",
+      "fullDescription": "Version 13 preview · Compare two offline models on the same 30 seconds. Replay a passage right from the transcript. Check Microsoft Store for the currently available version.\n\nOpen or drop a recording and choose the spoken language. Move the slider to a difficult passage and select Compare. Listen to the sample and choose Tiny or Base to convert the full file. Click in a passage and press F9 to replay it. Press Ctrl+S to save Word.",
       "category": "Utilities & tools",
       "operatingSystem": "Windows",
       "appVersion": null,
       "pricingType": null,
       "price": null,
       "currency": null,
-      "microsoftStoreUrl": "https://apps.microsoft.com/detail/9pgbj5b0f1s9?hl=en-US&gl=US",
+      "microsoftStoreUrl": "https://apps.microsoft.com/detail/9PGBJ5B0F1S9",
       "canonicalUrl": "https://ariavisionapps.com/apps/voice-to-text-converter-pro/",
-      "heroImage": "screenshots/screenshot-1.jpg",
+      "heroImage": "screenshots/v13-compare.webp",
       "screenshots": [
         {
-          "src": "screenshots/screenshot-1.jpg",
-          "caption": "Convert to Text and Translate it",
-          "alt": "Voice to Text Converter Pro transcript and translation workspace",
-          "width": 1919,
-          "height": 1023
+          "src": "screenshots/v13-compare.webp",
+          "alt": "Tiny and Base transcripts side by side with different words highlighted in amber",
+          "caption": "Compare two offline models",
+          "width": 1800,
+          "height": 1128
         },
         {
-          "src": "screenshots/screenshot-2.jpg",
-          "caption": "Convert all files in a folder in one run",
-          "alt": "Voice to Text Converter Pro batch transcription view for a folder of files",
-          "width": 1919,
-          "height": 1019
+          "src": "screenshots/v13-listen.webp",
+          "alt": "Selected passage in the transcript with playback set to three-quarter speed",
+          "caption": "Replay a passage",
+          "width": 1800,
+          "height": 1128
         },
         {
-          "src": "screenshots/screenshot-3.png",
-          "caption": "Online And Offline",
-          "alt": "Voice to Text Converter Pro online and offline transcription mode selector",
-          "width": 226,
-          "height": 231
+          "src": "screenshots/v13-word.webp",
+          "alt": "Transcript editor with the Save Word button and export options",
+          "caption": "Save an editable Word document",
+          "width": 1800,
+          "height": 1128
         },
         {
-          "src": "screenshots/screenshot-4.jpg",
-          "caption": "Support video files",
-          "alt": "Voice to Text Converter Pro video file transcription workflow",
-          "width": 1919,
-          "height": 1023
+          "src": "screenshots/v13-cues.webp",
+          "alt": "Numbered captions with start and end times below the playback slider",
+          "caption": "Review subtitle timing",
+          "width": 1800,
+          "height": 1128
         },
         {
-          "src": "screenshots/screenshot-5.jpg",
-          "caption": "Export as TXT, SRT, DOCX, or PDF",
-          "alt": "Voice to Text Converter Pro export options for TXT SRT DOCX and PDF",
-          "width": 1200,
-          "height": 879
+          "src": "screenshots/v13-replace.webp",
+          "alt": "Find and Replace fields above an editable transcript in light mode",
+          "caption": "Correct repeated words",
+          "width": 1800,
+          "height": 1128
         },
         {
-          "src": "screenshots/screenshot-6.jpg",
-          "caption": "Turn audio and video into text",
-          "alt": "Voice to Text Converter Pro audio and video transcript editor",
-          "width": 1712,
-          "height": 919
-        },
-        {
-          "src": "screenshots/screenshot-7.jpg",
-          "caption": "Create clean and editable subtitles",
-          "alt": "Voice to Text Converter Pro subtitle creation workspace",
-          "width": 1672,
-          "height": 941
-        },
-        {
-          "src": "screenshots/screenshot-8.jpg",
-          "caption": "Translate transcripts instantly",
-          "alt": "Voice to Text Converter Pro translation export workspace",
-          "width": 1672,
-          "height": 941
+          "src": "screenshots/v13-shift.webp",
+          "alt": "Imported field notes in the subtitle editor after a timing adjustment",
+          "caption": "Shift a subtitle track",
+          "width": 1800,
+          "height": 1128
         }
       ],
       "imageAltTexts": {
-        "screenshots/screenshot-1.jpg": "Voice to Text Converter Pro transcript and translation workspace",
-        "screenshots/screenshot-2.jpg": "Voice to Text Converter Pro batch transcription view for a folder of files",
-        "screenshots/screenshot-3.png": "Voice to Text Converter Pro online and offline transcription mode selector",
-        "screenshots/screenshot-4.jpg": "Voice to Text Converter Pro video file transcription workflow",
-        "screenshots/screenshot-5.jpg": "Voice to Text Converter Pro export options for TXT SRT DOCX and PDF",
-        "screenshots/screenshot-6.jpg": "Voice to Text Converter Pro audio and video transcript editor",
-        "screenshots/screenshot-7.jpg": "Voice to Text Converter Pro subtitle creation workspace",
-        "screenshots/screenshot-8.jpg": "Voice to Text Converter Pro translation export workspace"
+        "screenshots/v13-compare.webp": "Tiny and Base transcripts side by side with different words highlighted in amber",
+        "screenshots/v13-listen.webp": "Selected passage in the transcript with playback set to three-quarter speed",
+        "screenshots/v13-word.webp": "Transcript editor with the Save Word button and export options",
+        "screenshots/v13-cues.webp": "Numbered captions with start and end times below the playback slider",
+        "screenshots/v13-replace.webp": "Find and Replace fields above an editable transcript in light mode",
+        "screenshots/v13-shift.webp": "Imported field notes in the subtitle editor after a timing adjustment"
       },
       "keyFeatures": [
-        "\udf99 Accurate Speech-to-Text for audio & video",
-        "\udf0d 100+ Languages Supported",
-        "\udcc1 Folder Batch Transcription (convert all files in a folder in one run)",
-        "🧾 Per-File Text Export (one text file per media, saved next to the original)",
-        "\udd01 Built-in Translation to any language",
-        "Works Offline & Online for transcription and translation (as available)",
-        "Fast, reliable performance with a clean, simple workflow",
-        "Export as TXT, SRT, DOCX, or PDF",
-        "Added Export Pack with transcript, subtitles, document exports, translation files, and manifest",
-        "Improved video-to-text support with better MoviePy and FFmpeg handling",
-        "Added translation export inside Export Pack",
-        "Improved subtitle table readability and editing"
+        "Transcribe speech offline on a Windows PC",
+        "Choose from 16 spoken-language settings",
+        "Correct repeated words with Find and Replace",
+        "Export text, Word documents and PDFs",
+        "Import, edit and retime SRT or WebVTT captions",
+        "Save available outputs together in one folder"
       ],
       "useCases": [
-        "Support Windows power users workflows",
-        "Support operations teams workflows",
-        "Support office and support staff workflows"
+        "Interview transcripts",
+        "Lecture notes",
+        "Timed video subtitles"
       ],
       "targetUsers": [
-        "Windows power users",
-        "Operations teams",
-        "Office and support staff"
+        "Interviewers",
+        "Students",
+        "Video editors"
       ],
       "supportedFormats": [
         "TXT",
-        "SRT",
         "DOCX",
         "PDF",
-        "audio files",
-        "video files"
+        "SRT",
+        "WebVTT"
       ],
-      "offlineSupport": "Offline use is referenced in the existing page content.",
-      "privacySummary": "App-specific privacy details should be reviewed in the Microsoft Store privacy link or the linked privacy policy.",
+      "offlineSupport": "Included Tiny model. Version 13 adds Base for offline comparison.",
+      "privacySummary": "Local transcription and playback stay on your PC. Optional cloud features send audio or text to Google.",
       "systemRequirements": [
-        "Windows 10 version 14393.0 or higher",
-        "Available on: PC, Mobile, Surface Hub, HoloLens"
+        "Windows 10 version 1809 or later and Windows 11 on x64 PCs"
       ],
       "faqItems": [
         {
-          "question": "What can Voice to Text Converter Pro export?",
-          "answer": "The app is built to turn audio and video into text, subtitles, translations, and document-ready output for Windows workflows."
+          "question": "Does transcription work offline?",
+          "answer": "Yes. Tiny runs on your PC. Version 13 also includes Base, so you can compare both models without sending your audio anywhere. Small and Medium need a first download."
         },
         {
-          "question": "Is Voice to Text Converter Pro useful for video files?",
-          "answer": "Yes. Its description covers both audio and video conversion, making it useful when spoken media needs text or subtitle output."
+          "question": "Which model should I choose?",
+          "answer": "Try a section with names, numbers or background noise. Listen to the recording and compare the highlighted words. A larger model can take longer and may still make mistakes."
         },
         {
-          "question": "Which Aria Vision tools pair with Voice to Text Converter Pro?",
-          "answer": "Markdown to HTML Converter and Clipboard Universal fit related text cleanup, publishing, and reuse workflows."
+          "question": "Can I transcribe a video?",
+          "answer": "Yes. Open an MP4, MOV, MKV or WebM file with a readable audio track. You can also use audio files such as WAV, MP3, FLAC and M4A."
         },
         {
-          "question": "Where can I install Voice to Text Converter Pro?",
-          "answer": "Voice to Text Converter Pro is available from the Microsoft Store listing linked on this page."
+          "question": "Will a correction update my subtitles?",
+          "answer": "Transcript and subtitle edits are independent. Check the Subtitles tab before exporting SRT or WebVTT. You can also import an existing subtitle file and shift all its cues."
+        },
+        {
+          "question": "When does the app use the internet?",
+          "answer": "Optional Google Cloud Speech sends audio to Google and requires your own enabled API key. Charges may apply. Online translation sends text to Google Translate after confirmation. Additional model downloads use Hugging Face."
+        },
+        {
+          "question": "How can I save my work?",
+          "answer": "Export TXT, DOCX or PDF. An export pack groups the documents, available subtitles and translation with a manifest. The manifest contains local file paths, so review it before sharing."
         }
       ],
       "relatedAppSlugs": [
@@ -1421,21 +1404,21 @@
         "media-downloader-pro",
         "video-downloader-pro"
       ],
-      "lastUpdated": "2026-06-13",
+      "lastUpdated": "2026-12-24",
       "publishedDate": "2023-07-06",
-      "ogTitle": "Voice to Text Converter Pro - Transcribe Audio for Windows | Aria Vision",
-      "ogDescription": "Convert speech to text on Windows for notes, drafts, transcripts, and everyday documentation with a focused desktop app.",
-      "ogImage": "https://ariavisionapps.com/apps/voice-to-text-converter-pro/screenshots/screenshot-1.jpg",
-      "twitterTitle": "Voice to Text Converter Pro - Transcribe Audio for Windows | Aria Vision",
-      "twitterDescription": "Convert speech to text on Windows for notes, drafts, transcripts, and everyday documentation with a focused desktop app.",
+      "ogTitle": "Voice to Text Converter Pro | Offline Transcription for Windows",
+      "ogDescription": "Turn audio or video into Word, PDF and timed subtitles on Windows. Preview version 13’s offline model comparison and transcript playback.",
+      "ogImage": "https://ariavisionapps.com/apps/voice-to-text-converter-pro/screenshots/v13-social.jpg",
+      "twitterTitle": "Voice to Text Converter Pro | Offline Transcription for Windows",
+      "twitterDescription": "Turn audio or video into Word, PDF and timed subtitles on Windows. Preview version 13’s offline model comparison and transcript playback.",
       "schemaApplicationCategory": "Utilities & tools",
-      "storyHeading": "Move spoken content into usable text.",
-      "icon": "icon.png",
+      "storyHeading": "Listen before you choose a model",
+      "icon": "icon-v13.png",
       "privacyUrl": "https://doc-hosting.flycricket.io/voice-to-text-converter-privacy-policy/de2c38b7-f981-47d8-a9bf-778c75abfd4a/privacy",
       "supportUrl": "mailto:sn.moosavi@gmail.com",
-      "approximateSizeInBytes": 1038457118,
+      "approximateSizeInBytes": null,
       "externalRequirements": [
-        "FFmpeg or media handling components may be required for some video-to-text workflows, as reflected in the existing product notes."
+        "Internet access for optional services and additional model downloads"
       ]
     },
     {
