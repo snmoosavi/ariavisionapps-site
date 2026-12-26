@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SQL Optimizer | Oracle Plan Comparison and SQL Review for Windows</title>
+  <meta name="description" content="Review SQL locally on Windows. Preview the SQL Optimizer 3.0 row report for comparing Oracle 19c execution plans and finding missing runtime statistics.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://ariavisionapps.com/apps/sql-optimizer/">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="SQL Optimizer | Oracle Plan Comparison and SQL Review for Windows">
+  <meta property="og:description" content="Review SQL locally on Windows. Preview the SQL Optimizer 3.0 row report for comparing Oracle 19c execution plans and finding missing runtime statistics.">
+  <meta property="og:url" content="https://ariavisionapps.com/apps/sql-optimizer/">
+  <meta property="og:image" content="https://ariavisionapps.com/apps/sql-optimizer/screenshots/plan-comparison-1440.webp">
+  <meta property="og:site_name" content="Aria Vision Apps">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="SQL Optimizer | Oracle Plan Comparison and SQL Review for Windows">
+  <meta name="twitter:description" content="Review SQL locally on Windows. Preview the SQL Optimizer 3.0 row report for comparing Oracle 19c execution plans and finding missing runtime statistics.">
+  <meta name="twitter:image" content="https://ariavisionapps.com/apps/sql-optimizer/screenshots/plan-comparison-1440.webp">
+  <meta name="theme-color" content="#f7f9ff">
+  <link rel="icon" href="../../assets/icons/aria-vision.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;family=Plus+Jakarta+Sans:wght@500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../css/style.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://ariavisionapps.com/#organization","name":"Aria Vision","url":"https://ariavisionapps.com/","logo":"https://ariavisionapps.com/assets/icons/aria-vision.svg","contactPoint":{"@type":"ContactPoint","email":"sn.moosavi@gmail.com","contactType":"customer support"}},{"@type":"SoftwareApplication","@id":"https://ariavisionapps.com/apps/sql-optimizer/#softwareapplication","name":"SQL Optimizer","description":"Review SQL locally on Windows. Preview the SQL Optimizer 3.0 row report for comparing Oracle 19c execution plans and finding missing runtime statistics.","applicationCategory":"DeveloperApplication","operatingSystem":"Windows 10 or Windows 11 (x64)","url":"https://ariavisionapps.com/apps/sql-optimizer/","downloadUrl":"https://apps.microsoft.com/detail/9MSPNPKB6V13?cid=avsqlrows","image":"https://ariavisionapps.com/apps/sql-optimizer/icon.png","screenshot":["https://ariavisionapps.com/apps/sql-optimizer/screenshots/plan-comparison-1440.webp","https://ariavisionapps.com/apps/sql-optimizer/screenshots/rows-1440.webp","https://ariavisionapps.com/apps/sql-optimizer/screenshots/missing-1440.webp","https://ariavisionapps.com/apps/sql-optimizer/screenshots/workspace-1440.webp","https://ariavisionapps.com/apps/sql-optimizer/screenshots/map-1440.webp","https://ariavisionapps.com/apps/sql-optimizer/screenshots/draft-1440.webp"],"featureList":["Check a selection or a full script with F5","Review Oracle, SQL Server, PostgreSQL and MySQL queries","Navigate by statement, priority or text","Check for missing joins and filters on outer joins","Compare findings before and after a draft edit","Undo a change after applying it","Explore sample queries and plans offline","Choose a light, dark or system theme"],"publisher":{"@id":"https://ariavisionapps.com/#organization"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://ariavisionapps.com/"},{"@type":"ListItem","position":2,"name":"Apps","item":"https://ariavisionapps.com/#apps"},{"@type":"ListItem","position":3,"name":"Developer tools","item":"https://ariavisionapps.com/categories/developer-tools/"},{"@type":"ListItem","position":4,"name":"SQL Optimizer","item":"https://ariavisionapps.com/apps/sql-optimizer/"}]},{"@type":"FAQPage","@id":"https://ariavisionapps.com/apps/sql-optimizer/#faq","mainEntity":[{"@type":"Question","name":"Which version includes the row report?","acceptedAnswer":{"@type":"Answer","text":"The report and its two sample plans are part of version 3.0. Check the version available in your region on Microsoft Store. Earlier versions support SQL review without this report."}},{"@type":"Question","name":"Can I work without database access?","acceptedAnswer":{"@type":"Answer","text":"Yes. Use local scripts and saved plan text or try the fictional examples. The editor never runs your SQL. Optional live Oracle diagnostics require your own credentials and permissions."}},{"@type":"Question","name":"What does a missing row count mean?","acceptedAnswer":{"@type":"Answer","text":"The plan may contain estimates without runtime statistics. The 3.0 report leaves the measurement unknown. A measured zero has its own meaning."}},{"@type":"Question","name":"What can I share with a colleague?","acceptedAnswer":{"@type":"Answer","text":"The 3.0 masked HTML report keeps numeric results and common operation types. It leaves out SQL, object names, predicates and plan hashes. Check the numbers before sharing. The separate detailed report includes source material."}},{"@type":"Question","name":"Does a closer estimate mean my query got faster?","acceptedAnswer":{"@type":"Answer","text":"No. Compare elapsed time and resource usage on representative data. Confirm that the operations you compare do the same work."}},{"@type":"Question","name":"Which Windows PCs are supported?","acceptedAnswer":{"@type":"Answer","text":"SQL Optimizer 3.0 targets x64 PCs running Windows 10 version 1809 or later, including Windows 11."}}]}]}</script>
+</head>
+<body class="detail-page">
+
+  <header class="site-header">
+    <a class="brand" href="../../">
+      <span class="brand-mark">AV</span>
+      <span>
+        <strong>Aria Vision</strong>
+        <small>Premium Windows apps</small>
+      </span>
+    </a>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="../../#apps">Apps</a>
+      <a href="../../#solutions">Solutions</a>
+      <a href="../../#about">About</a>
+      <a href="../../#contact">Contact</a>
+    </nav>
+  </header>
+  <main>
+    <section class="product-hero">
+      <div class="hero-aurora" aria-hidden="true"></div>
+      <nav class="container breadcrumb" aria-label="Breadcrumb">
+        <ol>
+          <li><a href="../../">Home</a></li>
+          <li><a href="../../#apps">Apps</a></li>
+          <li><a href="../../categories/developer-tools/">Developer tools</a></li>
+          <li aria-current="page">SQL Optimizer</li>
+        </ol>
+        <a class="back-link" href="../../#apps">Back to all apps</a>
+      </nav>
+      <div class="container detail-hero-grid">
+        <div class="detail-copy reveal">
+          <img class="detail-icon" src="icon.png" alt="SQL Optimizer icon" width="300" height="300">
+          <p class="eyebrow">SQL review for Windows</p>
+          <h1>SQL Optimizer</h1>
+          <p class="lead">Find the join behind an unexpected row count. Compare Oracle execution plans and review SQL changes side by side on your Windows PC.</p>
+          <div class="hero-actions">
+            <a class="button primary" href="https://apps.microsoft.com/detail/9MSPNPKB6V13?cid=avsqlrows" target="_blank" rel="noopener">View on Microsoft Store</a>
+            <a class="button secondary" href="#screenshots">See screenshots</a>
+          </div>
+          <div class="audience-chips" aria-label="Common uses"><span>Local SQL checks</span><span>Oracle plans</span><span>Draft review</span></div>
+        </div>
+        <figure class="hero-screenshot reveal delay-1">
+          <button class="image-open" type="button" data-image="screenshots/plan-comparison-1440.webp" data-fallback="screenshots/plan-comparison-480.webp" data-caption="Version 3.0 preview. Spot a 1,200x gap in the fictional Oracle plans." aria-label="Enlarge the selected SQL Optimizer screenshot">
+            <img id="mainScreenshot" src="screenshots/plan-comparison-720.webp" data-fallback="screenshots/plan-comparison-480.webp" alt="Version 3.0 preview. Spot a 1,200x gap in the fictional Oracle plans." width="720" height="405" fetchpriority="high">
+          </button>
+          <figcaption id="mainScreenshotCaption">Version 3.0 preview. Spot a 1,200x gap in the fictional Oracle plans.</figcaption>
+        </figure>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container promo-layout">
+        <article class="app-main">
+          <p class="eyebrow">Preview of version 3.0</p>
+          <h2>Oracle estimated 40 rows. The join returned 48,000.</h2>
+          <p>In the offline demo, a join starts once and returns 1,200 times the estimated rows. Open <strong>Row report</strong> to find the gap, then jump back to the operation and inspect its predicates.</p>
+          <p>Repeated operations need a different calculation. If an operation starts 20 times and returns 200 rows in total, compare the estimate with <strong>10 rows per start</strong>. The report handles this calculation for you.</p>
+        </article>
+        <aside class="promo-panel">
+          <span class="panel-kicker">Two fictional Oracle 19c plans</span>
+          <h3>What changed between runs?</h3>
+          <ul><li>Filter for gaps of 10x or more.</li><li>Look for missing measurements and unmatched steps.</li><li>Check each suggested pair against both source trees.</li></ul>
+        </aside>
+      </div>
+    </section>
+    <section class="section editorial-section">
+      <div class="container editorial-layout">
+        <article class="workflow-article">
+          <p class="eyebrow">Review a script</p>
+          <h2>Where did the missing customers go?</h2>
+          <p>A report should include customers with no orders. A filter on the orders table in the WHERE clause can drop those customers after a LEFT JOIN.</p>
+          <p>Select the query and press F5. Follow the finding to the filter. Try moving the condition into the join in a draft, compare the findings and test the changed query on representative data.</p>
+        </article>
+        <aside class="workflow-notes" aria-label="Plan comparison">
+          <h3>Already have plan text?</h3>
+          <ul><li>Paste a saved DBMS_XPLAN table on each side.</li><li>Build both trees and inspect the operations.</li><li>In 3.0, export a masked HTML report for review.</li></ul>
+        </aside>
+      </div>
+    </section>
+    <section class="section soft" id="screenshots">
+      <div class="container section-heading center">
+        <p class="eyebrow">Screenshots</p>
+        <h2>Explore the SQL Optimizer 3.0 preview</h2>
+        <p>Select an image to inspect the controls and sample data.</p>
+      </div>
+      <div class="container screenshot-grid">
+        <button class="screenshot-thumb is-active" type="button" data-image="screenshots/plan-comparison-1440.webp" data-fallback="screenshots/plan-comparison-480.webp" data-caption="Version 3.0 preview. Spot a 1,200x gap in the fictional Oracle plans." aria-label="Open preview. Version 3.0 preview. Spot a 1,200x gap in the fictional Oracle plans.">
+          <img src="screenshots/plan-comparison-480.webp" data-fallback="screenshots/plan-comparison-720.webp" alt="Version 3.0 preview. Spot a 1,200x gap in the fictional Oracle plans." width="480" height="270" loading="lazy">
+          <span>Version 3.0 preview. Spot a 1,200x gap in the fictional Oracle plans.</span>
+        </button>
+        <button class="screenshot-thumb" type="button" data-image="screenshots/rows-1440.webp" data-fallback="screenshots/rows-480.webp" data-caption="Compare estimated rows with actual rows per start in the 3.0 report." aria-label="Open preview. Compare estimated rows with actual rows per start in the 3.0 report.">
+          <img src="screenshots/rows-480.webp" data-fallback="screenshots/rows-720.webp" alt="Compare estimated rows with actual rows per start in the 3.0 report." width="480" height="306" loading="lazy">
+          <span>Compare estimated rows with actual rows per start in the 3.0 report.</span>
+        </button>
+        <button class="screenshot-thumb" type="button" data-image="screenshots/missing-1440.webp" data-fallback="screenshots/missing-480.webp" data-caption="Isolate missing measurements in the 3.0 report." aria-label="Open preview. Isolate missing measurements in the 3.0 report.">
+          <img src="screenshots/missing-480.webp" data-fallback="screenshots/missing-720.webp" alt="Isolate missing measurements in the 3.0 report." width="480" height="306" loading="lazy">
+          <span>Isolate missing measurements in the 3.0 report.</span>
+        </button>
+        <button class="screenshot-thumb" type="button" data-image="screenshots/workspace-1440.webp" data-fallback="screenshots/workspace-480.webp" data-caption="Inspect findings beside your SQL in dark mode." aria-label="Open preview. Inspect findings beside your SQL in dark mode.">
+          <img src="screenshots/workspace-480.webp" data-fallback="screenshots/workspace-720.webp" alt="Inspect findings beside your SQL in dark mode." width="480" height="306" loading="lazy">
+          <span>Inspect findings beside your SQL in dark mode.</span>
+        </button>
+        <button class="screenshot-thumb" type="button" data-image="screenshots/map-1440.webp" data-fallback="screenshots/map-480.webp" data-caption="Use the statement map to navigate a script." aria-label="Open preview. Use the statement map to navigate a script.">
+          <img src="screenshots/map-480.webp" data-fallback="screenshots/map-720.webp" alt="Use the statement map to navigate a script." width="480" height="306" loading="lazy">
+          <span>Use the statement map to navigate a script.</span>
+        </button>
+        <button class="screenshot-thumb" type="button" data-image="screenshots/draft-1440.webp" data-fallback="screenshots/draft-480.webp" data-caption="Check the suggested change before you apply it." aria-label="Open preview. Check the suggested change before you apply it.">
+          <img src="screenshots/draft-480.webp" data-fallback="screenshots/draft-720.webp" alt="Check the suggested change before you apply it." width="480" height="306" loading="lazy">
+          <span>Check the suggested change before you apply it.</span>
+        </button>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container feature-stage">
+        <div><p class="eyebrow">Key features</p><h2>Review a change before you apply it</h2></div>
+        <ul class="feature-list"><li>Check a selection or a full script with F5</li><li>Review Oracle, SQL Server, PostgreSQL and MySQL queries</li><li>Navigate by statement, priority or text</li><li>Check for missing joins and filters on outer joins</li><li>Compare findings before and after a draft edit</li><li>Undo a change after applying it</li><li>Explore sample queries and plans offline</li><li>Choose a light, dark or system theme</li></ul>
+      </div>
+    </section>
+    <section class="section soft" id="faq">
+      <div class="container section-heading center">
+        <p class="eyebrow">FAQ</p><h2>Questions about SQL Optimizer</h2>
+      </div>
+      <div class="container value-grid faq-grid">
+        <article><span>01</span><h3>Which version includes the row report?</h3><p>The report and its two sample plans are part of version 3.0. Check the version available in your region on Microsoft Store. Earlier versions support SQL review without this report.</p></article>
+        <article><span>02</span><h3>Can I work without database access?</h3><p>Yes. Use local scripts and saved plan text or try the fictional examples. The editor never runs your SQL. Optional live Oracle diagnostics require your own credentials and permissions.</p></article>
+        <article><span>03</span><h3>What does a missing row count mean?</h3><p>The plan may contain estimates without runtime statistics. The 3.0 report leaves the measurement unknown. A measured zero has its own meaning.</p></article>
+        <article><span>04</span><h3>What can I share with a colleague?</h3><p>The 3.0 masked HTML report keeps numeric results and common operation types. It leaves out SQL, object names, predicates and plan hashes. Check the numbers before sharing. The separate detailed report includes source material.</p></article>
+        <article><span>05</span><h3>Does a closer estimate mean my query got faster?</h3><p>No. Compare elapsed time and resource usage on representative data. Confirm that the operations you compare do the same work.</p></article>
+        <article><span>06</span><h3>Which Windows PCs are supported?</h3><p>SQL Optimizer 3.0 targets x64 PCs running Windows 10 version 1809 or later, including Windows 11.</p></article>
+      </div>
+    </section>
+
+    <section class="section dark-section">
+      <div class="container split">
+        <div>
+          <p class="eyebrow">Get the app</p>
+          <h2>Get SQL Optimizer for Windows</h2>
+        </div>
+        <div class="link-stack">
+          <a href="https://apps.microsoft.com/detail/9MSPNPKB6V13?cid=avsqlrows" target="_blank" rel="noopener">Microsoft Store listing</a>
+          <a href="https://snmoosavi.github.io/privacy-policy/sql-optimizer/">App privacy policy</a>
+          <a href="mailto:sn.moosavi@gmail.com" target="_blank" rel="noopener">sn.moosavi@gmail.com</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand footer-brand" href="../../">
+          <span class="brand-mark">AV</span>
+          <span><strong>Aria Vision</strong><small>Windows apps on Microsoft Store</small></span>
+        </a>
+        <p>Official portfolio for Aria Vision Windows apps, with clear product pages, screenshots, FAQs, and Microsoft Store links.</p>
+      </div>
+      <div>
+        <strong>Explore</strong>
+        <a href="../../#apps">Apps</a>
+        <a href="../../#solutions">Solutions</a>
+        <a href="../../#about">About</a>
+        <a href="../../#contact">Contact</a>
+        <a href="../../privacy/">Privacy</a>
+      </div>
+      <div>
+        <strong>Categories</strong>
+        <a href="../../categories/developer-tools/">Developer tools</a>
+        <a href="../../categories/productivity/">Productivity</a>
+        <a href="../../categories/utilities-and-tools/">Utilities &amp; tools</a>
+        <a href="../../categories/photo-and-video/">Photo &amp; video</a>
+        <a href="../../categories/security/">Security</a>
+        <a href="../../categories/education/">Education</a>
+      </div>
+      <div>
+        <strong>Store</strong>
+        <a href="https://apps.microsoft.com/search/publisher?name=Aria+Vision&amp;hl=en-US&amp;gl=US" target="_blank" rel="noopener">Publisher page</a>
+        <a href="../../sitemap.xml">Sitemap</a>
+        <a href="mailto:sn.moosavi@gmail.com">sn.moosavi@gmail.com</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">&copy; 2026 Aria Vision. Windows apps published on Microsoft Store.</div>
+  </footer>
+  <script src="../../js/main.js"></script>
+  <script>
+    const preview = document.querySelector('.image-open')
+    document.querySelectorAll('.screenshot-thumb').forEach(button => {
+      button.addEventListener('click', () => {
+        preview.dataset.image = button.dataset.image
+        preview.dataset.caption = button.dataset.caption
+        preview.dataset.fallback = button.dataset.fallback
+      })
+    })
+  </script>
+</body>
+</html>

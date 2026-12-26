@@ -1,0 +1,67 @@
+{
+  "productId": "9MSPNPKB6V13",
+  "title": "SQL Optimizer",
+  "category": "Developer tools",
+  "shortDescription": "Review SQL scripts locally, compare Oracle execution plans and check a draft before changing the original.",
+  "description": "Find the join behind an unexpected row count. Compare Oracle execution plans and review SQL changes side by side on your Windows PC.",
+  "features": [
+    "Check a selection or a full script with F5",
+    "Review Oracle, SQL Server, PostgreSQL and MySQL queries",
+    "Navigate by statement, priority or text",
+    "Check for missing joins and filters on outer joins",
+    "Compare findings before and after a draft edit",
+    "Undo a change after applying it",
+    "Explore sample queries and plans offline",
+    "Choose a light, dark or system theme"
+  ],
+  "storeUrl": "https://apps.microsoft.com/detail/9MSPNPKB6V13?cid=avsqlrows",
+  "icon": "icon.png",
+  "iconSourceUrl": "https://ariavisionapps.com/apps/sql-optimizer/icon.png",
+  "screenshots": [
+    {
+      "file": "screenshots/plan-comparison-1440.webp",
+      "sourceUrl": "https://ariavisionapps.com/apps/sql-optimizer/screenshots/plan-comparison-1440.webp",
+      "caption": "Version 3.0 preview. Spot a 1,200x gap in the fictional Oracle plans.",
+      "width": 1440,
+      "height": 810
+    },
+    {
+      "file": "screenshots/rows-1440.webp",
+      "sourceUrl": "https://ariavisionapps.com/apps/sql-optimizer/screenshots/rows-1440.webp",
+      "caption": "Compare estimated rows with actual rows per start in the 3.0 report.",
+      "width": 1440,
+      "height": 917
+    },
+    {
+      "file": "screenshots/missing-1440.webp",
+      "sourceUrl": "https://ariavisionapps.com/apps/sql-optimizer/screenshots/missing-1440.webp",
+      "caption": "Isolate missing measurements in the 3.0 report.",
+      "width": 1440,
+      "height": 917
+    },
+    {
+      "file": "screenshots/workspace-1440.webp",
+      "sourceUrl": "https://ariavisionapps.com/apps/sql-optimizer/screenshots/workspace-1440.webp",
+      "caption": "Inspect findings beside your SQL in dark mode.",
+      "width": 1440,
+      "height": 917
+    },
+    {
+      "file": "screenshots/map-1440.webp",
+      "sourceUrl": "https://ariavisionapps.com/apps/sql-optimizer/screenshots/map-1440.webp",
+      "caption": "Use the statement map to navigate a script.",
+      "width": 1440,
+      "height": 917
+    },
+    {
+      "file": "screenshots/draft-1440.webp",
+      "sourceUrl": "https://ariavisionapps.com/apps/sql-optimizer/screenshots/draft-1440.webp",
+      "caption": "Check the suggested change before you apply it.",
+      "width": 1440,
+      "height": 917
+    }
+  ],
+  "privacyUrl": "https://snmoosavi.github.io/privacy-policy/sql-optimizer/",
+  "appWebsiteUrl": "https://ariavisionapps.com/apps/sql-optimizer/",
+  "previewVersion": "3.0.0.0"
+}
