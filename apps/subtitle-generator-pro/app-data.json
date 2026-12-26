@@ -7,18 +7,16 @@
   "categories": [
     "Photo & video"
   ],
-  "shortDescription": "Create accurate subtitles locally with faster-whisper, edit timing and style, then export or burn them into video-without sending your media to the cloud.",
-  "description": "Subtitle Generator Pro turns audio and video into polished subtitles on your Windows PC. Transcribe locally with faster-whisper, review every segment in a precise editor, style captions with a live video preview, and export professional subtitle files or finished videos.\n\nWork confidently with multilingual content, including English, Persian, Arabic, Azerbaijani, Turkish, and other languages supported by the transcription engine. Automatic text direction keeps RTL and LTR subtitles readable, even when they contain mixed English text, numbers, and punctuation.\n\nChoose your spoken language or use automatic detection, select the subtitle language independently, and tune the Whisper model, accuracy, CPU, or CUDA settings for your system. Long operations stay responsive and can be cancelled safely.\n\nEdit text and timing with split, merge, duplicate, shift, search, replace, undo, and redo. Built-in quality checks flag overlaps, invalid durations, empty captions, and excessive reading speed.\n\nImport SRT, VTT, and ASS files. Export SRT, VTT, ASS, and TXT, or use FFmpeg to burn subtitles into video and create supported soft-subtitle tracks. Complete styling controls cover typography, colors, opacity, outline, shadow, background, spacing, safe areas, alignment, RTL/LTR direction, and exact placement.\n\nProjects include autosave and crash recovery, so your work stays protected. Your media remains on your device during transcription. A network connection may be needed only to download a selected transcription model that is not already installed.",
+  "shortDescription": "Turn speech into subtitles on your PC. Version 3 preview · Caption a series of lessons with one glossary and style, then review each video on its own timeline.",
+  "description": "Version 3 preview\\n\\nA course can mention the same name dozens of times. In version 3, add a spelling rule once and use it across the recordings. Each file gets a separate folder so you can revise one lesson without touching the others.\\n\\nFor a series called First Light, enter first light = First Light. The glossary changes whole words or phrases inside a single caption after transcription. Check the preview and save your glossary for the next course.\\n\\nSRT and WebVTT carry the words and timing. For a consistent look, choose styled ASS or open a project and burn captions into an MP4.",
   "features": [
-    "Local faster-whisper transcription",
-    "Audio and video subtitle generation",
-    "Segment editor for text and timing",
-    "Split, merge, duplicate, shift, search, and replace",
-    "Quality checks for overlaps, durations, and reading speed",
-    "RTL and LTR subtitle direction support",
-    "SRT, VTT, ASS, and TXT import/export",
-    "Subtitle burn-in with FFmpeg",
-    "Autosave and crash recovery"
+    "Transcribe offline with the included Whisper Tiny model",
+    "Jump to a line and edit its timing",
+    "Check overlaps and reading speed",
+    "Save SRT, WebVTT, ASS or plain text",
+    "Burn captions into an MP4",
+    "Version 3 · Queue up to 100 supported files",
+    "Version 3 · Reuse one glossary and style across a course"
   ],
   "targetUsers": [
     "video creators",
@@ -27,39 +25,76 @@
     "subtitle teams"
   ],
   "benefits": [
-    "Keep media on the Windows device during transcription",
-    "Edit timing and text before export",
-    "Style captions with a live preview",
-    "Export subtitle files or burn captions into video"
+    "Transcribe offline with the included Whisper Tiny model",
+    "Jump to a line and edit its timing",
+    "Check overlaps and reading speed",
+    "Save SRT, WebVTT, ASS or plain text",
+    "Burn captions into an MP4"
   ],
-  "storeUrl": "https://apps.microsoft.com/detail/9ntppd9k0llw?hl=en-US&gl=US",
+  "storeUrl": "https://apps.microsoft.com/detail/9NTPPD9K0LLW?cid=avsgseries",
   "icon": "icon.png",
   "screenshots": [
     {
-      "file": "screenshots/screenshot-1.jpg",
-      "sourceUrl": "https://store-images.s-microsoft.com/image/apps.9792.14409738344032136.38afeccb-1536-4d43-8c1e-06213dcabeb4.adb45554-84c7-461c-abe3-1ae70f4b6f27",
-      "caption": "Subtitle Generator Pro screenshot 1",
+      "file": "screenshots/v3-series.png",
+      "sourceUrl": "https://ariavisionapps.com/apps/subtitle-generator-pro/screenshots/v3-series.png",
+      "caption": "Caption a series of videos with one glossary and style.",
+      "alt": "Three finished videos in the Batch queue with a shared glossary and a yellow subtitle preview",
       "width": 1920,
       "height": 1080
     },
     {
-      "file": "screenshots/screenshot-2.jpg",
-      "sourceUrl": "https://store-images.s-microsoft.com/image/apps.25812.14409738344032136.38afeccb-1536-4d43-8c1e-06213dcabeb4.1d4bed1a-5b08-4220-91d7-225ae3d3fb4f",
-      "caption": "Subtitle Generator Pro screenshot 2",
+      "file": "screenshots/v3-offline.png",
+      "sourceUrl": "https://ariavisionapps.com/apps/subtitle-generator-pro/screenshots/v3-offline.png",
+      "caption": "Turn speech into subtitles on your PC with the included model.",
+      "alt": "Offline speech settings and a captioned lighthouse video in the Windows editor",
       "width": 1920,
       "height": 1080
     },
     {
-      "file": "screenshots/screenshot-3.jpg",
-      "sourceUrl": "https://store-images.s-microsoft.com/image/apps.50632.14409738344032136.38afeccb-1536-4d43-8c1e-06213dcabeb4.6df6dc17-4a5d-481e-b2ab-48b8ecd40176",
-      "caption": "Subtitle Generator Pro screenshot 3",
+      "file": "screenshots/v3-timing.png",
+      "sourceUrl": "https://ariavisionapps.com/apps/subtitle-generator-pro/screenshots/v3-timing.png",
+      "caption": "Select a line and adjust its timing against the preview.",
+      "alt": "The selected caption, start and end times, video preview and caption timeline",
       "width": 1920,
       "height": 1080
     },
     {
-      "file": "screenshots/screenshot-4.jpg",
-      "sourceUrl": "https://store-images.s-microsoft.com/image/apps.17937.14409738344032136.38afeccb-1536-4d43-8c1e-06213dcabeb4.01a3e424-ccea-4388-a7ef-e762477962b5",
-      "caption": "Subtitle Generator Pro screenshot 4",
+      "file": "screenshots/v3-glossary.png",
+      "sourceUrl": "https://ariavisionapps.com/apps/subtitle-generator-pro/screenshots/v3-glossary.png",
+      "caption": "Reuse the same spelling for names across your recordings.",
+      "alt": "The glossary changes first light to First Light in the sample preview",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "screenshots/v3-style.png",
+      "sourceUrl": "https://ariavisionapps.com/apps/subtitle-generator-pro/screenshots/v3-style.png",
+      "caption": "Preview the font, color and placement before export.",
+      "alt": "The Lemon preset applies yellow lettering to the words The water was still",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "screenshots/v3-review.png",
+      "sourceUrl": "https://ariavisionapps.com/apps/subtitle-generator-pro/screenshots/v3-review.png",
+      "caption": "Spot overlapping captions and lines that go by too quickly.",
+      "alt": "Two overlapping captions and a fast line flagged in the editor",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "screenshots/v3-search.png",
+      "sourceUrl": "https://ariavisionapps.com/apps/subtitle-generator-pro/screenshots/v3-search.png",
+      "caption": "Search the transcript and jump straight to the matching moment.",
+      "alt": "Search results for boats in the light theme alongside a sailboat at sunrise",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "screenshots/v3-export.png",
+      "sourceUrl": "https://ariavisionapps.com/apps/subtitle-generator-pro/screenshots/v3-export.png",
+      "caption": "Burn captions into an MP4 or export a separate subtitle file.",
+      "alt": "Burned MP4 selected in the export tab below the caption preview",
       "width": 1920,
       "height": 1080
     }
@@ -68,7 +103,7 @@
   "lastUpdateDateUtc": "2026-07-24T09:10:16.8516753Z",
   "version": "",
   "approximateSizeInBytes": null,
-  "privacyUrl": "https://ariavisionapps.com/privacy/",
+  "privacyUrl": "https://ariavisionapps.com/apps/subtitle-generator-pro/privacy/",
   "appWebsiteUrl": "https://ariavisionapps.com/apps/subtitle-generator-pro/",
   "supportUris": [
     {
@@ -82,10 +117,10 @@
       "items": [
         {
           "name": "OS",
-          "description": "Windows 10 or later"
+          "description": "Windows 10 version 1809 or later, or Windows 11 on x64"
         }
       ]
     }
   },
   "iconSourceUrl": "https://store-images.s-microsoft.com/image/apps.63890.14409738344032136.38afeccb-1536-4d43-8c1e-06213dcabeb4.747fe7af-43e2-4bcb-ab27-96780630d83d"
-}
+}\n

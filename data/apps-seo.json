@@ -3930,7 +3930,7 @@
       "slug": "subtitle-generator-pro",
       "appName": "Subtitle Generator Pro",
       "shortName": "Subtitle Generator Pro",
-      "primaryKeyword": "Create Local Subtitles for Windows",
+      "primaryKeyword": "Offline subtitle generator for Windows",
       "secondaryKeywords": [
         "Photo & video",
         "Subtitle Generator Pro Windows app",
@@ -3938,66 +3938,96 @@
         "Audio and video subtitle generation",
         "Segment editor for text and timing"
       ],
-      "seoTitle": "Subtitle Generator Pro - Create Local Subtitles for Windows | Aria Vision",
-      "metaDescription": "Generate, edit, style, and export subtitles locally on Windows with faster-whisper transcription, timing tools, quality checks, and video burn-in.",
+      "seoTitle": "Subtitle Generator Pro for Windows | Offline Video Captions",
+      "metaDescription": "Create subtitles offline on Windows, edit timing and export SRT or captioned MP4. Preview batch captions with one glossary for a whole course.",
       "h1": "Subtitle Generator Pro",
-      "shortDescription": "Generate, edit, style, export, and burn subtitles into video with local faster-whisper transcription and a precise Windows editing workflow.",
-      "fullDescription": "Subtitle Generator Pro is designed for creators who need accurate captions without sending media to a cloud workflow.\n\nTranscribe audio or video locally, review every segment in a subtitle editor, adjust timing, and style captions with a live video preview.\n\nThe app supports SRT, VTT, ASS, and TXT export, plus FFmpeg workflows for burning subtitles into video or creating supported soft-subtitle tracks.",
+      "shortDescription": "Turn speech into subtitles on your PC. Version 3 preview · Caption a series of lessons with one glossary and style, then review each video on its own timeline.",
+      "fullDescription": "Version 3 preview\n\nA course can mention the same name dozens of times. In version 3, add a spelling rule once and use it across the recordings. Each file gets a separate folder so you can revise one lesson without touching the others.\n\nFor a series called First Light, enter first light = First Light. The glossary changes whole words or phrases inside a single caption after transcription. Check the preview and save your glossary for the next course.\n\nSRT and WebVTT carry the words and timing. For a consistent look, choose styled ASS or open a project and burn captions into an MP4.",
       "category": "Photo & video",
       "operatingSystem": "Windows",
-      "appVersion": null,
+      "appVersion": "2.0.0.0",
       "pricingType": null,
       "price": null,
       "currency": null,
-      "microsoftStoreUrl": "https://apps.microsoft.com/detail/9ntppd9k0llw?hl=en-US&gl=US",
+      "microsoftStoreUrl": "https://apps.microsoft.com/detail/9NTPPD9K0LLW?cid=avsgseries",
       "canonicalUrl": "https://ariavisionapps.com/apps/subtitle-generator-pro/",
-      "heroImage": "screenshots/screenshot-1.jpg",
+      "heroImage": "screenshots/v3-series.png",
       "screenshots": [
         {
-          "src": "screenshots/screenshot-1.jpg",
-          "caption": "Generator Pro transcription workspace with media preview and subtitle segments",
-          "alt": "Subtitle Generator Pro transcription workspace with media preview and subtitle segments",
+          "src": "screenshots/v3-series.png",
+          "caption": "Caption a series of videos with one glossary and style.",
+          "alt": "Three finished videos in the Batch queue with a shared glossary and a yellow subtitle preview",
           "width": 1920,
           "height": 1080
         },
         {
-          "src": "screenshots/screenshot-2.jpg",
-          "caption": "Generator Pro timeline editor for adjusting subtitle timing",
-          "alt": "Subtitle Generator Pro timeline editor for adjusting subtitle timing",
+          "src": "screenshots/v3-offline.png",
+          "caption": "Turn speech into subtitles on your PC with the included model.",
+          "alt": "Offline speech settings and a captioned lighthouse video in the Windows editor",
           "width": 1920,
           "height": 1080
         },
         {
-          "src": "screenshots/screenshot-3.jpg",
-          "caption": "Generator Pro style controls for caption typography and placement",
-          "alt": "Subtitle Generator Pro style controls for caption typography and placement",
+          "src": "screenshots/v3-timing.png",
+          "caption": "Select a line and adjust its timing against the preview.",
+          "alt": "The selected caption, start and end times, video preview and caption timeline",
           "width": 1920,
           "height": 1080
         },
         {
-          "src": "screenshots/screenshot-4.jpg",
-          "caption": "Generator Pro export workflow for subtitle files and burned-in video",
-          "alt": "Subtitle Generator Pro export workflow for subtitle files and burned-in video",
+          "src": "screenshots/v3-glossary.png",
+          "caption": "Reuse the same spelling for names across your recordings.",
+          "alt": "The glossary changes first light to First Light in the sample preview",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "src": "screenshots/v3-style.png",
+          "caption": "Preview the font, color and placement before export.",
+          "alt": "The Lemon preset applies yellow lettering to the words The water was still",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "src": "screenshots/v3-review.png",
+          "caption": "Spot overlapping captions and lines that go by too quickly.",
+          "alt": "Two overlapping captions and a fast line flagged in the editor",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "src": "screenshots/v3-search.png",
+          "caption": "Search the transcript and jump straight to the matching moment.",
+          "alt": "Search results for boats in the light theme alongside a sailboat at sunrise",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "src": "screenshots/v3-export.png",
+          "caption": "Burn captions into an MP4 or export a separate subtitle file.",
+          "alt": "Burned MP4 selected in the export tab below the caption preview",
           "width": 1920,
           "height": 1080
         }
       ],
       "imageAltTexts": {
-        "screenshots/screenshot-1.jpg": "Subtitle Generator Pro transcription workspace with media preview and subtitle segments",
-        "screenshots/screenshot-2.jpg": "Subtitle Generator Pro timeline editor for adjusting subtitle timing",
-        "screenshots/screenshot-3.jpg": "Subtitle Generator Pro style controls for caption typography and placement",
-        "screenshots/screenshot-4.jpg": "Subtitle Generator Pro export workflow for subtitle files and burned-in video"
+        "screenshots/v3-series.png": "Three finished videos in the Batch queue with a shared glossary and a yellow subtitle preview",
+        "screenshots/v3-offline.png": "Offline speech settings and a captioned lighthouse video in the Windows editor",
+        "screenshots/v3-timing.png": "The selected caption, start and end times, video preview and caption timeline",
+        "screenshots/v3-glossary.png": "The glossary changes first light to First Light in the sample preview",
+        "screenshots/v3-style.png": "The Lemon preset applies yellow lettering to the words The water was still",
+        "screenshots/v3-review.png": "Two overlapping captions and a fast line flagged in the editor",
+        "screenshots/v3-search.png": "Search results for boats in the light theme alongside a sailboat at sunrise",
+        "screenshots/v3-export.png": "Burned MP4 selected in the export tab below the caption preview"
       },
       "keyFeatures": [
-        "Local faster-whisper transcription",
-        "Audio and video subtitle generation",
-        "Segment editor for text and timing",
-        "Split, merge, duplicate, shift, search, and replace",
-        "Quality checks for overlaps, durations, and reading speed",
-        "RTL and LTR subtitle direction support",
-        "SRT, VTT, ASS, and TXT import/export",
-        "Subtitle burn-in with FFmpeg",
-        "Autosave and crash recovery"
+        "Transcribe offline with the included Whisper Tiny model",
+        "Jump to a line and edit its timing",
+        "Check overlaps and reading speed",
+        "Save SRT, WebVTT, ASS or plain text",
+        "Burn captions into an MP4",
+        "Version 3 · Queue up to 100 supported files",
+        "Version 3 · Reuse one glossary and style across a course"
       ],
       "useCases": [
         "Support video creators workflows",
@@ -4019,27 +4049,27 @@
         "audio files",
         "video files"
       ],
-      "offlineSupport": "Local processing is referenced in the existing page content.",
-      "privacySummary": "App-specific privacy details should be reviewed in the Microsoft Store privacy link or the linked privacy policy.",
+      "offlineSupport": "The included speech model runs locally.",
+      "privacySummary": "Transcription runs on your PC. Downloading larger models is optional. If you confirm online translation, the app sends caption text to Google Translate.",
       "systemRequirements": [
-        "Windows 10 or later"
+        "Windows 10 version 1809 or later, or Windows 11 on x64"
       ],
       "faqItems": [
         {
-          "question": "Does Subtitle Generator Pro work locally?",
-          "answer": "The Store description says transcription runs on your device; a network connection may only be needed to download a selected model that is not installed."
+          "question": "Do recordings leave my PC?",
+          "answer": "Transcription runs on your PC. Downloading larger models is optional. If you confirm online translation, the app sends caption text to Google Translate."
         },
         {
-          "question": "Which subtitle formats are supported?",
-          "answer": "The app description lists SRT, VTT, ASS, and TXT export, plus SRT, VTT, and ASS import."
+          "question": "How does Batch handle an error?",
+          "answer": "Version 3 marks the failed file and continues with the remaining items. Stopping a queue keeps completed folders. Existing output folders are preserved."
         },
         {
-          "question": "Can it handle right-to-left subtitles?",
-          "answer": "Yes. The app includes automatic text direction support for RTL and LTR subtitles, including mixed text, numbers, and punctuation."
+          "question": "Can I use my own subtitle files?",
+          "answer": "Yes. Import SRT, WebVTT or ASS dialogue. Review names and timing before exporting. Recognition quality varies with the recording and language."
         },
         {
-          "question": "Where can I install Subtitle Generator Pro?",
-          "answer": "Subtitle Generator Pro is available from the Microsoft Store listing linked on this page."
+          "question": "Which version of Windows do I need?",
+          "answer": "Use an x64 PC running Windows 10 version 1809 or later, or Windows 11. Batch uses the included Tiny model on the CPU."
         }
       ],
       "relatedAppSlugs": [
@@ -4050,17 +4080,17 @@
         "video-downloader-pro",
         "media-downloader-pro"
       ],
-      "lastUpdated": "2026-07-24",
+      "lastUpdated": "2026-12-26",
       "publishedDate": "2026-07-24",
-      "ogTitle": "Subtitle Generator Pro - Create Local Subtitles for Windows | Aria Vision",
-      "ogDescription": "Generate, edit, style, and export subtitles locally on Windows with faster-whisper transcription, timing tools, quality checks, and video burn-in.",
-      "ogImage": "https://ariavisionapps.com/apps/subtitle-generator-pro/screenshots/screenshot-1.jpg",
-      "twitterTitle": "Subtitle Generator Pro - Create Local Subtitles for Windows | Aria Vision",
-      "twitterDescription": "Generate, edit, style, and export subtitles locally on Windows with faster-whisper transcription, timing tools, quality checks, and video burn-in.",
+      "ogTitle": "Subtitle Generator Pro for Windows | Offline Video Captions",
+      "ogDescription": "Create subtitles offline on Windows, edit timing and export SRT or captioned MP4. Preview batch captions with one glossary for a whole course.",
+      "ogImage": "https://ariavisionapps.com/apps/subtitle-generator-pro/screenshots/v3-series.png",
+      "twitterTitle": "Subtitle Generator Pro for Windows | Offline Video Captions",
+      "twitterDescription": "Create subtitles offline on Windows, edit timing and export SRT or captioned MP4. Preview batch captions with one glossary for a whole course.",
       "schemaApplicationCategory": "Photo & video",
-      "storyHeading": "Turn audio and video into polished subtitles locally.",
+      "storyHeading": "One spelling for every lesson",
       "icon": "icon.png",
-      "privacyUrl": "https://ariavisionapps.com/privacy/",
+      "privacyUrl": "https://ariavisionapps.com/apps/subtitle-generator-pro/privacy/",
       "supportUrl": "https://ariavisionapps.com/apps/subtitle-generator-pro/support/",
       "packageFamilyName": "7841AriaVision.SubtitleGeneratorPro_cd43vhms6saxg",
       "externalRequirements": [
