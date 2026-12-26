@@ -974,7 +974,7 @@
       "slug": "background-remover-pro",
       "appName": "Background Remover Pro",
       "shortName": "Background Remover Pro",
-      "primaryKeyword": "Remove Image Backgrounds for Windows",
+      "primaryKeyword": "Offline background remover for Windows",
       "secondaryKeywords": [
         "Photo & video",
         "Background Remover Pro Windows app",
@@ -982,66 +982,80 @@
         "Local image processing",
         "Transparent PNG export"
       ],
-      "seoTitle": "Background Remover Pro - Remove Image Backgrounds for Windows | Aria Vision",
-      "metaDescription": "Remove image backgrounds on Windows with local AI processing, transparent PNG export, batch mode, replacement backgrounds, and privacy-first workflow.",
+      "seoTitle": "Background Remover Pro for Windows | Offline Product Photos",
+      "metaDescription": "Remove backgrounds on your Windows PC. Compare cutouts, refine edges and export transparent PNGs. Preview matching shop images in several sizes.",
       "h1": "Background Remover Pro",
-      "shortDescription": "Remove image backgrounds with local AI processing, transparent PNG export, batch mode, alpha matting, and background replacement tools.",
-      "fullDescription": "Background Remover Pro is built for Windows users who need fast image background removal without a complex design suite.\n\nChoose an image, select a suitable detection model, and export a transparent PNG. For difficult edges, Alpha Matting controls help refine feathering, contraction, and expansion.\n\nBatch processing, custom replacement backgrounds, solid-color fills, and local history make it practical for product images, profile assets, thumbnails, and everyday visual cleanup.",
+      "shortDescription": "Remove backgrounds offline, then fine-tune the edges on your PC. Version 3 preview · Center products with a saved margin and export up to four sizes at once.",
+      "fullDescription": "Version 3 preview\n\nA backpack photographed close up can dwarf a camera shot from across the room. Catalog measures each cutout and centers it inside the same minimum margin. The shorter side can have more space, so the product keeps its proportions.\n\nChoose square, portrait and thumbnail sizes for three photos. One export writes nine files, each named with its dimensions. Add a custom size when your storefront needs a different crop.\n\nSave one layout for the next shoot. Check soft edges and small originals in the preview first. The app can enlarge a cutout, but it cannot recover missing detail.",
       "category": "Photo & video",
       "operatingSystem": "Windows",
-      "appVersion": null,
+      "appVersion": "2.0.0.0",
       "pricingType": null,
       "price": null,
       "currency": null,
-      "microsoftStoreUrl": "https://apps.microsoft.com/detail/9p9ln1mfk1xf?hl=en-US&gl=US",
+      "microsoftStoreUrl": "https://apps.microsoft.com/detail/9P9LN1MFK1XF?cid=avbrcatalog",
       "canonicalUrl": "https://ariavisionapps.com/apps/background-remover-pro/",
-      "heroImage": "screenshots/screenshot-1.png",
+      "heroImage": "screenshots/v3-catalog.png",
       "screenshots": [
         {
-          "src": "screenshots/screenshot-1.png",
-          "caption": "Remover Pro image selection workspace for removing image backgrounds",
-          "alt": "Background Remover Pro image selection workspace for removing image backgrounds",
-          "width": 1600,
-          "height": 900
+          "src": "screenshots/v3-catalog.png",
+          "caption": "Three photos, nine files. Center every product with the same minimum margin.",
+          "alt": "Backpack, camera and headphones centered on matching white squares in the catalog editor",
+          "width": 1920,
+          "height": 1080
         },
         {
-          "src": "screenshots/screenshot-2.png",
-          "caption": "Remover Pro cutout preview with transparent background result",
-          "alt": "Background Remover Pro cutout preview with transparent background result",
-          "width": 1600,
-          "height": 900
+          "src": "screenshots/v3-compare.png",
+          "caption": "Drag the divider to check the original against your cutout.",
+          "alt": "Sliding comparison of a teal camera against its original and transparent backgrounds",
+          "width": 1920,
+          "height": 1080
         },
         {
-          "src": "screenshots/screenshot-3.png",
-          "caption": "Remover Pro edge refinement controls for alpha matting",
-          "alt": "Background Remover Pro edge refinement controls for alpha matting",
-          "width": 1600,
-          "height": 900
+          "src": "screenshots/v3-layout.png",
+          "caption": "Preview a portrait layout and save the spacing for your next batch.",
+          "alt": "Portrait product photos with a 15 percent minimum margin and a saved layout",
+          "width": 1920,
+          "height": 1080
         },
         {
-          "src": "screenshots/screenshot-4.jpg",
-          "caption": "Remover Pro batch processing workspace for multiple images",
-          "alt": "Background Remover Pro batch processing workspace for multiple images",
+          "src": "screenshots/v3-refine.png",
+          "caption": "Erase or restore details and adjust the edges of a single cutout.",
+          "alt": "Orange backpack on transparency with the brush and edge controls open",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "src": "screenshots/v3-backdrop.png",
+          "caption": "Give a product photo a two-color gradient and a soft shadow.",
+          "alt": "Yellow headphones on a blue gradient with a soft shadow in the Windows editor",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "src": "screenshots/v3-start.png",
+          "caption": "Try a three-photo catalog before importing your own images.",
+          "alt": "Windows welcome screen with sample photos and the three-photo catalog demo",
           "width": 1920,
           "height": 1080
         }
       ],
       "imageAltTexts": {
-        "screenshots/screenshot-1.png": "Background Remover Pro image selection workspace for removing image backgrounds",
-        "screenshots/screenshot-2.png": "Background Remover Pro cutout preview with transparent background result",
-        "screenshots/screenshot-3.png": "Background Remover Pro edge refinement controls for alpha matting",
-        "screenshots/screenshot-4.jpg": "Background Remover Pro batch processing workspace for multiple images"
+        "screenshots/v3-catalog.png": "Backpack, camera and headphones centered on matching white squares in the catalog editor",
+        "screenshots/v3-compare.png": "Sliding comparison of a teal camera against its original and transparent backgrounds",
+        "screenshots/v3-layout.png": "Portrait product photos with a 15 percent minimum margin and a saved layout",
+        "screenshots/v3-refine.png": "Orange backpack on transparency with the brush and edge controls open",
+        "screenshots/v3-backdrop.png": "Yellow headphones on a blue gradient with a soft shadow in the Windows editor",
+        "screenshots/v3-start.png": "Windows welcome screen with sample photos and the three-photo catalog demo"
       },
       "keyFeatures": [
-        "AI background removal on Windows",
-        "Local image processing",
-        "Transparent PNG export",
-        "Alpha Matting edge refinement",
-        "Batch processing for multiple images",
-        "Solid color or custom background replacement",
-        "Local result history",
-        "No account required",
-        "No watermark on exported images"
+        "Run Quick or Detailed AI locally",
+        "Compare the original and the cutout",
+        "Save transparent PNG and WebP files",
+        "Correct an edge with Erase and Restore",
+        "Process a folder with Batch",
+        "Version 3 · Save one catalog layout",
+        "Version 3 · Export up to four sizes per photo"
       ],
       "useCases": [
         "Support content creators workflows",
@@ -1059,27 +1073,27 @@
         "image files",
         "transparent PNG export"
       ],
-      "offlineSupport": "Local processing is referenced in the existing page content.",
-      "privacySummary": "App-specific privacy details should be reviewed in the Microsoft Store privacy link or the linked privacy policy.",
+      "offlineSupport": "Both AI models run locally.",
+      "privacySummary": "No. Both AI models are included. The app processes your photos locally and keeps recent export paths on this PC.",
       "systemRequirements": [
-        "Windows 10 or later"
+        "Windows 10 version 1809 or later, or Windows 11 on x64"
       ],
       "faqItems": [
         {
-          "question": "Does Background Remover Pro upload my images?",
-          "answer": "The Store description says images are processed locally on your device and are not uploaded to the publisher for processing."
+          "question": "Do my photos leave my computer?",
+          "answer": "No. Both AI models are included. The app processes your photos locally and keeps recent export paths on this PC."
         },
         {
-          "question": "Can I refine edges after removing a background?",
-          "answer": "Yes. Alpha Matting controls can help adjust feathering, mask contraction, and expansion for difficult edges."
+          "question": "Which catalog sizes can I use in version 3?",
+          "answer": "Choose 1200 × 1200, 1080 × 1350, 800 × 800 and one custom size from 64 to 4096 pixels per side. You can select all four at once."
         },
         {
-          "question": "Can I process more than one image?",
-          "answer": "Yes. Batch processing can handle multiple images and save the results to one folder."
+          "question": "Does Catalog use my brush edits?",
+          "answer": "Brush edits and shadows apply to individual photos. Catalog uses the removal method and edge settings with its own canvas."
         },
         {
-          "question": "Where can I install Background Remover Pro?",
-          "answer": "Background Remover Pro is available from the Microsoft Store listing linked on this page."
+          "question": "What do I need to run the app?",
+          "answer": "Use an x64 PC running Windows 10 version 1809 or later, or Windows 11. Choose single-frame images up to 40 megapixels and 24,000 pixels per side."
         }
       ],
       "relatedAppSlugs": [
@@ -1090,18 +1104,18 @@
         "video-downloader-pro",
         "email-signature-builder"
       ],
-      "lastUpdated": "2026-07-23",
+      "lastUpdated": "2026-12-26",
       "publishedDate": "2026-07-23",
-      "ogTitle": "Background Remover Pro - Remove Image Backgrounds for Windows | Aria Vision",
-      "ogDescription": "Remove image backgrounds on Windows with local AI processing, transparent PNG export, batch mode, replacement backgrounds, and privacy-first workflow.",
-      "ogImage": "https://ariavisionapps.com/apps/background-remover-pro/screenshots/screenshot-1.png",
-      "twitterTitle": "Background Remover Pro - Remove Image Backgrounds for Windows | Aria Vision",
-      "twitterDescription": "Remove image backgrounds on Windows with local AI processing, transparent PNG export, batch mode, replacement backgrounds, and privacy-first workflow.",
+      "ogTitle": "Background Remover Pro for Windows | Offline Product Photos",
+      "ogDescription": "Remove backgrounds on your Windows PC. Compare cutouts, refine edges and export transparent PNGs. Preview matching shop images in several sizes.",
+      "ogImage": "https://ariavisionapps.com/apps/background-remover-pro/screenshots/v3-catalog.png",
+      "twitterTitle": "Background Remover Pro for Windows | Offline Product Photos",
+      "twitterDescription": "Remove backgrounds on your Windows PC. Compare cutouts, refine edges and export transparent PNGs. Preview matching shop images in several sizes.",
       "schemaApplicationCategory": "Photo & video",
-      "storyHeading": "Create clean image cutouts without uploading files.",
+      "storyHeading": "Three products. Three sizes. Nine matching files.",
       "icon": "icon.png",
       "privacyUrl": "https://ariavisionapps.com/privacy/",
-      "supportUrl": "mailto:sn.moosavi@gmail.com",
+      "supportUrl": "https://ariavisionapps.com/#contact",
       "packageFamilyName": "7841AriaVision.BackgroundRemoverPro_cd43vhms6saxg"
     },
     {
