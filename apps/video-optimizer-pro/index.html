@@ -68,8 +68,8 @@
           <div class="audience-chips" aria-label="Common uses"><span>Screen recordings</span><span>Email attachments</span><span>Batch exports</span></div>
         </div>
         <figure class="hero-screenshot reveal delay-1">
-          <button class="image-open" type="button" data-image="screenshots/clippact-01-size-proof.jpg" data-caption="The full 8-second demo fits under 1 MB at 842.5 KB." aria-label="Enlarge the selected ClipPact Pro screenshot">
-            <img id="mainScreenshot" src="screenshots/clippact-01-size-proof.jpg" alt="The full 8-second demo fits under 1 MB at 842.5 KB." width="1920" height="1080" fetchpriority="high">
+          <button class="image-open" type="button" data-image="screenshots/clippact-01-size-proof-1440.webp" data-fallback="screenshots/clippact-01-size-proof-720.webp" data-caption="The full 8-second demo fits under 1 MB at 842.5 KB." aria-label="Enlarge the selected ClipPact Pro screenshot">
+            <img id="mainScreenshot" src="screenshots/clippact-01-size-proof-1440.webp" data-fallback="screenshots/clippact-01-size-proof-720.webp" alt="The full 8-second demo fits under 1 MB at 842.5 KB." width="1440" height="810" fetchpriority="high">
           </button>
           <figcaption id="mainScreenshotCaption">The full 8-second demo fits under 1 MB at 842.5 KB.</figcaption>
         </figure>
@@ -115,24 +115,24 @@
         <p>Select an image to see the controls up close.</p>
       </div>
       <div class="container screenshot-grid">
-        <button class="screenshot-thumb is-active" type="button" data-image="screenshots/clippact-01-size-proof.jpg" data-caption="The full 8-second demo fits under 1 MB at 842.5 KB." aria-label="Open preview. The full 8-second demo fits under 1 MB at 842.5 KB.">
-          <img src="screenshots/clippact-01-size-proof.jpg" alt="The full 8-second demo fits under 1 MB at 842.5 KB." width="1920" height="1080" loading="lazy">
+        <button class="screenshot-thumb is-active" type="button" data-image="screenshots/clippact-01-size-proof-1440.webp" data-fallback="screenshots/clippact-01-size-proof-720.webp" data-caption="The full 8-second demo fits under 1 MB at 842.5 KB." aria-label="Open preview. The full 8-second demo fits under 1 MB at 842.5 KB.">
+          <img src="screenshots/clippact-01-size-proof-720.webp" alt="The full 8-second demo fits under 1 MB at 842.5 KB." width="720" height="405" loading="lazy">
           <span>The full 8-second demo fits under 1 MB at 842.5 KB.</span>
         </button>
-        <button class="screenshot-thumb" type="button" data-image="screenshots/clippact-target.webp" data-caption="Set a maximum size for each MP4 in the queue." aria-label="Open preview. Set a maximum size for each MP4 in the queue.">
-          <img src="screenshots/clippact-target.webp" alt="Set a maximum size for each MP4 in the queue." width="1920" height="1063" loading="lazy">
+        <button class="screenshot-thumb" type="button" data-image="screenshots/clippact-target-1440.webp" data-fallback="screenshots/clippact-target-720.webp" data-caption="Set a maximum size for each MP4 in the queue." aria-label="Open preview. Set a maximum size for each MP4 in the queue.">
+          <img src="screenshots/clippact-target-720.webp" alt="Set a maximum size for each MP4 in the queue." width="720" height="399" loading="lazy">
           <span>Set a maximum size for each MP4 in the queue.</span>
         </button>
-        <button class="screenshot-thumb" type="button" data-image="screenshots/clippact-result.webp" data-caption="Drag the divider to compare the original frame with the export." aria-label="Open preview. Drag the divider to compare the original frame with the export.">
-          <img src="screenshots/clippact-result.webp" alt="Drag the divider to compare the original frame with the export." width="1920" height="1063" loading="lazy">
+        <button class="screenshot-thumb" type="button" data-image="screenshots/clippact-result-1440.webp" data-fallback="screenshots/clippact-result-720.webp" data-caption="Drag the divider to compare the original frame with the export." aria-label="Open preview. Drag the divider to compare the original frame with the export.">
+          <img src="screenshots/clippact-result-720.webp" alt="Drag the divider to compare the original frame with the export." width="720" height="399" loading="lazy">
           <span>Drag the divider to compare the original frame with the export.</span>
         </button>
-        <button class="screenshot-thumb" type="button" data-image="screenshots/clippact-convert.webp" data-caption="Choose an output format such as WebM for the web." aria-label="Open preview. Choose an output format such as WebM for the web.">
-          <img src="screenshots/clippact-convert.webp" alt="Choose an output format such as WebM for the web." width="1920" height="1063" loading="lazy">
+        <button class="screenshot-thumb" type="button" data-image="screenshots/clippact-convert-1440.webp" data-fallback="screenshots/clippact-convert-720.webp" data-caption="Choose an output format such as WebM for the web." aria-label="Open preview. Choose an output format such as WebM for the web.">
+          <img src="screenshots/clippact-convert-720.webp" alt="Choose an output format such as WebM for the web." width="720" height="399" loading="lazy">
           <span>Choose an output format such as WebM for the web.</span>
         </button>
-        <button class="screenshot-thumb" type="button" data-image="screenshots/clippact-controls.webp" data-caption="Adjust resolution and quality or remove metadata." aria-label="Open preview. Adjust resolution and quality or remove metadata.">
-          <img src="screenshots/clippact-controls.webp" alt="Adjust resolution and quality or remove metadata." width="1920" height="1063" loading="lazy">
+        <button class="screenshot-thumb" type="button" data-image="screenshots/clippact-controls-1440.webp" data-fallback="screenshots/clippact-controls-720.webp" data-caption="Adjust resolution and quality or remove metadata." aria-label="Open preview. Adjust resolution and quality or remove metadata.">
+          <img src="screenshots/clippact-controls-720.webp" alt="Adjust resolution and quality or remove metadata." width="720" height="399" loading="lazy">
           <span>Adjust resolution and quality or remove metadata.</span>
         </button>
       </div>
@@ -260,6 +260,7 @@
       button.addEventListener('click', () => {
         preview.dataset.image = button.dataset.image
         preview.dataset.caption = button.dataset.caption
+        preview.dataset.fallback = button.dataset.fallback
       })
     })
   </script>
