@@ -1,5 +1,5 @@
 {
-  "productId": "9n1dhfnzghkl",
+  "productId": "9N1DHFNZGHKL",
   "slug": "ora-tnsnames-manager",
   "title": "Ora TNSNames Manager",
   "publisherName": "Aria Vision",
@@ -7,105 +7,158 @@
   "categories": [
     "Developer tools"
   ],
-  "shortDescription": "⚠️ Oracle client must be installed on your system.\n⚙️ Ora TNSNames Manager is a powerful yet simple desktop tool for DBAs and developers to manage, edit, and test Oracle Net configurations with ease—streamlining connectivity, boosting productivity, and reducing errors.\n",
-  "description": "⚠️ Oracle client must be installed on your system.\n⚙️ Ora TNSNames Manager is a professional utility designed specifically for Oracle Database administrators (DBAs) and developers.\nIt provides an intuitive interface for editing and validating tnsnames.ora files, with fast search and filtering, safe backups, and built-in connectivity tests (ping, TCP, tnsping) to simplify Oracle Net configuration and maintenance.",
+  "shortDescription": "Edit tnsnames.ora and compare changes. Preview a report that flags conflicting aliases across Oracle Homes.",
+  "description": "Find a service by host, edit its addresses and review the changes before saving. Preview version 4 to see how one alias can lead to two different databases.",
   "features": [
-    "📝 Edit and manage tnsnames.ora with ease",
-    "🔎 Fast search, filter, and alias navigation",
-    "🔄 Safe CRUD operations with auto-backup",
-    "🌐 Connectivity tests (ping, TCP, tnsping)",
-    "💻 Dual view: Form builder + Raw editor",
-    "⚙️ Customizable settings (TNS_ADMIN, ORACLE_HOME)",
-    "Raw .ora editor with syntax highlighting",
-    "Form builder for creating and editing entries safel",
-    "One-click connectivity tests: ping, TCP, tnsping",
-    "Improved search and filtering of aliases and hosts",
-    "Automatic backups before saving changes",
-    "Settings for TNS_ADMIN, ORACLE_HOME, and default file",
-    "Quick copy of EZCONNECT strings to clipboard",
-    "⚠️ Oracle client must be installed on your system."
+    "Find an alias by name, service or host",
+    "Manage service names, SIDs and multiple addresses",
+    "Review advanced descriptors as text",
+    "Compare file changes before saving",
+    "Keep a backup and run optional connection checks",
+    "Preview the version 4 report for conflicting names across Oracle Homes"
   ],
   "targetUsers": [
+    "Database administrators",
     "Windows developers",
-    "software teams",
-    "database and DevOps operators"
+    "Oracle support teams"
   ],
   "benefits": [
-    "Reduce repetitive setup work",
-    "Keep technical workflows visible and controlled",
-    "Move from task to result with fewer manual steps",
-    "Built around edit and manage tnsnames.ora with ease",
-    "Built around fast search, filter, and alias navigation",
-    "Built around safe CRUD operations with auto-backup"
+    "Check alias definitions across files",
+    "Inspect host changes",
+    "Manage configurations locally"
   ],
-  "storeUrl": "https://apps.microsoft.com/detail/9n1dhfnzghkl?hl=en-US&gl=US",
-  "icon": "icon.png",
+  "storeUrl": "https://apps.microsoft.com/detail/9N1DHFNZGHKL?cid=avtnscheck",
+  "icon": "ora4.png",
   "screenshots": [
     {
-      "file": "screenshots/screenshot-1.jpg",
-      "sourceUrl": "https://store-images.s-microsoft.com/image/apps.33544.13903277912832267.3c8d9ef2-c4be-42a6-8a08-0c323389dd2e.93fb97c2-a2aa-40a1-9cc9-4ed52cabfb50",
-      "caption": "Ora TNSNames Manager",
-      "width": 1536,
-      "height": 1024
+      "file": "screenshots/homes-1440.webp",
+      "sourceUrl": "https://ariavisionapps.com/apps/ora-tnsnames-manager/screenshots/homes-1440.webp",
+      "caption": "Version 4.0 preview. Trace BILLING to test and production services across three sample configurations.",
+      "width": 1440,
+      "height": 810
+    },
+    {
+      "file": "screenshots/duplicates-1440.webp",
+      "sourceUrl": "https://ariavisionapps.com/apps/ora-tnsnames-manager/screenshots/duplicates-1440.webp",
+      "caption": "Filter the report to see two declarations of REPORTS_RO in one file.",
+      "width": 1440,
+      "height": 1013
+    },
+    {
+      "file": "screenshots/service-1440.webp",
+      "sourceUrl": "https://ariavisionapps.com/apps/ora-tnsnames-manager/screenshots/service-1440.webp",
+      "caption": "Review the service, server mode and addresses for FINANCE_RW.",
+      "width": 1440,
+      "height": 1006
+    },
+    {
+      "file": "screenshots/descriptor-1440.webp",
+      "sourceUrl": "https://ariavisionapps.com/apps/ora-tnsnames-manager/screenshots/descriptor-1440.webp",
+      "caption": "Inspect a multi-address descriptor as text in the dark theme.",
+      "width": 1440,
+      "height": 1006
+    },
+    {
+      "file": "screenshots/changes-1440.webp",
+      "sourceUrl": "https://ariavisionapps.com/apps/ora-tnsnames-manager/screenshots/changes-1440.webp",
+      "caption": "Check which host and service lines would change before saving.",
+      "width": 1440,
+      "height": 1006
+    },
+    {
+      "file": "screenshots/lookup-1440.webp",
+      "sourceUrl": "https://ariavisionapps.com/apps/ora-tnsnames-manager/screenshots/lookup-1440.webp",
+      "caption": "Find the CATALOG alias by searching for its host.",
+      "width": 1440,
+      "height": 1006
+    },
+    {
+      "file": "screenshots/addresses-1440.webp",
+      "sourceUrl": "https://ariavisionapps.com/apps/ora-tnsnames-manager/screenshots/addresses-1440.webp",
+      "caption": "Add a third address and review its host, port and protocol.",
+      "width": 1440,
+      "height": 1006
+    },
+    {
+      "file": "screenshots/checks-1440.webp",
+      "sourceUrl": "https://ariavisionapps.com/apps/ora-tnsnames-manager/screenshots/checks-1440.webp",
+      "caption": "Choose optional checks for the selected REPORTS_RO alias.",
+      "width": 1440,
+      "height": 1006
+    },
+    {
+      "file": "screenshots/development-1440.webp",
+      "sourceUrl": "https://ariavisionapps.com/apps/ora-tnsnames-manager/screenshots/development-1440.webp",
+      "caption": "Prepare a development copy with its own alias, service and hosts.",
+      "width": 1440,
+      "height": 1006
     }
   ],
   "releaseDateUtc": "2025-12-15T03:19:56.8541193Z",
-  "lastUpdateDateUtc": "2026-05-28T09:17:50Z",
-  "version": "",
-  "approximateSizeInBytes": 38642052,
-  "privacyUrl": "https://github.com/snmoosavi/oracle-tnsnames/blob/0c47544bbe9817d450e97b215cba040018ab1aa3/trnsnames",
-  "appWebsiteUrl": "",
+  "privacyUrl": "https://ariavisionapps.com/apps/ora-tnsnames-manager/#privacy",
+  "appWebsiteUrl": "https://ariavisionapps.com/apps/ora-tnsnames-manager/",
   "supportUris": [
     {
-      "uri": "mailto:sn.moosavi@gmail.comm"
+      "uri": "https://ariavisionapps.com/#contact"
     }
   ],
-  "systemRequirements": {
-    "minimum": {
-      "title": "Minimum",
-      "items": [
-        {
-          "level": "HardBlock",
-          "itemCode": "dvc",
-          "name": "Available on",
-          "description": "PC, Mobile, Surface Hub, HoloLens",
-          "isValidationPassed": true,
-          "priority": "Default"
-        },
-        {
-          "level": "HardBlock",
-          "itemCode": "ops",
-          "name": "OS",
-          "description": "Windows 10 version 14393.0 or higher",
-          "validationHint": "required",
-          "isValidationPassed": true,
-          "priority": "Default"
-        }
-      ]
+  "iconSourceUrl": "https://ariavisionapps.com/apps/ora-tnsnames-manager/ora4.png",
+  "previewVersion": "4.0.0.0",
+  "supportUrl": "https://ariavisionapps.com/#contact",
+  "previewRequirements": [
+    "Windows 10 version 1809 or later or Windows 11 on x64 PCs"
+  ],
+  "previousStoreSnapshot": {
+    "systemRequirements": {
+      "minimum": {
+        "title": "Minimum",
+        "items": [
+          {
+            "level": "HardBlock",
+            "itemCode": "dvc",
+            "name": "Available on",
+            "description": "PC, Mobile, Surface Hub, HoloLens",
+            "isValidationPassed": true,
+            "priority": "Default"
+          },
+          {
+            "level": "HardBlock",
+            "itemCode": "ops",
+            "name": "OS",
+            "description": "Windows 10 version 14393.0 or higher",
+            "validationHint": "required",
+            "isValidationPassed": true,
+            "priority": "Default"
+          }
+        ]
+      },
+      "recommended": {
+        "title": "Recommended",
+        "items": [
+          {
+            "level": "HardBlock",
+            "itemCode": "dvc",
+            "name": "Available on",
+            "description": "PC, Mobile, Surface Hub, HoloLens",
+            "isValidationPassed": true,
+            "priority": "Default"
+          },
+          {
+            "level": "HardBlock",
+            "itemCode": "ops",
+            "name": "OS",
+            "description": "Windows 10 version 14393.0 or higher",
+            "validationHint": "required",
+            "isValidationPassed": true,
+            "priority": "Default"
+          }
+        ]
+      }
     },
-    "recommended": {
-      "title": "Recommended",
-      "items": [
-        {
-          "level": "HardBlock",
-          "itemCode": "dvc",
-          "name": "Available on",
-          "description": "PC, Mobile, Surface Hub, HoloLens",
-          "isValidationPassed": true,
-          "priority": "Default"
-        },
-        {
-          "level": "HardBlock",
-          "itemCode": "ops",
-          "name": "OS",
-          "description": "Windows 10 version 14393.0 or higher",
-          "validationHint": "required",
-          "isValidationPassed": true,
-          "priority": "Default"
-        }
-      ]
-    }
-  },
-  "extractedFrom": "Microsoft Store publisher search and product detail APIs",
-  "extractedAt": "2026-06-18"
+    "extractedFrom": "Microsoft Store publisher search and product detail APIs",
+    "extractedAt": "2026-06-18",
+    "lastUpdateDateUtc": "2026-05-28T09:17:50Z",
+    "approximateSizeInBytes": 38642052,
+    "version": ""
+  }
 }
