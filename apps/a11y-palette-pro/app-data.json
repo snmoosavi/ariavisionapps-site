@@ -1,0 +1,82 @@
+{
+  "productId": "9NCJBHJ4V8MQ",
+  "title": "A11y Palette Pro",
+  "slug": "a11y-palette-pro",
+  "publisherName": "Aria Vision",
+  "categories": [
+    "Developer tools"
+  ],
+  "shortDescription": "Check every color pair for text contrast, save palette revisions and export an HTML report offline.",
+  "description": "Check WCAG text contrast before and after a color change. Test up to 16 palette colors, save revisions and export a local HTML report on Windows.",
+  "features": [
+    "Test WCAG AA and AAA text contrast with unrounded ratios",
+    "Inspect every pair in a palette of 2 to 16 colors",
+    "Try a different text color against the same background",
+    "Pick a screen color or extract a palette from an image",
+    "Save named revisions locally and export a pair audit to HTML",
+    "Generate OKLCH scales and export CSS, JSON or platform color files"
+  ],
+  "storeUrl": "https://apps.microsoft.com/detail/9NCJBHJ4V8MQ?cid=avpalette",
+  "icon": "icon.png",
+  "screenshots": [
+    {
+      "file": "screenshots/contrast-1440.webp",
+      "sourceUrl": "https://ariavisionapps.com/apps/a11y-palette-pro/screenshots/contrast-1440.webp",
+      "caption": "Two separate checks show how a lighter link color loses AA contrast for normal text.",
+      "width": 1440,
+      "height": 810
+    },
+    {
+      "file": "screenshots/audit-1320.webp",
+      "sourceUrl": "https://ariavisionapps.com/apps/a11y-palette-pro/screenshots/audit-1320.webp",
+      "caption": "Check all 15 pairs in a six-color palette for normal text.",
+      "width": 1320,
+      "height": 832
+    },
+    {
+      "file": "screenshots/palette-1320.webp",
+      "sourceUrl": "https://ariavisionapps.com/apps/a11y-palette-pro/screenshots/palette-1320.webp",
+      "caption": "Build a harmony from the selected color.",
+      "width": 1320,
+      "height": 832
+    },
+    {
+      "file": "screenshots/vision-1320.webp",
+      "sourceUrl": "https://ariavisionapps.com/apps/a11y-palette-pro/screenshots/vision-1320.webp",
+      "caption": "Preview four approximate color vision modes.",
+      "width": 1320,
+      "height": 832
+    },
+    {
+      "file": "screenshots/tokens-1320.webp",
+      "sourceUrl": "https://ariavisionapps.com/apps/a11y-palette-pro/screenshots/tokens-1320.webp",
+      "caption": "Build 11 tones for each of six color families.",
+      "width": 1320,
+      "height": 832
+    },
+    {
+      "file": "screenshots/gradient-1320.webp",
+      "sourceUrl": "https://ariavisionapps.com/apps/a11y-palette-pro/screenshots/gradient-1320.webp",
+      "caption": "Find the weakest of 101 samples along a gradient.",
+      "width": 1320,
+      "height": 832
+    },
+    {
+      "file": "screenshots/css-1320.webp",
+      "sourceUrl": "https://ariavisionapps.com/apps/a11y-palette-pro/screenshots/css-1320.webp",
+      "caption": "Inspect the generated CSS before saving a copy.",
+      "width": 1320,
+      "height": 832
+    },
+    {
+      "file": "screenshots/library-1320.webp",
+      "sourceUrl": "https://ariavisionapps.com/apps/a11y-palette-pro/screenshots/library-1320.webp",
+      "caption": "Save separate versions in your local library.",
+      "width": 1320,
+      "height": 832
+    }
+  ],
+  "privacyUrl": "https://ariavisionapps.com/apps/a11y-palette-pro/#privacy",
+  "appWebsiteUrl": "https://ariavisionapps.com/apps/a11y-palette-pro/",
+  "supportUrl": "https://ariavisionapps.com/#contact"
+}
