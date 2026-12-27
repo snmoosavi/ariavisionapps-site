@@ -1,5 +1,5 @@
 {
-  "productId": "9p294zgd4nv9",
+  "productId": "9P294ZGD4NV9",
   "slug": "qr-code-studio",
   "title": "QR Code Studio",
   "publisherName": "Aria Vision",
@@ -7,102 +7,167 @@
   "categories": [
     "Multimedia design"
   ],
-  "shortDescription": "With QR Code Studio, effortlessly create unique QR codes adorned with beautiful graphic designs, stunning background images, diverse color choices, and customizable size and brightness settings",
-  "description": "\"🌟 QR Code Studio - A Powerful Tool for Crafting Custom QR Codes! 🌟\r\nWith QR Code Studio, effortlessly create unique QR codes adorned with beautiful graphic designs, stunning background images, diverse color choices, and customizable size and brightness settings. Boasting a user-friendly interface, this app offers an unparalleled experience in designing and crafting QR codes. Whether for business, advertising, or personal uses, QR Code Studio provides a comprehensive solution to your needs. Download your version now and join thousands of satisfied QR Studio users!\"",
+  "shortDescription": "Create QR codes offline. Preview version 2.1 to turn a list into named labels for A4 or US Letter.",
+  "description": "Put a product name under each QR code. Preview version 2.1 for Windows and see how a two-column list becomes a sheet of labels you can check before printing.",
   "features": [
-    "Qr code generate",
-    "upload image",
-    "change color",
-    "set size",
-    "set brightness",
-    "save and copy to clipboard",
-    "first version",
-    "\"🌟 QR Code Studio - A Powerful Tool for Crafting Custom QR Codes! 🌟"
+    "Preview full sheets or inspect one label",
+    "Set label width, QR size, gap and minimum margin in millimeters",
+    "Repeat each item and add optional cut lines",
+    "Check every digital label before saving a PDF",
+    "Design individual codes with custom colors, logos and backgrounds",
+    "Export PNG, JPG or SVG and create ZIP batches",
+    "Read an image without opening the encoded link",
+    "Keep history optional and local"
   ],
   "targetUsers": [
-    "content creators",
-    "media editors",
-    "creative professionals"
+    "Small shops",
+    "Event organizers",
+    "Makers"
   ],
   "benefits": [
-    "Improve media quality with purpose-built controls",
-    "Work locally on Windows",
-    "Produce polished output with a simpler workflow",
-    "Built around qr code generate"
+    "Preview label sheets",
+    "Pair codes and names",
+    "Check digital labels"
   ],
-  "storeUrl": "https://apps.microsoft.com/detail/9p294zgd4nv9?hl=en-US&gl=US",
-  "icon": "icon.png",
+  "storeUrl": "https://apps.microsoft.com/detail/9P294ZGD4NV9?cid=avlabels",
+  "icon": "qr21.png",
   "screenshots": [
     {
-      "file": "screenshots/screenshot-1.jpg",
-      "sourceUrl": "https://store-images.s-microsoft.com/image/apps.32380.14566095985319394.f620948a-df20-47bd-801d-f61142e67ce1.7131eccc-4c51-4666-805c-cb025e0cc0e7",
-      "caption": "QR Code Studio screenshot 1",
-      "width": 1046,
-      "height": 857
+      "file": "screenshots/sheets-1440.webp",
+      "sourceUrl": "https://ariavisionapps.com/apps/qr-code-studio/screenshots/sheets-1440.webp",
+      "caption": "Version 2.1 preview with 12 named QR labels from a two-column list.",
+      "width": 1440,
+      "height": 810
     },
     {
-      "file": "screenshots/screenshot-2.png",
-      "sourceUrl": "https://store-images.s-microsoft.com/image/apps.26154.14566095985319394.088aa963-0e75-45f2-83e5-4d215f6135cb.597d1ca4-ba16-4071-896d-f3385ef93a5b",
-      "caption": "QR Code",
-      "width": 290,
-      "height": 290
+      "file": "screenshots/detail-1440.webp",
+      "sourceUrl": "https://ariavisionapps.com/apps/qr-code-studio/screenshots/detail-1440.webp",
+      "caption": "Inspect one label, adjust copies and save a digitally checked PDF.",
+      "width": 1440,
+      "height": 1080
+    },
+    {
+      "file": "screenshots/scan-1440.webp",
+      "sourceUrl": "https://ariavisionapps.com/apps/qr-code-studio/screenshots/scan-1440.webp",
+      "caption": "Read ST-101 from an image cropped from a saved label sheet.",
+      "width": 1440,
+      "height": 1134
+    },
+    {
+      "file": "screenshots/logo-1440.webp",
+      "sourceUrl": "https://ariavisionapps.com/apps/qr-code-studio/screenshots/logo-1440.webp",
+      "caption": "Design a website code with a center logo and a custom palette.",
+      "width": 1440,
+      "height": 1134
+    },
+    {
+      "file": "screenshots/csv-1440.webp",
+      "sourceUrl": "https://ariavisionapps.com/apps/qr-code-studio/screenshots/csv-1440.webp",
+      "caption": "Export separate QR images from a list or CSV to a ZIP.",
+      "width": 1440,
+      "height": 1134
+    },
+    {
+      "file": "screenshots/design-1440.webp",
+      "sourceUrl": "https://ariavisionapps.com/apps/qr-code-studio/screenshots/design-1440.webp",
+      "caption": "Frame an individual QR code with a background image.",
+      "width": 1440,
+      "height": 1134
+    },
+    {
+      "file": "screenshots/wifi-1440.webp",
+      "sourceUrl": "https://ariavisionapps.com/apps/qr-code-studio/screenshots/wifi-1440.webp",
+      "caption": "Make a Wi-Fi card for a guest network.",
+      "width": 1440,
+      "height": 1134
+    },
+    {
+      "file": "screenshots/contact-1440.webp",
+      "sourceUrl": "https://ariavisionapps.com/apps/qr-code-studio/screenshots/contact-1440.webp",
+      "caption": "Share a name, phone number and email with a vCard.",
+      "width": 1440,
+      "height": 1134
+    },
+    {
+      "file": "screenshots/history-1440.webp",
+      "sourceUrl": "https://ariavisionapps.com/apps/qr-code-studio/screenshots/history-1440.webp",
+      "caption": "Search optional local history and reuse an individual code.",
+      "width": 1440,
+      "height": 1134
+    },
+    {
+      "file": "screenshots/export-1440.webp",
+      "sourceUrl": "https://ariavisionapps.com/apps/qr-code-studio/screenshots/export-1440.webp",
+      "caption": "Choose a PNG, SVG or JPG image for a document.",
+      "width": 1440,
+      "height": 1134
     }
   ],
   "releaseDateUtc": "2023-10-16T03:33:20.9408593Z",
-  "lastUpdateDateUtc": "2026-05-28T09:28:41Z",
-  "version": "",
-  "approximateSizeInBytes": 42918646,
-  "privacyUrl": "https://doc-hosting.flycricket.io/qr-studio-privacy-policy/582e63a3-cfde-4652-bf3b-aca81117277c/privacy",
-  "appWebsiteUrl": "",
+  "privacyUrl": "https://ariavisionapps.com/apps/qr-code-studio/#privacy",
+  "appWebsiteUrl": "https://ariavisionapps.com/apps/qr-code-studio/",
   "supportUris": [
-    {}
-  ],
-  "systemRequirements": {
-    "minimum": {
-      "title": "Minimum",
-      "items": [
-        {
-          "level": "HardBlock",
-          "itemCode": "dvc",
-          "name": "Available on",
-          "description": "PC, Mobile, Surface Hub, HoloLens",
-          "isValidationPassed": true,
-          "priority": "Default"
-        },
-        {
-          "level": "HardBlock",
-          "itemCode": "ops",
-          "name": "OS",
-          "description": "Windows 10 version 14393.0 or higher",
-          "validationHint": "required",
-          "isValidationPassed": true,
-          "priority": "Default"
-        }
-      ]
-    },
-    "recommended": {
-      "title": "Recommended",
-      "items": [
-        {
-          "level": "HardBlock",
-          "itemCode": "dvc",
-          "name": "Available on",
-          "description": "PC, Mobile, Surface Hub, HoloLens",
-          "isValidationPassed": true,
-          "priority": "Default"
-        },
-        {
-          "level": "HardBlock",
-          "itemCode": "ops",
-          "name": "OS",
-          "description": "Windows 10 version 14393.0 or higher",
-          "validationHint": "required",
-          "isValidationPassed": true,
-          "priority": "Default"
-        }
-      ]
+    {
+      "uri": "https://ariavisionapps.com/#contact"
     }
-  },
-  "extractedFrom": "Microsoft Store publisher search and product detail APIs",
-  "extractedAt": "2026-06-18"
+  ],
+  "iconSourceUrl": "https://ariavisionapps.com/apps/qr-code-studio/qr21.png",
+  "previewVersion": "2.1.0.0",
+  "supportUrl": "https://ariavisionapps.com/#contact",
+  "previewRequirements": [
+    "Windows 10 version 1809 or later or Windows 11 on x64 PCs"
+  ],
+  "previousStoreSnapshot": {
+    "systemRequirements": {
+      "minimum": {
+        "title": "Minimum",
+        "items": [
+          {
+            "level": "HardBlock",
+            "itemCode": "dvc",
+            "name": "Available on",
+            "description": "PC, Mobile, Surface Hub, HoloLens",
+            "isValidationPassed": true,
+            "priority": "Default"
+          },
+          {
+            "level": "HardBlock",
+            "itemCode": "ops",
+            "name": "OS",
+            "description": "Windows 10 version 14393.0 or higher",
+            "validationHint": "required",
+            "isValidationPassed": true,
+            "priority": "Default"
+          }
+        ]
+      },
+      "recommended": {
+        "title": "Recommended",
+        "items": [
+          {
+            "level": "HardBlock",
+            "itemCode": "dvc",
+            "name": "Available on",
+            "description": "PC, Mobile, Surface Hub, HoloLens",
+            "isValidationPassed": true,
+            "priority": "Default"
+          },
+          {
+            "level": "HardBlock",
+            "itemCode": "ops",
+            "name": "OS",
+            "description": "Windows 10 version 14393.0 or higher",
+            "validationHint": "required",
+            "isValidationPassed": true,
+            "priority": "Default"
+          }
+        ]
+      }
+    },
+    "extractedFrom": "Microsoft Store publisher search and product detail APIs",
+    "extractedAt": "2026-06-18",
+    "lastUpdateDateUtc": "2026-05-28T09:28:41Z",
+    "approximateSizeInBytes": 42918646,
+    "version": ""
+  }
 }
