@@ -1,0 +1,63 @@
+{
+  "productId": "9PCRSVQPWSFW",
+  "slug": "python-security-scanner-pro",
+  "title": "Python Security Scanner Pro",
+  "publisherName": "Aria Vision",
+  "categories": [
+    "Developer tools"
+  ],
+  "shortDescription": "Track Python review decisions and share totals with your team without including paths, code or private notes.",
+  "description": "Review Python findings on Windows, save decisions and share a short HTML report with your team. Keep project paths, source code and private notes out of the totals.",
+  "features": [
+    "Start with the included sample or select a local folder.",
+    "Filter observations by severity, tool and review status.",
+    "Save a decision with a reason and revisit earlier assessments.",
+    "Compare a new scan with a compatible completed scan.",
+    "Choose full HTML, PDF, CSV, JSON, SARIF or a totals-only HTML report."
+  ],
+  "benefits": [
+    "Start with the included sample or select a local folder.",
+    "Filter observations by severity, tool and review status.",
+    "Save a decision with a reason and revisit earlier assessments."
+  ],
+  "targetUsers": [
+    "Python developers",
+    "Reviewers",
+    "Small teams"
+  ],
+  "screenshots": [
+    {
+      "file": "screenshots/reports-1280.webp",
+      "thumbnail": "screenshots/reports-640.webp",
+      "sourceUrl": "https://ariavisionapps.com/apps/python-security-scanner-pro/screenshots/reports-1280.webp",
+      "caption": "2.0.1 preview. Check the saved and pending counts before exporting a summary.",
+      "width": 1280,
+      "height": 898
+    },
+    {
+      "file": "screenshots/overview-1280.webp",
+      "thumbnail": "screenshots/overview-640.webp",
+      "sourceUrl": "https://ariavisionapps.com/apps/python-security-scanner-pro/screenshots/overview-1280.webp",
+      "caption": "2.0.1 preview. See the selected sample scan and its review queue.",
+      "width": 1280,
+      "height": 675
+    },
+    {
+      "file": "screenshots/reports-light-1280.webp",
+      "thumbnail": "screenshots/reports-light-640.webp",
+      "sourceUrl": "https://ariavisionapps.com/apps/python-security-scanner-pro/screenshots/reports-light-1280.webp",
+      "caption": "2.0.1 preview. Choose a full report or just the totals in the light theme.",
+      "width": 1280,
+      "height": 898
+    }
+  ],
+  "icon": "icon.png",
+  "privacyUrl": "https://snmoosavi.github.io/privacy-policy/python-security-scanner-pro/",
+  "storeUrl": "https://apps.microsoft.com/detail/9PCRSVQPWSFW?cid=avreview",
+  "appWebsiteUrl": "https://ariavisionapps.com/apps/python-security-scanner-pro/",
+  "supportUris": [
+    {
+      "uri": "mailto:sn.moosavi@gmail.com"
+    }
+  ]
+}
