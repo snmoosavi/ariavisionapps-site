@@ -1,0 +1,63 @@
+{
+  "productId": "9NLTZJFJ6BKQ",
+  "slug": "pynest",
+  "title": "PyNest - Smart Python Toolkit",
+  "publisherName": "Aria Vision",
+  "categories": [
+    "Developer tools"
+  ],
+  "shortDescription": "Moving a Python project? Export versions and create a fresh environment. Preview the package comparison in PyNest 2.0.1.",
+  "description": "Move a Python project to a new PC. Export installed versions, create a fresh virtual environment and check which packages differ in the PyNest 2.0.1 preview.",
+  "features": [
+    "Start a console, Tkinter, Flask, FastAPI or Django project.",
+    "Choose a Python installation and create a separate environment for each project.",
+    "Filter installed packages and export their names and versions.",
+    "Inspect Python, its architecture and the availability of pip and PyInstaller.",
+    "Build a Windows EXE or folder with PyInstaller installed in the selected Python."
+  ],
+  "benefits": [
+    "Start a console, Tkinter, Flask, FastAPI or Django project.",
+    "Choose a Python installation and create a separate environment for each project.",
+    "Filter installed packages and export their names and versions."
+  ],
+  "targetUsers": [
+    "Python developers",
+    "Students",
+    "Small teams"
+  ],
+  "screenshots": [
+    {
+      "file": "screenshots/compare-1110.webp",
+      "thumbnail": "screenshots/compare-640.webp",
+      "sourceUrl": "https://ariavisionapps.com/apps/pynest/screenshots/compare-1110.webp",
+      "caption": "2.0.1 preview. Spot a missing package and a version mismatch.",
+      "width": 1110,
+      "height": 730
+    },
+    {
+      "file": "screenshots/review-1110.webp",
+      "thumbnail": "screenshots/review-640.webp",
+      "sourceUrl": "https://ariavisionapps.com/apps/pynest/screenshots/review-1110.webp",
+      "caption": "2.0.1 preview. Review the exact version before installing anything.",
+      "width": 1110,
+      "height": 730
+    },
+    {
+      "file": "screenshots/restored-1110.webp",
+      "thumbnail": "screenshots/restored-640.webp",
+      "sourceUrl": "https://ariavisionapps.com/apps/pynest/screenshots/restored-1110.webp",
+      "caption": "2.0.1 preview. Compare again after updating the environment.",
+      "width": 1110,
+      "height": 730
+    }
+  ],
+  "icon": "icon.png",
+  "privacyUrl": "https://github.com/snmoosavi/PyNest/blob/efd5b126a18fa2a84d0edc2b26cd114b0c464073/PRIVACY.md",
+  "storeUrl": "https://apps.microsoft.com/detail/9NLTZJFJ6BKQ?cid=avpynest",
+  "appWebsiteUrl": "https://ariavisionapps.com/apps/pynest/",
+  "supportUris": [
+    {
+      "uri": "mailto:sn.moosavi@gmail.com"
+    }
+  ]
+}
