@@ -1,5 +1,5 @@
 {
-  "productId": "9p9hv5brvfs1",
+  "productId": "9P9HV5BRVFS1",
   "slug": "audio-enhancer-pro",
   "title": "Audio Enhancer Pro",
   "publisherName": "Aria Vision",
@@ -7,112 +7,157 @@
   "categories": [
     "Multimedia design"
   ],
-  "shortDescription": "Turn flat audio into rich, clear, powerful sound in seconds.",
-  "description": "Audio Enhancer Pro transforms ordinary sound into a richer, clearer, and more powerful listening experience.\nWhether you are listening to music, watching movies, editing audio, playing games, or improving voice recordings, this app gives you the tools to make your audio sound better in seconds.\nChoose from ready-to-use sound presets, boost bass, improve clarity, adjust tone, enhance volume, and fine-tune your audio with advanced controls when you need more precision.\nNo complicated setup. No confusing tools. Just open your audio, enhance it, preview the result, and enjoy better sound.",
+  "shortDescription": "Preview voice edits and save new audio files locally. See how version 8 matches podcast episodes to a common loudness target.",
+  "description": "Edit a recording on your PC. Loop a short passage, compare the original and save a new copy. See how version 8 checks the loudness of an entire series.",
   "features": [
-    "Audio enhancement presets",
-    "Advanced audio controls",
-    "Bass, treble, and clarity adjustment",
-    "Volume boost",
-    "Noise reduction",
-    "Before/after preview",
-    "Fast local processing",
-    "Easy audio export",
-    "Added powerful audio enhancement presets for faster sound improvement",
-    "Added Advanced Mode for manual audio fine-tuning",
-    "Improved bass, treble, clarity, and volume enhancement controls",
-    "Added cleaner preview workflow to compare audio before and after enhancement",
-    "Improved processing speed and overall app stability",
-    "Refined the user interface for a smoother and more professional experience"
+    "Drag on the waveform to select up to two minutes",
+    "Loop a preview and compare it with the original",
+    "Start with 14 quick modes or save your own preset",
+    "Adjust bass, treble, de-essing and compression",
+    "Apply a common preset or analyze each file with Smart Batch",
+    "Preview version 8 with a measured loudness report for each batch"
   ],
   "targetUsers": [
-    "content creators",
-    "media editors",
-    "creative professionals"
+    "Podcasters",
+    "Voice editors",
+    "Windows creators"
   ],
   "benefits": [
-    "Improve media quality with purpose-built controls",
-    "Work locally on Windows",
-    "Produce polished output with a simpler workflow",
-    "Built around audio enhancement presets",
-    "Built around advanced audio controls",
-    "Built around bass, treble, and clarity adjustment"
+    "Check loudness across saved copies",
+    "Compare a short passage",
+    "Keep processing local"
   ],
-  "storeUrl": "https://apps.microsoft.com/detail/9p9hv5brvfs1?hl=en-US&gl=US",
-  "icon": "icon.png",
+  "storeUrl": "https://apps.microsoft.com/detail/9P9HV5BRVFS1?cid=avaelufs",
+  "icon": "audio8.png",
   "screenshots": [
     {
-      "file": "screenshots/screenshot-1.jpg",
-      "sourceUrl": "https://store-images.s-microsoft.com/image/apps.53354.14142715913089346.0914322a-e02d-47b3-bd4e-5349beedc998.d12b09d0-3952-4e4a-a701-4636016831f1",
-      "caption": "Audio Enhancer Pro",
-      "width": 1672,
-      "height": 941
+      "file": "screenshots/match-1440.webp",
+      "sourceUrl": "https://ariavisionapps.com/apps/audio-enhancer-pro/screenshots/match-1440.webp",
+      "caption": "Version 8.0 preview. Compare measured loudness and true peak after matching three copies of the sample narration.",
+      "width": 1440,
+      "height": 810
     },
     {
-      "file": "screenshots/screenshot-2.jpg",
-      "sourceUrl": "https://store-images.s-microsoft.com/image/apps.50011.14142715913089346.0914322a-e02d-47b3-bd4e-5349beedc998.4b8f3541-370c-4f20-90ac-029e22e3e843",
-      "caption": "Ligth Mode",
-      "width": 1919,
-      "height": 1033
+      "file": "screenshots/passage-1440.webp",
+      "sourceUrl": "https://ariavisionapps.com/apps/audio-enhancer-pro/screenshots/passage-1440.webp",
+      "caption": "Select a passage on the waveform to preview a voice edit.",
+      "width": 1440,
+      "height": 923
+    },
+    {
+      "file": "screenshots/samples-1440.webp",
+      "sourceUrl": "https://ariavisionapps.com/apps/audio-enhancer-pro/screenshots/samples-1440.webp",
+      "caption": "Try three sample levels and choose a target and export format.",
+      "width": 1440,
+      "height": 820
+    },
+    {
+      "file": "screenshots/adjust-1440.webp",
+      "sourceUrl": "https://ariavisionapps.com/apps/audio-enhancer-pro/screenshots/adjust-1440.webp",
+      "caption": "Start with suggested settings from Auto Enhance and adjust them.",
+      "width": 1440,
+      "height": 923
+    },
+    {
+      "file": "screenshots/loop-1440.webp",
+      "sourceUrl": "https://ariavisionapps.com/apps/audio-enhancer-pro/screenshots/loop-1440.webp",
+      "caption": "Loop the enhanced preview and compare it with the original.",
+      "width": 1440,
+      "height": 923
+    },
+    {
+      "file": "screenshots/levels-1440.webp",
+      "sourceUrl": "https://ariavisionapps.com/apps/audio-enhancer-pro/screenshots/levels-1440.webp",
+      "caption": "Check RMS and sample peaks in Studio before encoding.",
+      "width": 1440,
+      "height": 923
+    },
+    {
+      "file": "screenshots/presets-1440.webp",
+      "sourceUrl": "https://ariavisionapps.com/apps/audio-enhancer-pro/screenshots/presets-1440.webp",
+      "caption": "Choose a quick mode for a recording in the light theme.",
+      "width": 1440,
+      "height": 923
+    },
+    {
+      "file": "screenshots/export-1440.webp",
+      "sourceUrl": "https://ariavisionapps.com/apps/audio-enhancer-pro/screenshots/export-1440.webp",
+      "caption": "Fine-tune processing and export settings in the advanced panel.",
+      "width": 1440,
+      "height": 923
+    },
+    {
+      "file": "screenshots/folder-1440.webp",
+      "sourceUrl": "https://ariavisionapps.com/apps/audio-enhancer-pro/screenshots/folder-1440.webp",
+      "caption": "Process a folder with shared settings or analyze each file with Smart Batch.",
+      "width": 1440,
+      "height": 923
     }
   ],
   "releaseDateUtc": "2026-06-15T15:18:38.5899393Z",
-  "lastUpdateDateUtc": "2026-06-15T15:18:28Z",
-  "version": "",
-  "approximateSizeInBytes": 124692092,
   "privacyUrl": "https://github.com/snmoosavi/Audio-Enhancer-Pro/blob/71bd811f6a88c566cfb66fdd6d76ef4909a47898/Privacy-policy",
-  "appWebsiteUrl": "",
+  "appWebsiteUrl": "https://ariavisionapps.com/apps/audio-enhancer-pro/",
   "supportUris": [
     {
       "uri": "mailto:sn.moosavi@gmail.com"
     }
   ],
-  "systemRequirements": {
-    "minimum": {
-      "title": "Minimum",
-      "items": [
-        {
-          "level": "HardBlock",
-          "itemCode": "dvc",
-          "name": "Available on",
-          "description": "PC, Mobile, Surface Hub, HoloLens",
-          "isValidationPassed": true,
-          "priority": "Default"
-        },
-        {
-          "level": "HardBlock",
-          "itemCode": "ops",
-          "name": "OS",
-          "description": "Windows 10 version 14393.0 or higher",
-          "validationHint": "required",
-          "isValidationPassed": true,
-          "priority": "Default"
-        }
-      ]
+  "iconSourceUrl": "https://ariavisionapps.com/apps/audio-enhancer-pro/audio8.png",
+  "previewVersion": "8.0.0.0",
+  "previewRequirements": [
+    "Windows 10 version 1809 or later or Windows 11 on x64 PCs"
+  ],
+  "previousStoreSnapshot": {
+    "systemRequirements": {
+      "minimum": {
+        "title": "Minimum",
+        "items": [
+          {
+            "level": "HardBlock",
+            "itemCode": "dvc",
+            "name": "Available on",
+            "description": "PC, Mobile, Surface Hub, HoloLens",
+            "isValidationPassed": true,
+            "priority": "Default"
+          },
+          {
+            "level": "HardBlock",
+            "itemCode": "ops",
+            "name": "OS",
+            "description": "Windows 10 version 14393.0 or higher",
+            "validationHint": "required",
+            "isValidationPassed": true,
+            "priority": "Default"
+          }
+        ]
+      },
+      "recommended": {
+        "title": "Recommended",
+        "items": [
+          {
+            "level": "HardBlock",
+            "itemCode": "dvc",
+            "name": "Available on",
+            "description": "PC, Mobile, Surface Hub, HoloLens",
+            "isValidationPassed": true,
+            "priority": "Default"
+          },
+          {
+            "level": "HardBlock",
+            "itemCode": "ops",
+            "name": "OS",
+            "description": "Windows 10 version 14393.0 or higher",
+            "validationHint": "required",
+            "isValidationPassed": true,
+            "priority": "Default"
+          }
+        ]
+      }
     },
-    "recommended": {
-      "title": "Recommended",
-      "items": [
-        {
-          "level": "HardBlock",
-          "itemCode": "dvc",
-          "name": "Available on",
-          "description": "PC, Mobile, Surface Hub, HoloLens",
-          "isValidationPassed": true,
-          "priority": "Default"
-        },
-        {
-          "level": "HardBlock",
-          "itemCode": "ops",
-          "name": "OS",
-          "description": "Windows 10 version 14393.0 or higher",
-          "validationHint": "required",
-          "isValidationPassed": true,
-          "priority": "Default"
-        }
-      ]
-    }
-  },
-  "extractedFrom": "Microsoft Store publisher search and product detail APIs",
-  "extractedAt": "2026-06-18"
+    "extractedFrom": "Microsoft Store publisher search and product detail APIs",
+    "extractedAt": "2026-06-18",
+    "lastUpdateDateUtc": "2026-06-15T15:18:28Z",
+    "approximateSizeInBytes": 124692092,
+    "version": ""
+  }
 }
