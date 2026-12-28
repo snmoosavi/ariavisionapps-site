@@ -372,92 +372,114 @@
       "slug": "xml-to-json-converter-pro",
       "appName": "XML to JSON Converter Pro",
       "shortName": "XML to JSON Converter Pro",
-      "primaryKeyword": "Convert XML to JSON for Windows",
+      "primaryKeyword": "offline XML to JSON converter for Windows",
       "secondaryKeywords": [
-        "Utilities & tools",
-        "XML to JSON Converter Pro Windows app",
-        "CONVERT XML TO JSON",
-        "Rapid and Accurate Conversion: Utilizes advanced algorithms for quick conversions while maintaining the original data structure.",
-        "Simple and Modern User Interface: Provides an easy-to-use visual interface, ensuring a hassle-free user experience."
+        "XML to JSON",
+        "XML converter",
+        "batch XML conversion",
+        "JSON tree",
+        "offline converter",
+        "XML parser",
+        "JSON formatter"
       ],
-      "seoTitle": "XML to JSON Converter Pro - Convert XML to JSON for Windows | Aria Vision",
-      "metaDescription": "Convert XML files into clean JSON on Windows with a focused utility for developers, analysts, and structured data workflows.",
+      "seoTitle": "XML to JSON Converter Pro | Offline batch conversion for Windows",
+      "metaDescription": "Convert XML files to JSON on Windows. Inspect nested values, keep leading zeros and preview batch filenames in version 2.1. No file uploads required.",
       "h1": "XML to JSON Converter Pro",
-      "shortDescription": "Convert XML files into readable JSON with a focused Windows interface for developers, analysts, and users who handle structured data.",
-      "fullDescription": "XML to JSON Converter Pro is a Windows utility for turning XML files into JSON without building a custom conversion script. It gives developers, data managers, and technical users a focused interface for choosing XML input, running the conversion, and reviewing the resulting JSON.\n\nThe app is useful when XML data needs to be moved into APIs, configuration files, developer tooling, or analysis workflows that expect JSON. The page keeps the wording practical: it describes file conversion and structure preservation without unsupported claims about security, ratings, or guaranteed accuracy.\n\nUse XML to JSON Converter Pro when you need a dedicated desktop tool for repeat XML conversion tasks, then pair it with JSON Parser Pro or Markdown to HTML Converter when the next step is inspection, formatting, or documentation.",
+      "shortDescription": "Turn XML reports into UTF-8 JSON on your PC. Compare both formats, keep leading zeros and export a batch without replacing existing files.",
+      "fullDescription": "Version 2.1 preview. Two branches send you a file called orders.xml. Convert both to JSON in one batch without renaming either source file or replacing an earlier export.\n\nCheck names before you save\nAdd XML files from different folders. Choose an output folder to see the proposed JSON filenames. Select Number matching names to keep both orders.json and orders (2).json. If a name becomes unavailable after the check, that output is skipped. Use Check names to refresh the preview.\n\nConvert one document\nOpen a file, paste XML or try the built-in sample. Compare the XML and JSON side by side. Find a value in the code or expand the JSON tree and double-click a value to copy it. If the XML is malformed, use the line and column to find the problem.\n\nKeep control of the output\nChoose compact JSON or indent by two or four spaces. Sort keys, control arrays and empty tags, and choose how to write non-ASCII characters. Text values such as 001 keep their leading zeros. Save as UTF-8 or copy the full JSON.\n\nWork offline\nNo account or upload is needed for conversion. Choose light or dark mode. Theme and formatting preferences stay on your PC.\n\nVersion 2.1 for x64 desktop supports Windows 10 version 1809 or later and Windows 11. Input is limited to 16 MiB per file, 96 levels and 250,000 elements plus attributes. JSON output is limited to 48 MiB. Large documents use a shortened preview. Copy and save use the full result.\n\nAttributes use @ and text alongside children or attributes uses #text. Whitespace is trimmed. Comments, processing instructions and mixed-content ordering are not preserved. DTDs and external entities are blocked.",
       "category": "Utilities & tools",
       "operatingSystem": "Windows",
-      "appVersion": null,
+      "appVersion": "2.0.0.0",
       "pricingType": null,
       "price": null,
       "currency": null,
-      "microsoftStoreUrl": "https://apps.microsoft.com/detail/9p6pfjvgdmlx?hl=en-US&gl=US",
+      "microsoftStoreUrl": "https://apps.microsoft.com/detail/9P6PFJVGDMLX?cid=avxml",
       "canonicalUrl": "https://ariavisionapps.com/apps/xml-to-json-converter-pro/",
       "heroImage": "screenshots/screenshot-1.png",
       "screenshots": [
         {
           "src": "screenshots/screenshot-1.png",
-          "caption": "to JSON Converter Pro side-by-side XML and JSON conversion workspace",
-          "alt": "XML to JSON Converter Pro side-by-side XML and JSON conversion workspace",
-          "width": 1920,
-          "height": 1031
+          "caption": "Compare one order in both formats",
+          "alt": "Compare an XML order and its JSON result side by side without uploading the document."
         },
         {
           "src": "screenshots/screenshot-2.png",
-          "caption": "to JSON Converter Pro converted JSON preview and file controls",
-          "alt": "XML to JSON Converter Pro converted JSON preview and file controls",
-          "width": 1920,
-          "height": 1029
+          "caption": "Numbered outputs in the 2.1 preview",
+          "alt": "Preview numbered outputs for reports with matching names from different folders."
+        },
+        {
+          "src": "screenshots/screenshot-3.png",
+          "caption": "Follow a value in the JSON tree",
+          "alt": "Expand objects and arrays to inspect a book in the JSON tree."
+        },
+        {
+          "src": "screenshots/screenshot-4.png",
+          "caption": "Locate the tag that needs attention",
+          "alt": "Find a mismatched XML tag using the reported line and column."
+        },
+        {
+          "src": "screenshots/screenshot-5.png",
+          "caption": "Check the results of a batch in 2.1",
+          "alt": "Review saved files, existing outputs and malformed XML after a batch."
         }
       ],
-      "imageAltTexts": {
-        "screenshots/screenshot-1.png": "XML to JSON Converter Pro side-by-side XML and JSON conversion workspace",
-        "screenshots/screenshot-2.png": "XML to JSON Converter Pro converted JSON preview and file controls"
-      },
+      "imageAltTexts": [
+        "Compare an XML order and its JSON result side by side without uploading the document.",
+        "Preview numbered outputs for reports with matching names from different folders.",
+        "Expand objects and arrays to inspect a book in the JSON tree.",
+        "Find a mismatched XML tag using the reported line and column.",
+        "Review saved files, existing outputs and malformed XML after a batch."
+      ],
       "keyFeatures": [
-        "Convert XML files into JSON format",
-        "Visual Windows interface for structured data conversion",
-        "Preserve readable data structure where supported by the source XML",
-        "Process XML files without writing a custom script",
-        "Useful for developers, data analysts, and system administrators"
+        "Convert XML locally and compare the result side by side.",
+        "Version 2.1 preview · Preview JSON filenames before starting a batch of up to 1,000 XML files.",
+        "Version 2.1 preview · Keep reports with matching filenames by adding numbers automatically when you opt in.",
+        "Review saved, skipped and failed files without overwriting earlier batch exports.",
+        "Inspect nested arrays and objects in a tree and copy individual values.",
+        "Locate malformed XML by line and column.",
+        "Choose compact JSON or two- and four-space indentation.",
+        "Save UTF-8 JSON with your preferred mapping options.",
+        "Search either code pane and switch between light and dark themes.",
+        "Keep leading zeros in text values such as product codes."
       ],
       "useCases": [
-        "Support Windows power users workflows",
-        "Support operations teams workflows",
-        "Support office and support staff workflows"
+        "Compare a single XML file with JSON",
+        "Export a batch of reports"
       ],
       "targetUsers": [
-        "Software developers",
-        "Data analysts",
-        "System administrators",
-        "Technical Windows users"
+        "Developers",
+        "Data analysts"
       ],
       "supportedFormats": [
-        "XML input",
-        "JSON output"
+        "XML",
+        "JSON"
       ],
-      "offlineSupport": "",
-      "privacySummary": "App-specific privacy details should be reviewed in the Microsoft Store privacy link or the linked privacy policy.",
+      "offlineSupport": "Conversion runs offline. Support and web links use external apps.",
+      "privacySummary": "Local conversion. No document uploads or conversion analytics.",
       "systemRequirements": [
-        "Windows 10 version 14393.0 or higher",
-        "Available on: PC, Mobile, Surface Hub, HoloLens"
+        "Windows 10 version 1809 or later, or Windows 11",
+        "x64 desktop PC"
       ],
       "faqItems": [
         {
-          "question": "Can XML to JSON Converter Pro handle large XML files?",
-          "answer": "The app is built for XML-to-JSON conversion workflows, including larger XML files where preserving the original data structure matters."
+          "question": "Do I need an account or an internet connection?",
+          "answer": "No. Conversion runs locally on your PC. After installation, try the sample or open your own XML offline. Support and web links use external apps."
         },
         {
-          "question": "Who is XML to JSON Converter Pro designed for?",
-          "answer": "It is useful for developers, data managers, analysts, and support teams that need a visual way to transform XML data into JSON."
+          "question": "How do I keep two reports called orders.xml?",
+          "answer": "In the 2.1 preview, select Batch, add the reports and choose an output folder. Select Number matching names to see both output names. If orders.json already exists, the new files can become orders (2).json and orders (3).json. Check names refreshes the preview. Outputs taken after the check are skipped."
         },
         {
-          "question": "Which data tools are related to XML to JSON Converter Pro?",
-          "answer": "JSON Parser Pro and Markdown to HTML Converter fit nearby developer and data-format workflows in the Aria Vision catalog."
+          "question": "How does XML become JSON?",
+          "answer": "An attribute such as id becomes @id. Repeated siblings form arrays. Text with attributes or children uses #text. Values stay strings, so 001 keeps its zeros. Whitespace is trimmed. Comments, processing instructions and mixed-content order are not preserved."
         },
         {
-          "question": "Where can I install XML to JSON Converter Pro?",
-          "answer": "XML to JSON Converter Pro is available from the Microsoft Store listing linked on this page."
+          "question": "How large can my files be?",
+          "answer": "You can add up to 1,000 XML files per batch. Each file has a 16 MiB input limit, up to 96 levels and 250,000 elements plus attributes. JSON output is limited to 48 MiB per file. For large inputs, open the file directly. The preview can be shorter than the full saved output."
+        },
+        {
+          "question": "Which Windows PCs are supported?",
+          "answer": "Use an x64 desktop PC with Windows 10 version 1809 or later, or Windows 11. No separate Python installation is needed. The Microsoft Store shows current regional pricing."
         }
       ],
       "relatedAppSlugs": [
@@ -468,19 +490,19 @@
         "ora-tnsnames-manager",
         "git-automation"
       ],
-      "lastUpdated": "2026-06-17",
+      "lastUpdated": "2026-12-28",
       "publishedDate": "2023-11-27",
-      "ogTitle": "XML to JSON Converter Pro - Convert XML to JSON for Windows | Aria Vision",
-      "ogDescription": "Convert XML files into clean JSON on Windows with a focused utility for developers, analysts, and structured data workflows.",
+      "ogTitle": "XML to JSON Converter Pro | Offline batch conversion for Windows",
+      "ogDescription": "Convert XML files to JSON on Windows. Inspect nested values, keep leading zeros and preview batch filenames in version 2.1. No file uploads required.",
       "ogImage": "https://ariavisionapps.com/apps/xml-to-json-converter-pro/screenshots/screenshot-1.png",
-      "twitterTitle": "XML to JSON Converter Pro - Convert XML to JSON for Windows | Aria Vision",
-      "twitterDescription": "Convert XML files into clean JSON on Windows with a focused utility for developers, analysts, and structured data workflows.",
+      "twitterTitle": "XML to JSON Converter Pro | Offline batch conversion for Windows",
+      "twitterDescription": "Convert XML files to JSON on Windows. Inspect nested values, keep leading zeros and preview batch filenames in version 2.1. No file uploads required.",
       "schemaApplicationCategory": "Utilities & tools",
-      "storyHeading": "Move XML data into JSON-focused workflows.",
+      "storyHeading": "Check your reports before exporting",
       "icon": "icon.png",
-      "privacyUrl": "https://doc-hosting.flycricket.io/xml-to-json-converter-pro-privacy-policy/d22d0496-e94c-4d4a-bc27-7ed07d50029c/privacy",
-      "supportUrl": "mailto:sn.moosavi@gmail.com",
-      "approximateSizeInBytes": 49394095
+      "privacyUrl": "https://ariavisionapps.com/apps/xml-to-json-converter-pro/#privacy",
+      "supportUrl": "mailto:sn.moosavi@gmail.com?subject=XML%20to%20JSON%20Converter%20Pro",
+      "approximateSizeInBytes": null
     },
     {
       "slug": "pyinstaller",
