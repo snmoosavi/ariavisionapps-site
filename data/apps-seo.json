@@ -1782,87 +1782,102 @@
       "slug": "svn-autocommit",
       "appName": "SVN AutoCommit",
       "shortName": "SVN AutoCommit",
-      "primaryKeyword": "Automate SVN Commits for Windows",
+      "primaryKeyword": "SVN auto commit for Windows",
       "secondaryKeywords": [
-        "Developer tools",
-        "SVN AutoCommit Windows app",
-        "🕒 Commit scope: Today / All — choose exactly what to commit",
-        "🔍 Recursive watch (folder/drive) + auto-detect SVN working copies",
-        "🧰 TortoiseSVN / svn.exe integration — precise add/remove staging"
+        "Subversion client",
+        "SVN working copy",
+        "review SVN diff",
+        "automatic SVN commits"
       ],
-      "seoTitle": "SVN AutoCommit - Automate SVN Commits for Windows | Aria Vision",
-      "metaDescription": "Automate SVN commits on Windows with working-copy detection, today",
+      "seoTitle": "SVN AutoCommit | Review and automate Subversion commits",
+      "metaDescription": "Review SVN patches, filter changes and automate commits on Windows. Preview saved file exclusions in SVN AutoCommit 3.1 for Subversion working copies.",
       "h1": "SVN AutoCommit",
-      "shortDescription": "Automate SVN commits from the Windows tray with working-copy detection, today-only changes, TortoiseSVN support, and one-click updates.",
-      "fullDescription": "SVN AutoCommit helps developers and teams keep Subversion working copies updated and committed with less manual effort. It can discover SVN working copies, monitor changes, and commit either today&#039;s changes or all changes by choice.\n\nIntegration with TortoiseSVN and svn.exe makes it fit existing SVN environments, while tray controls and notifications keep the workflow lightweight.\n\nIt is designed for developers who manage several working copies and want cleaner history, fewer missed commits, and faster update routines.",
+      "shortDescription": "Review SVN patches across working copies, select files and schedule automatic commits after a quiet period.",
+      "fullDescription": "You edited a stylesheet, a Python file and some local notes. Only the stylesheet is ready. Open a parent folder, check the patch and commit that one file from the queue. Review SVN patches across working copies, select files and schedule automatic commits after a quiet period. The version 3.1 preview adds saved exclusions for exact paths.",
       "category": "Developer tools",
       "operatingSystem": "Windows",
       "appVersion": null,
       "pricingType": null,
       "price": null,
       "currency": null,
-      "microsoftStoreUrl": "https://apps.microsoft.com/detail/9ns8t816hvb3?hl=en-US&gl=US",
+      "microsoftStoreUrl": "https://apps.microsoft.com/detail/9NS8T816HVB3?cid=avsvn",
       "canonicalUrl": "https://ariavisionapps.com/apps/svn-autocommit/",
-      "heroImage": "screenshots/screenshot-1.png",
+      "heroImage": "screenshots/patch.png",
       "screenshots": [
         {
-          "src": "screenshots/screenshot-1.png",
-          "caption": "SVN Auto commit",
-          "alt": "SVN AutoCommit SVN Auto commit view on Windows",
-          "width": 613,
-          "height": 632
+          "src": "screenshots/patch.png",
+          "caption": "Review an excluded file without losing the patch.",
+          "alt": "Dark commit queue with a Python patch and one excluded file"
+        },
+        {
+          "src": "screenshots/exclusions.png",
+          "caption": "Look up saved paths across working copies.",
+          "alt": "Saved exclusions with three sample paths and a Remove exclusion button"
+        },
+        {
+          "src": "screenshots/revision.png",
+          "caption": "Check the included count before you commit.",
+          "alt": "A single selected stylesheet and the proposed revision message"
+        },
+        {
+          "src": "screenshots/rules.png",
+          "caption": "Choose the scope and quiet period.",
+          "alt": "Review only mode with three extension filters in Automation settings"
         }
       ],
       "imageAltTexts": {
-        "screenshots/screenshot-1.png": "SVN AutoCommit SVN Auto commit view on Windows"
+        "screenshots/patch.png": "Dark commit queue with a Python patch and one excluded file",
+        "screenshots/exclusions.png": "Saved exclusions with three sample paths and a Remove exclusion button",
+        "screenshots/revision.png": "A single selected stylesheet and the proposed revision message",
+        "screenshots/rules.png": "Review only mode with three extension filters in Automation settings"
       },
       "keyFeatures": [
-        "\udd52 Commit scope: Today / All — choose exactly what to commit",
-        "\udd0d Recursive watch (folder/drive) + auto-detect SVN working copies",
-        "🧰 TortoiseSVN / svn.exe integration — precise add/remove staging",
-        "Debounced auto-commit + single Start/Stop toggle",
-        "\udd04 One-click Update across all working copies",
-        "🪟 Windows tray app (minimize to tray, bottom-right)",
-        "Commit Scope switch — choose Today only or All changes per working copy.",
-        "Single Start/Stop toggle — one button; text & icon update automatically (tray action syncs too).",
-        "Smarter multi-repo Update/Commit — chunked paths to avoid command-line limits; better externals handling.",
-        "Precise staging with svn.exe — auto-add/remove only the targeted files; smoother TortoiseProc commits.",
-        "Midnight rollover safe — “today” window resets automatically at 00:00.",
-        "Performance tweaks — debounced scanning, adjustable intervals, skips .svn for less I/O."
+        "Find SVN working copies under a single parent folder.",
+        "Read text patches and preview new files before adding them.",
+        "Start with Review only to watch changes without committing.",
+        "Limit the queue by file extension or review all current changes.",
+        "Check the activity log if a conflict or update failure stops a commit.",
+        "Version 3.1 preview — keep exact file paths excluded after you restart."
       ],
       "useCases": [
-        "Support Windows developers workflows",
-        "Support software teams workflows",
-        "Support database and DevOps operators workflows"
+        "Review a patch",
+        "Exclude a file from automatic commits"
       ],
       "targetUsers": [
-        "Windows developers",
-        "Software teams",
-        "Database and DevOps operators"
+        "Windows developers using Subversion"
       ],
       "supportedFormats": [],
-      "offlineSupport": "",
-      "privacySummary": "App-specific privacy details should be reviewed in the Microsoft Store privacy link or the linked privacy policy.",
+      "offlineSupport": "You can inspect local changes with svn.exe. Commits and updates to a remote repository require a connection and access to that server.",
+      "privacySummary": "Settings, recent folders and saved exclusions stay on this PC. Your SVN client handles credentials. Updates and commits contact the repository you configure.",
       "systemRequirements": [
-        "Windows 10 version 14393.0 or higher",
-        "Available on: PC, Mobile, Surface Hub, HoloLens"
+        "Windows 10 version 1809 or later, or Windows 11, x64 PC",
+        "An existing Subversion working copy",
+        "Install svn.exe for full functionality. TortoiseSVN is optional for interactive dialogs."
       ],
       "faqItems": [
         {
-          "question": "Can SVN AutoCommit detect SVN working copies?",
-          "answer": "Yes. It is described as a tray app that auto-detects SVN working copies and helps commit selected changes."
+          "question": "What do I need to get started?",
+          "answer": "Install the Subversion command-line client separately and point Settings to svn.exe. Open a trusted parent folder containing an existing checkout. Check the extension list first. It starts with .fmb and .fmx for Oracle Forms."
         },
         {
-          "question": "Does SVN AutoCommit work with TortoiseSVN?",
-          "answer": "Yes. The app description mentions integration with TortoiseSVN and svn.exe, plus a one-click Update action."
+          "question": "Will the app commit when I open it?",
+          "answer": "Monitoring starts off. Choose Review only to watch edits. In Auto commit mode, a new eligible edit starts the quiet period. When it ends, the whole included queue can be committed, including earlier changes. Each working copy is handled separately."
         },
         {
-          "question": "Which version-control app pairs well with SVN AutoCommit?",
-          "answer": "Git Automation is the closest related Aria Vision app for teams that also manage Git and GitHub repositories."
+          "question": "What happens if I rename an excluded file?",
+          "answer": "In the 3.1 preview an exclusion applies to one exact local path. Review the new path after a rename. Updates can still change files and other SVN clients have their own rules."
         },
         {
-          "question": "Where can I install SVN AutoCommit?",
-          "answer": "SVN AutoCommit is available from the Microsoft Store listing linked on this page."
+          "question": "How do I recover from a failed update?",
+          "answer": "Check Activity and SVN status in each working copy. Resolve conflicts in your normal client, refresh the queue and check for revisions already committed in other projects before trying again."
+        },
+        {
+          "question": "Does it work offline?",
+          "answer": "You can inspect local changes with svn.exe. Commits and updates to a remote repository require a connection and access to that server."
+        },
+        {
+          "question": "Can I use TortoiseSVN?",
+          "answer": "You can open interactive dialogs with TortoiseProc.exe. Install svn.exe for full status, patches and unattended commits. With the dialogs alone the app tracks changes observed during the session."
         }
       ],
       "relatedAppSlugs": [
@@ -1873,19 +1888,19 @@
         "json-parser-pro",
         "speed-test-live"
       ],
-      "lastUpdated": "2026-05-31",
+      "lastUpdated": "2026-12-28",
       "publishedDate": "2025-09-15",
-      "ogTitle": "SVN AutoCommit - Automate SVN Commits for Windows | Aria Vision",
-      "ogDescription": "Automate SVN commits on Windows with working-copy detection, today",
-      "ogImage": "https://ariavisionapps.com/apps/svn-autocommit/screenshots/screenshot-1.png",
-      "twitterTitle": "SVN AutoCommit - Automate SVN Commits for Windows | Aria Vision",
-      "twitterDescription": "Automate SVN commits on Windows with working-copy detection, today",
+      "ogTitle": "SVN AutoCommit | Review and automate Subversion commits",
+      "ogDescription": "Review SVN patches, filter changes and automate commits on Windows. Preview saved file exclusions in SVN AutoCommit 3.1 for Subversion working copies.",
+      "ogImage": "https://ariavisionapps.com/apps/svn-autocommit/screenshots/patch.png",
+      "twitterTitle": "SVN AutoCommit | Review and automate Subversion commits",
+      "twitterDescription": "Review SVN patches, filter changes and automate commits on Windows. Preview saved file exclusions in SVN AutoCommit 3.1 for Subversion working copies.",
       "schemaApplicationCategory": "Developer tools",
-      "storyHeading": "Make SVN maintenance less repetitive.",
+      "storyHeading": "Send the stylesheet and keep the notes local",
       "icon": "icon.png",
-      "privacyUrl": "https://doc-hosting.flycricket.io/svn-auto-commit-privacy-policy/d250f3ed-6350-47f2-be61-bd0e718f9631/privacy",
-      "supportUrl": "mailto:sn.moosavi@gmail.com",
-      "approximateSizeInBytes": 40423551
+      "privacyUrl": "https://ariavisionapps.com/apps/svn-autocommit/privacy.txt",
+      "supportUrl": "https://ariavisionapps.com/#contact",
+      "approximateSizeInBytes": null
     },
     {
       "slug": "image-encryption",

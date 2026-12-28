@@ -364,23 +364,35 @@
     "lastUpdateDateUtc": "2026-06-02T23:14:48Z"
   },
   {
-    "productId": "9ns8t816hvb3",
+    "productId": "9NS8T816HVB3",
     "slug": "svn-autocommit",
     "title": "SVN AutoCommit",
     "categories": [
       "Developer tools"
     ],
-    "shortDescription": "Developer-first Windows tray app: auto-detects SVN working copies and autocommits just today’s changes (or all) to keep history clean—integrates with TortoiseSVN/svn.exe and adds one-click Update.",
-    "storeUrl": "https://apps.microsoft.com/detail/9ns8t816hvb3?hl=en-US&gl=US",
+    "shortDescription": "Review SVN patches across working copies, select files and schedule automatic commits after a quiet period.",
+    "storeUrl": "https://apps.microsoft.com/detail/9NS8T816HVB3?cid=avsvn",
     "icon": "icon.png",
     "screenshots": [
       {
-        "file": "screenshots/screenshot-1.png",
-        "caption": "SVN Auto commit"
+        "file": "screenshots/patch.png",
+        "caption": "Review an excluded file without losing the patch."
+      },
+      {
+        "file": "screenshots/exclusions.png",
+        "caption": "Look up saved paths across working copies."
+      },
+      {
+        "file": "screenshots/revision.png",
+        "caption": "Check the included count before you commit."
+      },
+      {
+        "file": "screenshots/rules.png",
+        "caption": "Choose the scope and quiet period."
       }
     ],
     "releaseDateUtc": "2025-09-15T06:58:07.9179287Z",
-    "lastUpdateDateUtc": "2026-05-31T07:50:03Z"
+    "lastUpdateDateUtc": null
   },
   {
     "productId": "9nt0vl81g1ds",
