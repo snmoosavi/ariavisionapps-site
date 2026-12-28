@@ -1,0 +1,75 @@
+{
+  "productId": "9P3N5SM2XTCK",
+  "slug": "flowvita",
+  "title": "FlowVita",
+  "categories": [
+    "Productivity"
+  ],
+  "shortDescription": "Plan tasks, check off daily habits and follow goal milestones in one offline Windows planner.",
+  "storeUrl": "https://apps.microsoft.com/detail/9P3N5SM2XTCK?cid=avflow",
+  "icon": "icon.png",
+  "screenshots": [
+    {
+      "file": "screenshots/plan.png",
+      "caption": "Give each task a time budget."
+    },
+    {
+      "file": "screenshots/review.png",
+      "caption": "Decide which tasks are finished."
+    },
+    {
+      "file": "screenshots/today.png",
+      "caption": "See what needs attention today."
+    },
+    {
+      "file": "screenshots/habits.png",
+      "caption": "Review a week of check-ins."
+    }
+  ],
+  "releaseDateUtc": null,
+  "publisherName": "Aria Vision",
+  "privacyUrl": "https://github.com/snmoosavi/FlowVita/blob/c3b07718fcf1d096975a3cf5ffbff38cea13084e/PRIVACY_POLICY_FlowVita.md",
+  "supportUris": [
+    {
+      "uri": "https://ariavisionapps.com/#contact"
+    }
+  ],
+  "lastUpdateDateUtc": null,
+  "description": "Start with the tasks due today. Pick one to focus on, check in on a habit and see how far you have come on a goal. Your records stay on your PC. Plan tasks, check off daily habits and follow goal milestones in one offline Windows planner. In the version 2.1 preview, assign minutes to open tasks and review completed sessions from a Pomodoro Pro history CSV.",
+  "features": [
+    "Find overdue work, priorities and reminder times in Today.",
+    "Switch between a day, a Monday-based week and a whole month.",
+    "Correct earlier habit check-ins and see your streak.",
+    "Track a goal with milestones or enter a percentage.",
+    "Record monthly income and spending manually in one currency.",
+    "Back up local records to JSON and export CSV for analysis."
+  ],
+  "appWebsiteUrl": "https://ariavisionapps.com/apps/flowvita/",
+  "version": "2.0.0.0",
+  "benefits": [
+    "See a day at a glance",
+    "Track habits and milestones"
+  ],
+  "targetUsers": [
+    "People planning tasks and routines on a Windows PC"
+  ],
+  "systemRequirements": {
+    "minimum": {
+      "title": "Minimum",
+      "items": [
+        {
+          "name": "System",
+          "description": "Windows 10 version 1809 or later, or Windows 11"
+        },
+        {
+          "name": "Processor",
+          "description": "x64 PC"
+        },
+        {
+          "name": "Optional",
+          "description": "Pomodoro Pro is optional and available separately."
+        }
+      ]
+    }
+  }
+}

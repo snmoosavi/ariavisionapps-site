@@ -886,5 +886,36 @@
     ],
     "releaseDateUtc": "2023-08-02T18:35:34.1080269Z",
     "lastUpdateDateUtc": "2023-08-02T18:35:21Z"
+  },
+  {
+    "productId": "9P3N5SM2XTCK",
+    "slug": "flowvita",
+    "title": "FlowVita",
+    "categories": [
+      "Productivity"
+    ],
+    "shortDescription": "Plan tasks, check off daily habits and follow goal milestones in one offline Windows planner.",
+    "storeUrl": "https://apps.microsoft.com/detail/9P3N5SM2XTCK?cid=avflow",
+    "icon": "icon.png",
+    "screenshots": [
+      {
+        "file": "screenshots/plan.png",
+        "caption": "Give each task a time budget."
+      },
+      {
+        "file": "screenshots/review.png",
+        "caption": "Decide which tasks are finished."
+      },
+      {
+        "file": "screenshots/today.png",
+        "caption": "See what needs attention today."
+      },
+      {
+        "file": "screenshots/habits.png",
+        "caption": "Review a week of check-ins."
+      }
+    ],
+    "releaseDateUtc": null,
+    "lastUpdateDateUtc": null
   }
 ]
