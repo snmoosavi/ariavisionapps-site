@@ -620,17 +620,17 @@
     "categories": [
       "Developer tools"
     ],
-    "shortDescription": "Json Parser Pro is a material-styled workbench for serious JSON work: dual code/tree views, JSONPath search, pretty/minify/sort, CSV export, and file diff—everything offline.",
-    "storeUrl": "https://apps.microsoft.com/detail/9n4q97szn9zr?hl=en-US&gl=US",
+    "shortDescription": "Inspect JSON offline, find errors and export CSV. Preview JSON Lines queries in version 2.1.",
+    "storeUrl": "https://apps.microsoft.com/detail/9N4Q97SZN9ZR?cid=avlines",
     "icon": "icon.png",
     "screenshots": [
       {
-        "file": "screenshots/screenshot-1.png",
-        "caption": "PARSE jSON FILES"
+        "file": "screenshots/json-lines.png",
+        "caption": "Run a single query across all eight orders."
       },
       {
-        "file": "screenshots/screenshot-2.png",
-        "caption": "Parse Json"
+        "file": "screenshots/record-tree.png",
+        "caption": "Select Tokyo in the tree to jump to line three."
       }
     ],
     "releaseDateUtc": "2025-10-11T15:53:33.8137057Z",

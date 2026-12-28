@@ -3116,53 +3116,45 @@
         "🔎 JSONPath queries ($.a.b[0], bracket keys, [*]) + Copy JSONPath from any node",
         "🧾 Pretty / Minify / Key-sort with stable, deterministic output"
       ],
-      "seoTitle": "JSON Parser Pro - Inspect and Format JSON for Windows | Aria Vision",
-      "metaDescription": "Inspect JSON on Windows with dual code and tree views, JSONPath search, pretty formatting, minify, sorting, CSV export, and file diff.",
+      "seoTitle": "JSON Parser Pro for Windows | Offline JSON and JSON Lines",
+      "metaDescription": "Inspect JSON offline, validate syntax, compare files and export CSV on Windows. Preview JSON Lines queries in JSON Parser Pro 2.1.",
       "h1": "JSON Parser Pro",
-      "shortDescription": "Inspect, format, search, sort, minify, compare, and export JSON with dual code/tree views, JSONPath search, CSV export, and file diff.",
-      "fullDescription": "JSON Parser Pro gives developers and data users a structured workbench for reading, formatting, searching, and comparing JSON. Dual code and tree views make large or nested files easier to understand.\n\nPretty format, minify, sort, JSONPath search, CSV export, and file diff support common debugging, API, configuration, and data-cleanup workflows.\n\nIt is a useful everyday tool for anyone who needs to make sense of JSON without switching between several small utilities.",
+      "shortDescription": "Inspect JSON offline, find errors and export CSV. Preview JSON Lines queries in version 2.1.",
+      "fullDescription": "Explore a nested response in a tree, jump to a syntax error or turn an array of objects into a CSV. Your files stay on your PC while you work.",
       "category": "Developer tools",
       "operatingSystem": "Windows",
       "appVersion": null,
       "pricingType": null,
       "price": null,
       "currency": null,
-      "microsoftStoreUrl": "https://apps.microsoft.com/detail/9n4q97szn9zr?hl=en-US&gl=US",
+      "microsoftStoreUrl": "https://apps.microsoft.com/detail/9N4Q97SZN9ZR?cid=avlines",
       "canonicalUrl": "https://ariavisionapps.com/apps/json-parser-pro/",
-      "heroImage": "screenshots/screenshot-1.png",
+      "heroImage": "screenshots/json-lines.png",
       "screenshots": [
         {
-          "src": "screenshots/screenshot-1.png",
-          "caption": "PARSE JSON FILES",
-          "alt": "JSON Parser Pro file parsing workspace",
-          "width": 1919,
-          "height": 1033
+          "src": "screenshots/json-lines.png",
+          "alt": "JSON Parser Pro 2.1 showing eight JSON Lines records and the cities returned by $[*].city",
+          "caption": "Run a single query across all eight orders.",
+          "width": 1920,
+          "height": 1080
         },
         {
-          "src": "screenshots/screenshot-2.png",
-          "caption": "Parse JSON",
-          "alt": "JSON Parser Pro formatted JSON inspection view",
-          "width": 1919,
-          "height": 1031
+          "src": "screenshots/record-tree.png",
+          "alt": "JSON Lines tree with the city Tokyo selected in the third record",
+          "caption": "Select Tokyo in the tree to jump to line three.",
+          "width": 2220,
+          "height": 1008
         }
       ],
-      "imageAltTexts": {
-        "screenshots/screenshot-1.png": "JSON Parser Pro file parsing workspace",
-        "screenshots/screenshot-2.png": "JSON Parser Pro formatted JSON inspection view"
-      },
+      "imageAltTexts": [
+        "JSON Parser Pro 2.1 showing eight JSON Lines records and the cities returned by $[*].city",
+        "JSON Lines tree with the city Tokyo selected in the third record"
+      ],
       "keyFeatures": [
-        "Parse & validate JSON with precise error reporting and document stats",
-        "\udd0e JSONPath queries ($.a.b[0], bracket keys, [*]) + Copy JSONPath from any node",
-        "🧾 Pretty / Minify / Key-sort with stable, deterministic output",
-        "🧹 Cleanup tools: remove null/empty values recursively",
-        "\udd01 Array de-duplication (value-based, deep compare)",
-        "\udce4 CSV export from an array of objects (auto header merge)",
-        "\udd9a File diff/compare with normalized JSON for reliable results",
-        "\udd24 Unicode normalization (smart quotes → plain) to prevent parse errors",
-        "\udd0d In-source search for rapid navigation in large payloads",
-        "JSON parsing & validation + clear errors",
-        "Pretty / Minify / Key-sort",
-        "JSONPath queries + Copy JSONPath"
+        "Inspect keys and values in a collapsible tree.",
+        "Jump to syntax errors by line and column.",
+        "Compare files without indentation noise.",
+        "Save a selection as JSON or export object rows to CSV."
       ],
       "useCases": [
         "Support Windows developers workflows",
@@ -3175,30 +3167,32 @@
         "Database and DevOps operators"
       ],
       "supportedFormats": [
-        "JSON files"
+        "JSON",
+        "JSONL",
+        "NDJSON",
+        "CSV export"
       ],
-      "offlineSupport": "Offline use is referenced in the existing page content.",
-      "privacySummary": "App-specific privacy details should be reviewed in the Microsoft Store privacy link or the linked privacy policy.",
+      "offlineSupport": "File processing and queries work offline.",
+      "privacySummary": "No. The editor and queries work offline. Documents stay on your computer unless you save to a shared or synced location.",
       "systemRequirements": [
-        "Windows 10 version 14393.0 or higher",
-        "Available on: PC, Mobile, Surface Hub, HoloLens"
+        "Version 2.1 preview requires Windows 10 build 17763 or later on x64."
       ],
       "faqItems": [
         {
-          "question": "What JSON views does JSON Parser Pro include?",
-          "answer": "It includes dual code and tree views, making it easier to inspect and navigate structured JSON data."
+          "question": "How do I try JSON Lines?",
+          "answer": "In version 2.1, press Ctrl+Shift+L to open eight orders. Open a .jsonl or .ndjson file for your own data. For pasted text, choose JSONL above the editor. Each line needs one complete JSON value."
         },
         {
-          "question": "Can JSON Parser Pro compare or export data?",
-          "answer": "Yes. The product description mentions file diff and CSV export alongside pretty formatting, minify, sorting, and JSONPath search."
+          "question": "Can I save the orders as CSV?",
+          "answer": "Yes. Run $[*] to select the objects, then choose Export CSV. The app combines the column names across rows. Spreadsheet mode helps protect against formula-like text."
         },
         {
-          "question": "Which converter pairs well with JSON Parser Pro?",
-          "answer": "XML to JSON Converter Pro is a close companion when XML data needs to become JSON before inspection or cleanup."
+          "question": "Which files can I open?",
+          "answer": "Open UTF-8 files up to 32 MiB. Version 2.1 keeps each JSON Lines record on its own line when formatting. The editor loads the file into memory."
         },
         {
-          "question": "Where can I install JSON Parser Pro?",
-          "answer": "JSON Parser Pro is available from the Microsoft Store listing linked on this page."
+          "question": "Do I need an account?",
+          "answer": "No. The editor and queries work offline. Documents stay on your computer unless you save to a shared or synced location."
         }
       ],
       "relatedAppSlugs": [
@@ -3209,15 +3203,15 @@
         "ora-tnsnames-manager",
         "pyinstaller"
       ],
-      "lastUpdated": "2026-05-28",
+      "lastUpdated": "2026-12-28",
       "publishedDate": "2025-10-11",
-      "ogTitle": "JSON Parser Pro - Inspect and Format JSON for Windows | Aria Vision",
-      "ogDescription": "Inspect JSON on Windows with dual code and tree views, JSONPath search, pretty formatting, minify, sorting, CSV export, and file diff.",
-      "ogImage": "https://ariavisionapps.com/apps/json-parser-pro/screenshots/screenshot-1.png",
-      "twitterTitle": "JSON Parser Pro - Inspect and Format JSON for Windows | Aria Vision",
-      "twitterDescription": "Inspect JSON on Windows with dual code and tree views, JSONPath search, pretty formatting, minify, sorting, CSV export, and file diff.",
+      "ogTitle": "JSON Parser Pro for Windows | Offline JSON and JSON Lines",
+      "ogDescription": "Inspect JSON offline, validate syntax, compare files and export CSV on Windows. Preview JSON Lines queries in JSON Parser Pro 2.1.",
+      "ogImage": "https://ariavisionapps.com/apps/json-parser-pro/screenshots/json-lines.png",
+      "twitterTitle": "JSON Parser Pro for Windows | Offline JSON and JSON Lines",
+      "twitterDescription": "Inspect JSON offline, validate syntax, compare files and export CSV on Windows. Preview JSON Lines queries in JSON Parser Pro 2.1.",
       "schemaApplicationCategory": "Developer tools",
-      "storyHeading": "Make serious JSON work easier to inspect.",
+      "storyHeading": "Find the city in every order",
       "icon": "icon.png",
       "privacyUrl": "https://github.com/snmoosavi/jsonparser-privacy-policy/blob/5014ba7ca95d89f7b90ca18a0b70b7ae77bc3c76/PRIVACY_POLICY.md",
       "supportUrl": "mailto:sn.moosavi@gmail.com",
