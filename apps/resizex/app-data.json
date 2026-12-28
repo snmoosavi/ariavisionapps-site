@@ -1,0 +1,40 @@
+{
+  "productId": "9NWVK9H9HLCH",
+  "slug": "resizex",
+  "title": "ResizeX - Smart Image Resizer",
+  "categories": [
+    "Photo & video"
+  ],
+  "shortDescription": "Resize photos in batches. Check the crop, reuse your settings and keep the original files.",
+  "storeUrl": "https://apps.microsoft.com/detail/9NWVK9H9HLCH?cid=avresize",
+  "icon": "icon.png",
+  "screenshots": [
+    {
+      "file": "screenshots/resize.png",
+      "caption": "Choose a target size and preview your crop."
+    },
+    {
+      "file": "screenshots/results.png",
+      "caption": "Trace a numbered copy to its original folder in 2.1."
+    },
+    {
+      "file": "screenshots/names.png",
+      "caption": "Preview the first numbered copy in 2.1."
+    },
+    {
+      "file": "screenshots/compare.png",
+      "caption": "Check the encoded preview before saving."
+    }
+  ],
+  "publisherName": "Aria Vision",
+  "description": "Resize folders of photos offline on Windows. Preview crops, reuse presets and export JPEG, PNG or WebP copies. See how ResizeX 2.1 traces files with the same name.",
+  "features": [
+    "Resize by percentage or choose one of 11 target sizes.",
+    "Fit, crop, stretch or add a background to fill a canvas.",
+    "Save a preset with size, placement, format, quality and file suffix.",
+    "Export static JPEG, PNG, WebP, BMP or TIFF images and save a CSV log."
+  ],
+  "appWebsiteUrl": "https://ariavisionapps.com/apps/resizex/",
+  "supportUrl": "https://ariavisionapps.com/#contact",
+  "privacyUrl": "https://github.com/snmoosavi/ResizeX/blob/main/PRIVACY_POLICY.md"
+}

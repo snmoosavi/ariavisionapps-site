@@ -120,6 +120,7 @@
       "h1": "Photo & video Windows apps",
       "description": "Photo and video apps from Aria Vision support Windows creators who need subtitle generation, video downloads, background removal, AI image generation, and media preparation tools.",
       "appSlugs": [
+        "resizex",
         "ai-image-character-generator",
         "background-remover-pro",
         "subtitle-generator-pro",
@@ -789,6 +790,118 @@
       "privacyUrl": "https://github.com/snmoosavi/Audio-Enhancer-Pro/blob/71bd811f6a88c566cfb66fdd6d76ef4909a47898/Privacy-policy",
       "supportUrl": "mailto:sn.moosavi@gmail.com",
       "approximateSizeInBytes": 124692092
+    },
+    {
+      "slug": "resizex",
+      "appName": "ResizeX - Smart Image Resizer",
+      "shortName": "ResizeX - Smart Image Resizer",
+      "primaryKeyword": "batch image resizer for Windows",
+      "secondaryKeywords": [
+        "resize photos",
+        "batch image converter",
+        "crop thumbnails"
+      ],
+      "seoTitle": "ResizeX for Windows | Batch Image Resizer for Photos",
+      "metaDescription": "Resize folders of photos offline on Windows. Preview crops, reuse presets and export JPEG, PNG or WebP copies. See how ResizeX 2.1 traces files with the same name.",
+      "h1": "ResizeX - Smart Image Resizer",
+      "shortDescription": "Resize photos in batches. Check the crop, reuse your settings and keep the original files.",
+      "fullDescription": "Turn a folder of photos into web images, thumbnails or product tiles. Compare the original with the compressed preview and save new copies on your PC.",
+      "category": "Photo & video",
+      "operatingSystem": "Windows 10 and Windows 11 x64",
+      "microsoftStoreUrl": "https://apps.microsoft.com/detail/9NWVK9H9HLCH?cid=avresize",
+      "canonicalUrl": "https://ariavisionapps.com/apps/resizex/",
+      "heroImage": "screenshots/resize.png",
+      "ogImage": "https://ariavisionapps.com/apps/resizex/screenshots/resize.png",
+      "ogTitle": "ResizeX for Windows | Batch Image Resizer for Photos",
+      "ogDescription": "Resize folders of photos offline on Windows. Preview crops, reuse presets and export JPEG, PNG or WebP copies. See how ResizeX 2.1 traces files with the same name.",
+      "twitterTitle": "ResizeX for Windows | Batch Image Resizer for Photos",
+      "twitterDescription": "Resize folders of photos offline on Windows. Preview crops, reuse presets and export JPEG, PNG or WebP copies. See how ResizeX 2.1 traces files with the same name.",
+      "storyHeading": "Which folder did this photo come from?",
+      "screenshots": [
+        {
+          "src": "screenshots/resize.png",
+          "alt": "ResizeX shows an illustration fitted to a YouTube thumbnail with a preview of the output",
+          "caption": "Choose a target size and preview your crop.",
+          "width": 1320,
+          "height": 832
+        },
+        {
+          "src": "screenshots/results.png",
+          "alt": "ResizeX Results shows six saved JPEGs, four numbered copies and the selected source folder",
+          "caption": "Trace a numbered copy to its original folder in 2.1.",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "src": "screenshots/names.png",
+          "alt": "File names shows Cover_web.jpg and Cover_web (2).jpg",
+          "caption": "Preview the first numbered copy in 2.1.",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "src": "screenshots/compare.png",
+          "alt": "Original illustration and compressed output in the Compare view",
+          "caption": "Check the encoded preview before saving.",
+          "width": 1320,
+          "height": 832
+        }
+      ],
+      "imageAltTexts": [
+        "ResizeX shows an illustration fitted to a YouTube thumbnail with a preview of the output",
+        "ResizeX Results shows six saved JPEGs, four numbered copies and the selected source folder",
+        "File names shows Cover_web.jpg and Cover_web (2).jpg",
+        "Original illustration and compressed output in the Compare view"
+      ],
+      "keyFeatures": [
+        "Resize by percentage or choose one of 11 target sizes.",
+        "Fit, crop, stretch or add a background to fill a canvas.",
+        "Save a preset with size, placement, format, quality and file suffix.",
+        "Export static JPEG, PNG, WebP, BMP or TIFF images and save a CSV log."
+      ],
+      "faqItems": [
+        {
+          "question": "What if two photos share a name?",
+          "answer": "ResizeX adds a number to keep both copies. Version 2.1 also shows the source folder for the selected result and counts numbered copies."
+        },
+        {
+          "question": "Can I see compression before export?",
+          "answer": "Compare shows the original and a decoded preview at screen size. Adjust JPEG or WebP quality and check the estimated output size."
+        },
+        {
+          "question": "How do I make square product photos?",
+          "answer": "Choose Product tile for a 1200 by 1200 target. Fill and crop trims the edges. Pad to size keeps the whole image and fills the remaining space."
+        },
+        {
+          "question": "Can I keep transparent areas?",
+          "answer": "Use PNG, TIFF or WebP with a mode such as Fit inside. Pad to size uses a solid background. JPEG and BMP flatten transparent areas."
+        },
+        {
+          "question": "What are the limits?",
+          "answer": "Use single-frame images up to 55 megapixels and 60,000 pixels per side. WebP output is limited to 16,383 pixels per side. One batch accepts up to 10,000 files. Output uses 8-bit channels and omits source metadata."
+        },
+        {
+          "question": "Can I resize offline?",
+          "answer": "Yes. Use an x64 PC running Windows 10 version 1809 or later, or Windows 11. Resizing runs locally without an account."
+        }
+      ],
+      "lastUpdated": "2026-12-28",
+      "systemRequirements": [
+        "Yes. Use an x64 PC running Windows 10 version 1809 or later, or Windows 11. Resizing runs locally without an account."
+      ],
+      "offlineSupport": "Local processing",
+      "privacySummary": "Local processing. CSV logs include file paths.",
+      "supportedFormats": [
+        "PNG",
+        "WebP",
+        "JPEG",
+        "BMP",
+        "TIFF"
+      ],
+      "icon": "icon.png",
+      "privacyUrl": "https://github.com/snmoosavi/ResizeX/blob/main/PRIVACY_POLICY.md",
+      "supportUrl": "https://ariavisionapps.com/#contact",
+      "schemaApplicationCategory": "MultimediaApplication"
     },
     {
       "slug": "ai-image-character-generator",
