@@ -426,29 +426,17 @@
     "categories": [
       "Business"
     ],
-    "shortDescription": "A smart and powerful trading companion for analyzing charts, managing watchlists, planning risk, tracking trades, and improving your trading decisions with a clean, organized workflow.",
-    "storeUrl": "https://apps.microsoft.com/detail/9ntzhs8bbjdt?hl=en-US&gl=US",
+    "shortDescription": "Review crypto charts and test a risk scenario. Preview single-plan CSV export in version 5.1.",
+    "storeUrl": "https://apps.microsoft.com/detail/9NTZHS8BBJDT?cid=avplan",
     "icon": "icon.png",
     "screenshots": [
       {
-        "file": "screenshots/screenshot-1.jpg",
-        "caption": "Track your favorite symbols with live prices and 24h changes."
+        "file": "screenshots/export-plan.png",
+        "caption": "Preview a single CSV plan and decide whether to include a note."
       },
       {
-        "file": "screenshots/screenshot-2.jpg",
-        "caption": "Clear signal analysis with setup quality, targets, and key trading metrics."
-      },
-      {
-        "file": "screenshots/screenshot-3.jpg",
-        "caption": "Calculate position size, risk, stop loss, and reward-to-risk."
-      },
-      {
-        "file": "screenshots/screenshot-4.jpg",
-        "caption": "Track trade plans, notes, outcomes, and review history."
-      },
-      {
-        "file": "screenshots/screenshot-5.jpg",
-        "caption": "Mini Panel"
+        "file": "screenshots/journal-51.png",
+        "caption": "Select one saved snapshot from the Journal table."
       }
     ],
     "releaseDateUtc": "2026-05-15T05:56:38.6720622Z",

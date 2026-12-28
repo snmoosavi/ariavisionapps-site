@@ -2176,77 +2176,45 @@
         "⭐ Custom watchlist — Track your favorite trading symbols in one organized panel.",
         "🧠 Technical analysis summary — Review key indicators and market conditions quickly."
       ],
-      "seoTitle": "Trading Assistant Pro - Analyze Charts and Risk for Windows | Aria Vision",
-      "metaDescription": "Analyze charts, manage watchlists, plan risk, and track trading decisions on Windows with an organized workflow for practical market review.",
+      "seoTitle": "Trading Assistant Pro for Windows | Crypto charts and plans",
+      "metaDescription": "Review crypto spot charts and test a risk scenario on Windows. Preview the new CSV export for a single saved plan in Trading Assistant Pro 5.1.",
       "h1": "Trading Assistant Pro",
-      "shortDescription": "Analyze charts, manage watchlists, plan risk, and organize trading ideas in a professional Windows workspace for market review.",
-      "fullDescription": "Trading Assistant Pro brings chart analysis, watchlists, risk planning, and trade notes into a focused desktop dashboard. It helps traders review market context and organize possible setups before decisions are made.\n\nCandlestick charts, refresh controls, analysis panels, risk/reward planning, watchlists, and journal-style notes support a more disciplined preparation routine.\n\nIt is a strong companion to Trading Journal Pro: use one for planning and analysis, then the other for recording outcomes and reviewing performance.",
+      "shortDescription": "Review crypto charts and test a risk scenario. Preview single-plan CSV export in version 5.1.",
+      "fullDescription": "Compare completed candles, model fees and slippage, and save a snapshot in a local journal. Explore historical data from a CSV or follow supported Binance spot pairs online.",
       "category": "Business",
       "operatingSystem": "Windows",
       "appVersion": null,
       "pricingType": null,
       "price": null,
       "currency": null,
-      "microsoftStoreUrl": "https://apps.microsoft.com/detail/9ntzhs8bbjdt?hl=en-US&gl=US",
+      "microsoftStoreUrl": "https://apps.microsoft.com/detail/9NTZHS8BBJDT?cid=avplan",
       "canonicalUrl": "https://ariavisionapps.com/apps/trading-assistant-pro/",
-      "heroImage": "screenshots/screenshot-1.jpg",
+      "heroImage": "screenshots/export-plan.png",
       "screenshots": [
         {
-          "src": "screenshots/screenshot-1.jpg",
-          "caption": "Track your favorite symbols with live prices and 24h changes.",
-          "alt": "Trading Assistant Pro watchlist with live prices and daily changes",
-          "width": 1710,
-          "height": 919
+          "src": "screenshots/export-plan.png",
+          "alt": "Trading Assistant Pro 5.1 preview with a BTCUSDT chart and the plan export dialog",
+          "caption": "Preview a single CSV plan and decide whether to include a note.",
+          "width": 1920,
+          "height": 1080
         },
         {
-          "src": "screenshots/screenshot-2.jpg",
-          "caption": "Clear signal analysis with setup quality, targets, and key trading metrics.",
-          "alt": "Trading Assistant Pro signal analysis with setup quality and targets",
-          "width": 1711,
-          "height": 919
-        },
-        {
-          "src": "screenshots/screenshot-3.jpg",
-          "caption": "Calculate position size, risk, stop loss, and reward-to-risk.",
-          "alt": "Trading Assistant Pro position sizing calculator with risk and stop loss",
-          "width": 1711,
-          "height": 919
-        },
-        {
-          "src": "screenshots/screenshot-4.jpg",
-          "caption": "Track trade plans, notes, outcomes, and review history.",
-          "alt": "Trading Assistant Pro trade plan history and notes",
-          "width": 1711,
-          "height": 919
-        },
-        {
-          "src": "screenshots/screenshot-5.jpg",
-          "caption": "Mini Panel",
-          "alt": "Trading Assistant Pro mini panel for market workflow access",
-          "width": 1032,
-          "height": 818
+          "src": "screenshots/journal-51.png",
+          "alt": "English Journal screen with three sample snapshots and Export plan",
+          "caption": "Select one saved snapshot from the Journal table.",
+          "width": 1540,
+          "height": 908
         }
       ],
-      "imageAltTexts": {
-        "screenshots/screenshot-1.jpg": "Trading Assistant Pro watchlist with live prices and daily changes",
-        "screenshots/screenshot-2.jpg": "Trading Assistant Pro signal analysis with setup quality and targets",
-        "screenshots/screenshot-3.jpg": "Trading Assistant Pro position sizing calculator with risk and stop loss",
-        "screenshots/screenshot-4.jpg": "Trading Assistant Pro trade plan history and notes",
-        "screenshots/screenshot-5.jpg": "Trading Assistant Pro mini panel for market workflow access"
-      },
+      "imageAltTexts": [
+        "Trading Assistant Pro 5.1 preview with a BTCUSDT chart and the plan export dialog",
+        "English Journal screen with three sample snapshots and Export plan"
+      ],
       "keyFeatures": [
-        "\udcca Candlestick market chart — View price movement with a clean professional chart layout.",
-        "⭐ Custom watchlist — Track your favorite trading symbols in one organized panel.",
-        "🧠 Technical analysis summary — Review key indicators and market conditions quickly.",
-        "\udcc8 Signal score and setup status — See whether the current setup looks strong, weak, or neutral.",
-        "\udfaf Entry, stop loss, and target levels — Plan trade levels before making a decision.",
-        "🧮 Risk calculator — Estimate position size and risk based on your trading plan.",
-        "\udcdd Trade journal — Save trade ideas, notes, and reviews for better discipline.",
-        "Live refresh support — Keep supported market data updated while you monitor charts.",
-        "\udcbe Export market data to CSV — Save chart data for review, reporting, or external analysis.",
-        "\udccb One-click copy setup — Copy the full trade setup with entry, stop, targets, and notes.",
-        "Professional market dashboard with candlestick chart view",
-        "Watchlist for tracking favorite trading symbols"
+        "Inspect completed spot candles across seven intervals.",
+        "Compare entry, stop and target with estimated fees and slippage.",
+        "Replay a historical strategy and inspect simulated fills.",
+        "Save and search local snapshots."
       ],
       "useCases": [
         "Support traders workflows",
@@ -2262,29 +2230,30 @@
         "Market researchers",
         "Active traders"
       ],
-      "supportedFormats": [],
-      "offlineSupport": "",
-      "privacySummary": "App-specific privacy details should be reviewed in the Microsoft Store privacy link or the linked privacy policy.",
+      "supportedFormats": [
+        "CSV"
+      ],
+      "offlineSupport": "Local candle CSVs and saved plans work offline.",
+      "privacySummary": "Personal notes stay out of the CSV unless you select Include my saved note. The file includes the symbol, local timestamp, direction, prices and plan context. Protect this unencrypted file.",
       "systemRequirements": [
-        "Windows 10 version 14393.0 or higher",
-        "Available on: PC, Mobile, Surface Hub, HoloLens"
+        "Version 5.1 preview requires Windows 10 build 17763 or later on x64."
       ],
       "faqItems": [
         {
-          "question": "What trading tasks does Trading Assistant Pro organize?",
-          "answer": "It supports chart analysis, watchlists, risk planning, trade tracking, and decision review in a clean Windows workflow."
+          "question": "How do I export one plan?",
+          "answer": "In version 5.1, open Journal, select a saved row and choose Export plan. Review the saved prices. For a neutral snapshot, choose a direction. Save to a new CSV file."
         },
         {
-          "question": "Is Trading Assistant Pro only for journaling completed trades?",
-          "answer": "No. It is positioned as a trading companion for analysis and planning, while Trading Journal Pro focuses more on journaling and performance review."
+          "question": "Do I need Trading Journal Pro?",
+          "answer": "You can save and read a CSV without another purchase. To import the file as a plan, use Import CSV in Trading Journal Pro 7, a separate app. Check the preview before saving."
         },
         {
-          "question": "Which Aria Vision app pairs best with Trading Assistant Pro?",
-          "answer": "Trading Journal Pro pairs best for recording outcomes, reviewing performance, and building discipline after trade planning."
+          "question": "Does the export include my notes?",
+          "answer": "Personal notes stay out of the CSV unless you select Include my saved note. The file includes the symbol, local timestamp, direction, prices and plan context. Protect this unencrypted file."
         },
         {
-          "question": "Where can I install Trading Assistant Pro?",
-          "answer": "Trading Assistant Pro is available from the Microsoft Store listing linked on this page."
+          "question": "Can I work offline?",
+          "answer": "Yes. Import a matching UTF-8 candle CSV for historical analysis and replay. Online quotes, scanning and alerts depend on Binance availability in your region. Keep the app running for alerts."
         }
       ],
       "relatedAppSlugs": [
@@ -2293,15 +2262,15 @@
         "speed-test-live",
         "file-auto-backup"
       ],
-      "lastUpdated": "2026-05-28",
+      "lastUpdated": "2026-12-28",
       "publishedDate": "2026-05-15",
-      "ogTitle": "Trading Assistant Pro - Analyze Charts and Risk for Windows | Aria Vision",
-      "ogDescription": "Analyze charts, manage watchlists, plan risk, and track trading decisions on Windows with an organized workflow for practical market review.",
-      "ogImage": "https://ariavisionapps.com/apps/trading-assistant-pro/screenshots/screenshot-1.jpg",
-      "twitterTitle": "Trading Assistant Pro - Analyze Charts and Risk for Windows | Aria Vision",
-      "twitterDescription": "Analyze charts, manage watchlists, plan risk, and track trading decisions on Windows with an organized workflow for practical market review.",
+      "ogTitle": "Trading Assistant Pro for Windows | Crypto charts and plans",
+      "ogDescription": "Review crypto spot charts and test a risk scenario on Windows. Preview the new CSV export for a single saved plan in Trading Assistant Pro 5.1.",
+      "ogImage": "https://ariavisionapps.com/apps/trading-assistant-pro/screenshots/export-plan.png",
+      "twitterTitle": "Trading Assistant Pro for Windows | Crypto charts and plans",
+      "twitterDescription": "Review crypto spot charts and test a risk scenario on Windows. Preview the new CSV export for a single saved plan in Trading Assistant Pro 5.1.",
       "schemaApplicationCategory": "Business",
-      "storyHeading": "Prepare trade ideas with a clearer market workspace.",
+      "storyHeading": "From chart to journal plan",
       "icon": "icon.png",
       "privacyUrl": "https://github.com/snmoosavi/Trading-Assistant-Pro/blob/d184b8bba5be97d875f273d1dbce31edb3680671/PRIVACY_POLICY.md",
       "supportUrl": "mailto:sn.moosavi@gmail.com",
