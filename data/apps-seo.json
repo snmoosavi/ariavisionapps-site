@@ -3779,98 +3779,117 @@
       "slug": "chemical-structure-viewer",
       "appName": "Chemical Structure Viewer",
       "shortName": "Chemical Structure Viewer",
-      "primaryKeyword": "View Chemical Structures for Windows",
+      "primaryKeyword": "3D molecule viewer for Windows",
       "secondaryKeywords": [
-        "Education",
-        "Chemical Structure Viewer Windows app",
-        "Create Chemical Structure",
-        "Key Features (Summarized)",
-        "3D Molecular Visualization: Rotate and zoom to explore molecules in detail."
+        "molecule viewer",
+        "3D chemistry",
+        "chemical structure",
+        "SMILES viewer",
+        "molecular geometry",
+        "MOL SDF files",
+        "2D molecule diagram"
       ],
-      "seoTitle": "Chemical Structure Viewer - View Chemical Structures for Windows | Aria Vision",
-      "metaDescription": "Visualize chemical structures in 3D on Windows with a focused viewer for students, educators, researchers, and chemistry learners.",
+      "seoTitle": "Chemical Structure Viewer | 3D molecule models for Windows",
+      "metaDescription": "Rotate 3D molecules, measure distances and save 2D diagrams on Windows. Explore 16 offline examples and preview three questions for chemistry class.",
       "h1": "Chemical Structure Viewer",
-      "shortDescription": "Visualize chemical structures in 3D on Windows with a focused viewer for students, educators, researchers, and chemistry learners.",
-      "fullDescription": "Chemical Structure Viewer gives chemistry learners and educators a visual way to inspect molecular structures in 3D. It is useful when flat formulas are not enough to understand shape, orientation, or spatial relationships.\n\nStudents can use it for learning and review, while educators and researchers can use it as a lightweight visualization companion.\n\nThe app keeps the experience focused on viewing and understanding structures without overwhelming the user with unrelated tools.",
+      "shortDescription": "Rotate 3D molecules, compare shapes and save diagrams for class. Start with 16 examples offline.",
+      "fullDescription": "What does a molecule look like beyond its formula? Open caffeine, rotate it and see where the oxygen and nitrogen atoms sit. Switch to a 2D diagram to follow the bonds, or use space fill to explore the shape of the whole molecule.\n\nVersion 2.1 preview · Practice with three molecules\nWhich atom connects the two hydrogen atoms in water? Choose Practice to rotate labeled models, compare shapes and follow bonds. Retry with a hint and check your first-try results. No account is needed. Answers are not saved.\n\nStart offline\nChoose from 16 examples, enter a SMILES string or drop in a single MOL, SDF or SMILES record. For other chemical names, you can approve a search on PubChem. Check the first match using the displayed compound ID and formula.\n\nExplore a structure\nShow element labels, hide hydrogen atoms or turn on automatic rotation. Select two atoms to estimate their distance in angstroms. Check molar mass, atom and bond counts, rings, charge and canonical SMILES. Return to recent structures during the same session.\n\nMake a classroom illustration\nCopy your view or save a PNG or JPEG up to 3840 pixels wide. Save the full 2D diagram as an SVG for scalable lines in notes or handouts. Switch between light and dark themes.\n\nScope and limits\nFor learning and illustration. The app generates estimated coordinates, including for imported files. Distances describe one computed model. Files must contain one UTF-8 record up to 256 KiB. SMILES input is limited to 512 characters. The viewer supports up to 120 input atoms and 240 atoms including hydrogens. Estimated 3D requires a supported single fragment with up to 120 atoms including hydrogens. Other supported structures open in 2D.\n\nVersion 2 runs on x64 desktops with Windows 10 version 1809 or later or Windows 11. Only optional name searches need internet access for viewing structures. Try an example to get started.",
       "category": "Education",
       "operatingSystem": "Windows",
-      "appVersion": null,
+      "appVersion": "2.0.0.0",
       "pricingType": null,
       "price": null,
       "currency": null,
-      "microsoftStoreUrl": "https://apps.microsoft.com/detail/9p04l1zt2mbw?hl=en-US&gl=US",
+      "microsoftStoreUrl": "https://apps.microsoft.com/detail/9P04L1ZT2MBW?cid=avchem",
       "canonicalUrl": "https://ariavisionapps.com/apps/chemical-structure-viewer/",
       "heroImage": "screenshots/screenshot-1.png",
       "screenshots": [
         {
           "src": "screenshots/screenshot-1.png",
-          "caption": "Structure Viewer molecule structure workspace",
-          "alt": "Chemical Structure Viewer molecule structure workspace",
-          "width": 1920,
-          "height": 1029
+          "caption": "Caffeine in the 3D viewer",
+          "alt": "Rotate a caffeine model and inspect its chemical formula."
         },
         {
           "src": "screenshots/screenshot-2.png",
-          "caption": "Structure Viewer chemical file display preview",
-          "alt": "Chemical Structure Viewer chemical file display preview",
-          "width": 1920,
-          "height": 1031
+          "caption": "Practice preview for version 2.1",
+          "alt": "Rotate the ethanol model and follow its bonds to answer the last of three offline questions."
         },
         {
           "src": "screenshots/screenshot-3.png",
-          "caption": "Structure Viewer structure inspection panel",
-          "alt": "Chemical Structure Viewer structure inspection panel",
-          "width": 1920,
-          "height": 1031
+          "caption": "Vanillin as a 2D diagram",
+          "alt": "Follow the bonds in a 2D diagram of vanillin."
+        },
+        {
+          "src": "screenshots/screenshot-4.png",
+          "caption": "A distance estimate in ethanol",
+          "alt": "Select two atoms in ethanol to estimate their distance."
+        },
+        {
+          "src": "screenshots/screenshot-5.png",
+          "caption": "Camphor in space fill view",
+          "alt": "Explore the shape of camphor in space fill view."
         }
       ],
-      "imageAltTexts": {
-        "screenshots/screenshot-1.png": "Chemical Structure Viewer molecule structure workspace",
-        "screenshots/screenshot-2.png": "Chemical Structure Viewer chemical file display preview",
-        "screenshots/screenshot-3.png": "Chemical Structure Viewer structure inspection panel"
-      },
+      "imageAltTexts": [
+        "Rotate a caffeine model and inspect its chemical formula.",
+        "Rotate the ethanol model and follow its bonds to answer the last of three offline questions.",
+        "Follow the bonds in a 2D diagram of vanillin.",
+        "Select two atoms in ethanol to estimate their distance.",
+        "Explore the shape of camphor in space fill view."
+      ],
       "keyFeatures": [
-        "Create Chemical Structure",
-        "Key Features (Summarized)",
-        "3D Molecular Visualization: Rotate and zoom to explore molecules in detail.",
-        "Instant Lookup: Enter a chemical name to view its 3D structure instantly.",
-        "PubChem Integration: Access accurate and up-to-date molecular data.",
-        "User-Friendly Interface: Simple controls for easy navigation.",
-        "Education & Research Tool: Useful for teaching, learning, and professional applications."
+        "Rotate and zoom a model in ball and stick or space fill view.",
+        "Switch to a 2D diagram and export it as SVG.",
+        "Explore 16 examples offline or enter SMILES.",
+        "Open a single MOL, SDF or SMILES record by drag and drop.",
+        "Select two atoms to estimate their distance in angstroms.",
+        "Check formula, molar mass, charge, counts and canonical SMILES.",
+        "Copy a view or save PNG and JPEG images up to 3840 pixels wide.",
+        "Version 2.1 preview · Answer three offline practice questions with rotatable models, hints and a recap."
       ],
       "useCases": [
-        "Support students workflows",
-        "Support teachers workflows",
-        "Support self-learners workflows"
+        "Compare molecular shapes",
+        "Prepare a diagram for a handout"
       ],
       "targetUsers": [
         "Students",
-        "Teachers",
-        "Self-learners"
+        "Chemistry teachers"
       ],
-      "supportedFormats": [],
-      "offlineSupport": "",
-      "privacySummary": "App-specific privacy details should be reviewed in the Microsoft Store privacy link or the linked privacy policy.",
+      "supportedFormats": [
+        "MOL",
+        "SDF",
+        "SMI",
+        "SMILES",
+        "PNG",
+        "JPEG",
+        "SVG"
+      ],
+      "offlineSupport": "Yes. The 16 examples, SMILES entry, local files and image export work offline. For another name, the app asks before contacting PubChem. Check the first result against its formula and compound ID.",
+      "privacySummary": "Local examples, files and practice. Optional PubChem search with approval.",
       "systemRequirements": [
-        "Windows 10 version 14393.0 or higher",
-        "Available on: PC, Mobile, Surface Hub, HoloLens"
+        "Windows 10 version 1809 or later, or Windows 11",
+        "x64 desktop PC"
       ],
       "faqItems": [
         {
-          "question": "What does Chemical Structure Viewer visualize?",
-          "answer": "It is designed for viewing chemical structures in 3D, helping users inspect chemistry models on Windows."
+          "question": "Can I use the viewer without an internet connection?",
+          "answer": "Yes. The 16 examples, SMILES entry, local files and image export work offline. For another name, the app asks before contacting PubChem. Check the first result against its formula and compound ID."
         },
         {
-          "question": "Who is Chemical Structure Viewer made for?",
-          "answer": "The app description names students, educators, researchers, and anyone with an interest in chemistry."
+          "question": "How do I try the classroom activity?",
+          "answer": "In version 2.1, choose Practice or press Ctrl+P. Rotate water, carbon dioxide and ethanol. Use keys 1, 2 and 3 to answer, then review the results. Esc returns to your previous view. Answers are not saved. This activity is a preview until the update is available."
         },
         {
-          "question": "Which educational app is related to Chemical Structure Viewer?",
-          "answer": "Puzzle Fuzzle is the nearest Aria Vision educational app, with a visual puzzle workflow for learning and play."
+          "question": "Which files can I use?",
+          "answer": "Open a single UTF-8 MOL, SDF, SMI or SMILES record up to 256 KiB. Direct SMILES input accepts up to 512 characters. Save a PNG or JPEG up to 3840 pixels wide, or a full 2D diagram as SVG."
         },
         {
-          "question": "Where can I install Chemical Structure Viewer?",
-          "answer": "Chemical Structure Viewer is available from the Microsoft Store listing linked on this page."
+          "question": "Are these measured coordinates?",
+          "answer": "The viewer generates one estimated model, even for imported files. Use distances for illustration. Use the 2D diagram to check bond details. Supported structures that cannot be modeled in 3D may open in 2D only."
+        },
+        {
+          "question": "What do I need to run the desktop viewer?",
+          "answer": "Use an x64 PC with Windows 10 version 1809 or later, or Windows 11. No separate Python or chemistry toolkit installation is needed. The Store shows current regional pricing."
         }
       ],
       "relatedAppSlugs": [
@@ -3879,19 +3898,19 @@
         "qr-code-studio",
         "python-quick-installer-pro"
       ],
-      "lastUpdated": "2026-05-28",
+      "lastUpdated": "2026-12-28",
       "publishedDate": "2023-12-05",
-      "ogTitle": "Chemical Structure Viewer - View Chemical Structures for Windows | Aria Vision",
-      "ogDescription": "Visualize chemical structures in 3D on Windows with a focused viewer for students, educators, researchers, and chemistry learners.",
+      "ogTitle": "Chemical Structure Viewer | 3D molecule models for Windows",
+      "ogDescription": "Rotate 3D molecules, measure distances and save 2D diagrams on Windows. Explore 16 offline examples and preview three questions for chemistry class.",
       "ogImage": "https://ariavisionapps.com/apps/chemical-structure-viewer/screenshots/screenshot-1.png",
-      "twitterTitle": "Chemical Structure Viewer - View Chemical Structures for Windows | Aria Vision",
-      "twitterDescription": "Visualize chemical structures in 3D on Windows with a focused viewer for students, educators, researchers, and chemistry learners.",
+      "twitterTitle": "Chemical Structure Viewer | 3D molecule models for Windows",
+      "twitterDescription": "Rotate 3D molecules, measure distances and save 2D diagrams on Windows. Explore 16 offline examples and preview three questions for chemistry class.",
       "schemaApplicationCategory": "Education",
-      "storyHeading": "Explore chemical structures with a clearer visual view.",
+      "storyHeading": "See how atoms connect",
       "icon": "icon.png",
-      "privacyUrl": "https://doc-hosting.flycricket.io/chemical-structure-viewer-privacy-policy/27825a34-5921-4dc9-b7ca-3a9b44b427d5/privacy",
-      "supportUrl": "mailto:sn.moosavi@gmail.com",
-      "approximateSizeInBytes": 108309605
+      "privacyUrl": "https://ariavisionapps.com/apps/chemical-structure-viewer/#privacy",
+      "supportUrl": "mailto:sn.moosavi@gmail.com?subject=Chemical%20Structure%20Viewer",
+      "approximateSizeInBytes": null
     },
     {
       "slug": "video-downloader-pro",

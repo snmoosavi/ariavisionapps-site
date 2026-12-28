@@ -1,117 +1,73 @@
 {
-  "productId": "9p04l1zt2mbw",
+  "productId": "9P04L1ZT2MBW",
   "slug": "chemical-structure-viewer",
   "title": "Chemical Structure Viewer",
-  "publisherName": "aria vision",
+  "publisherName": "Aria Vision",
   "sourcePublisherQuery": "aria vision",
   "categories": [
     "Education"
   ],
-  "shortDescription": "The \"Chemical Structure Viewer\" is an innovative software tool designed for visualizing chemical structures in 3D. This application is a boon for students, educators, researchers, and anyone with an interest in chemistry.",
-  "description": "Chemical Structure Viewer is a powerful molecular visualization tool designed for students, educators, and professionals. It allows users to explore chemical structures interactively, making complex molecular concepts easier to understand. With features like real-time rotation, zooming, and instant chemical lookup, the app enhances learning and research experiences.\n\nKey Features (Summarized)\n3D Molecular Visualization: Rotate and zoom to explore molecules in detail.\nInstant Lookup: Enter a chemical name to view its 3D structure instantly.\nPubChem Integration: Access accurate and up-to-date molecular data.\nUser-Friendly Interface: Simple controls for easy navigation.\nEducational & Research Tool: Useful for teaching, learning, and professional applications.",
+  "shortDescription": "Rotate 3D molecules, compare shapes and save diagrams for class. Start with 16 examples offline.",
+  "description": "What does a molecule look like beyond its formula? Open caffeine, rotate it and see where the oxygen and nitrogen atoms sit. Switch to a 2D diagram to follow the bonds, or use space fill to explore the shape of the whole molecule.\n\nVersion 2.1 preview · Practice with three molecules\nWhich atom connects the two hydrogen atoms in water? Choose Practice to rotate labeled models, compare shapes and follow bonds. Retry with a hint and check your first-try results. No account is needed. Answers are not saved.\n\nStart offline\nChoose from 16 examples, enter a SMILES string or drop in a single MOL, SDF or SMILES record. For other chemical names, you can approve a search on PubChem. Check the first match using the displayed compound ID and formula.\n\nExplore a structure\nShow element labels, hide hydrogen atoms or turn on automatic rotation. Select two atoms to estimate their distance in angstroms. Check molar mass, atom and bond counts, rings, charge and canonical SMILES. Return to recent structures during the same session.\n\nMake a classroom illustration\nCopy your view or save a PNG or JPEG up to 3840 pixels wide. Save the full 2D diagram as an SVG for scalable lines in notes or handouts. Switch between light and dark themes.\n\nScope and limits\nFor learning and illustration. The app generates estimated coordinates, including for imported files. Distances describe one computed model. Files must contain one UTF-8 record up to 256 KiB. SMILES input is limited to 512 characters. The viewer supports up to 120 input atoms and 240 atoms including hydrogens. Estimated 3D requires a supported single fragment with up to 120 atoms including hydrogens. Other supported structures open in 2D.\n\nVersion 2 runs on x64 desktops with Windows 10 version 1809 or later or Windows 11. Only optional name searches need internet access for viewing structures. Try an example to get started.",
   "features": [
-    "Create Chemical Structure",
-    "first version",
-    "Key Features (Summarized)",
-    "3D Molecular Visualization: Rotate and zoom to explore molecules in detail.",
-    "Instant Lookup: Enter a chemical name to view its 3D structure instantly.",
-    "PubChem Integration: Access accurate and up-to-date molecular data.",
-    "User-Friendly Interface: Simple controls for easy navigation.",
-    "Education & Research Tool: Useful for teaching, learning, and professional applications."
+    "Rotate and zoom a model in ball and stick or space fill view.",
+    "Switch to a 2D diagram and export it as SVG.",
+    "Explore 16 examples offline or enter SMILES.",
+    "Open a single MOL, SDF or SMILES record by drag and drop.",
+    "Select two atoms to estimate their distance in angstroms.",
+    "Check formula, molar mass, charge, counts and canonical SMILES.",
+    "Copy a view or save PNG and JPEG images up to 3840 pixels wide.",
+    "Version 2.1 preview · Answer three offline practice questions with rotatable models, hints and a recap."
   ],
   "targetUsers": [
-    "students",
-    "teachers",
-    "self-learners"
+    "Students",
+    "Chemistry teachers"
   ],
   "benefits": [
-    "Explore technical topics visually",
-    "Learn through direct interaction",
-    "Keep educational tools simple and accessible",
-    "Built around create Chemical Structure",
-    "Built around first version",
-    "Built around key Features (Summarized)"
+    "Start offline with familiar molecules",
+    "Follow bonds in a 2D diagram",
+    "Save images for classroom slides"
   ],
-  "storeUrl": "https://apps.microsoft.com/detail/9p04l1zt2mbw?hl=en-US&gl=US",
+  "storeUrl": "https://apps.microsoft.com/detail/9P04L1ZT2MBW?cid=avchem",
   "icon": "icon.png",
   "screenshots": [
     {
       "file": "screenshots/screenshot-1.png",
-      "sourceUrl": "https://store-images.s-microsoft.com/image/apps.54443.14467650130380628.88f0294a-ffbe-4001-b534-1ff61ce558cb.fe26e341-7b2e-4268-9e1a-3c41ca21a850",
-      "caption": "Chemical Structure Viewer screenshot 1",
-      "width": 1920,
-      "height": 1029
+      "caption": "Caffeine in the 3D viewer",
+      "alt": "Rotate a caffeine model and inspect its chemical formula."
     },
     {
       "file": "screenshots/screenshot-2.png",
-      "sourceUrl": "https://store-images.s-microsoft.com/image/apps.35456.14467650130380628.88f0294a-ffbe-4001-b534-1ff61ce558cb.c56c82da-67df-4e8e-9bef-7b65e40c10a2",
-      "caption": "Chemical Structure Viewer screenshot 2",
-      "width": 1920,
-      "height": 1031
+      "caption": "Practice preview for version 2.1",
+      "alt": "Rotate the ethanol model and follow its bonds to answer the last of three offline questions."
     },
     {
       "file": "screenshots/screenshot-3.png",
-      "sourceUrl": "https://store-images.s-microsoft.com/image/apps.16422.14467650130380628.88f0294a-ffbe-4001-b534-1ff61ce558cb.18fc555d-b93d-4cd9-b0a4-5927e8d6b9eb",
-      "caption": "Chemical Structure Viewer screenshot 3",
-      "width": 1920,
-      "height": 1031
+      "caption": "Vanillin as a 2D diagram",
+      "alt": "Follow the bonds in a 2D diagram of vanillin."
+    },
+    {
+      "file": "screenshots/screenshot-4.png",
+      "caption": "A distance estimate in ethanol",
+      "alt": "Select two atoms in ethanol to estimate their distance."
+    },
+    {
+      "file": "screenshots/screenshot-5.png",
+      "caption": "Camphor in space fill view",
+      "alt": "Explore the shape of camphor in space fill view."
     }
   ],
   "releaseDateUtc": "2023-12-05T02:05:32.4469164Z",
-  "lastUpdateDateUtc": "2026-05-28T08:43:27Z",
-  "version": "",
-  "approximateSizeInBytes": 108309605,
-  "privacyUrl": "https://doc-hosting.flycricket.io/chemical-structure-viewer-privacy-policy/27825a34-5921-4dc9-b7ca-3a9b44b427d5/privacy",
-  "appWebsiteUrl": "",
+  "version": "2.0.0.0",
+  "approximateSizeInBytes": null,
+  "privacyUrl": "https://ariavisionapps.com/apps/chemical-structure-viewer/#privacy",
+  "appWebsiteUrl": "https://ariavisionapps.com/apps/chemical-structure-viewer/",
   "supportUris": [
-    {}
+    "mailto:sn.moosavi@gmail.com?subject=Chemical%20Structure%20Viewer"
   ],
-  "systemRequirements": {
-    "minimum": {
-      "title": "Minimum",
-      "items": [
-        {
-          "level": "HardBlock",
-          "itemCode": "dvc",
-          "name": "Available on",
-          "description": "PC, Mobile, Surface Hub, HoloLens",
-          "isValidationPassed": true,
-          "priority": "Default"
-        },
-        {
-          "level": "HardBlock",
-          "itemCode": "ops",
-          "name": "OS",
-          "description": "Windows 10 version 14393.0 or higher",
-          "validationHint": "required",
-          "isValidationPassed": true,
-          "priority": "Default"
-        }
-      ]
-    },
-    "recommended": {
-      "title": "Recommended",
-      "items": [
-        {
-          "level": "HardBlock",
-          "itemCode": "dvc",
-          "name": "Available on",
-          "description": "PC, Mobile, Surface Hub, HoloLens",
-          "isValidationPassed": true,
-          "priority": "Default"
-        },
-        {
-          "level": "HardBlock",
-          "itemCode": "ops",
-          "name": "OS",
-          "description": "Windows 10 version 14393.0 or higher",
-          "validationHint": "required",
-          "isValidationPassed": true,
-          "priority": "Default"
-        }
-      ]
-    }
-  },
-  "extractedFrom": "Microsoft Store publisher search and product detail APIs",
-  "extractedAt": "2026-06-18"
+  "systemRequirements": [
+    "Windows 10 version 1809 or later, or Windows 11",
+    "x64 desktop PC"
+  ],
+  "previewVersion": "2.1.0.0"
 }
