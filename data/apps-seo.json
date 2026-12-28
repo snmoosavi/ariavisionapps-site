@@ -1699,83 +1699,113 @@
       "slug": "speed-test-live",
       "appName": "Speed Test Live",
       "shortName": "Speed Test Live",
-      "primaryKeyword": "Monitor Network Speed for Windows",
+      "primaryKeyword": "internet speed test for Windows",
       "secondaryKeywords": [
-        "Developer tools",
-        "Speed Test Live Windows app",
-        "Real-Time Speed Test",
-        "Wi-Fi and Ethernet Status",
-        "Speed Metrics"
+        "internet speed test",
+        "bandwidth monitor",
+        "network traffic",
+        "WiFi disconnects",
+        "latency and jitter",
+        "data usage tracker",
+        "upload speed"
       ],
-      "seoTitle": "Speed Test Live - Monitor Network Speed for Windows | Aria Vision",
-      "metaDescription": "Monitor Wi-Fi and Ethernet speed on Windows with live download and upload rates, averages, min and max values, and traffic totals.",
+      "seoTitle": "Speed Test Live | Internet speed test and traffic monitor for Windows",
+      "metaDescription": "Test internet speed, latency and jitter on Windows. Watch traffic on your PC, compare speed tests and preview Wi-Fi and Ethernet disconnect reports.",
       "h1": "Speed Test Live",
-      "shortDescription": "Monitor live network activity on Windows with download and upload speed, connection status, traffic totals, and practical performance readings.",
-      "fullDescription": "Speed Test Live gives Windows users a clear view of incoming and outgoing network traffic. It helps monitor Wi-Fi and Ethernet status, current speed, average values, min and max readings, and total download and upload usage.\n\nThe app is useful when diagnosing unstable connections, checking bandwidth while working, or keeping an eye on network behavior during downloads, calls, streams, or technical tasks.\n\nInstead of opening a browser test every time, users can keep live network information close to the desktop workflow.",
+      "shortDescription": "See how much data your PC is moving right now. Run a speed test, then compare download, upload and latency with earlier results.",
+      "fullDescription": "Version 2.1 preview. Did your Wi-Fi disconnect during a call, or did traffic just slow down? Speed Test Live lets you compare Windows link status, local traffic and on-demand internet speed tests.\n\nCompare disconnects by time of day\nOpen Links and choose a Wi-Fi or Ethernet adapter. Compare the number of disconnects, time offline and observed time in 5-minute, 15-minute or hourly periods. Export a CSV before you close the app. The report covers the current UTC hour and up to 23 earlier hours while the app stays open.\n\nA disconnect means Windows reported that a connected adapter went down. A working link does not guarantee internet access. Pauses, missing readings and long gaps are excluded. Short interruptions between readings can go undetected.\n\nSee traffic as it happens\nOpen Monitor to follow incoming and outgoing traffic without starting a speed test. Select one Windows network adapter or see them all together. View a short spike, compare both directions on the same scale or follow an hour of activity. Point to a sample to see its time and rates.\n\nCheck your internet connection\nChoose Quick for a short check or Extended for a longer measurement. See download speed, upload speed, latency and jitter in one view. History keeps the last 100 completed tests on this PC so you can compare results across different times of day.\n\nKeep an eye on a transfer\nPin the mini monitor above other windows during a download, backup or video call. Switch between Mbps, MB/s and KB/s. Review combined average, minimum and peak rates, plus separate download and upload totals. Export recent samples or test history to CSV for your own analysis.\n\nHow measurements work\nMonitor uses Windows adapter counters. Local traffic is included, and virtual adapters or VPNs can count traffic more than once in the combined view. Wi-Fi signal quality appears when Windows provides it.\n\nOptional speed tests use the default network route and speed.cloudflare.com. Cloudflare sees your IP address. Quick transfers about 4 MB and Extended about 16 MB, plus protocol overhead. Data charges may apply. Single-stream HTTPS estimates vary with the route, server, background traffic and device. Latency uses HTTPS round trips.\n\nNo app account required. Monitoring works without running an internet test.",
       "category": "Developer tools",
       "operatingSystem": "Windows",
-      "appVersion": null,
+      "appVersion": "2.0.0.0",
       "pricingType": null,
       "price": null,
       "currency": null,
-      "microsoftStoreUrl": "https://apps.microsoft.com/detail/9njxnb3j0j9w?hl=en-US&gl=US",
+      "microsoftStoreUrl": "https://apps.microsoft.com/detail/9NJXNB3J0J9W?cid=avstl",
       "canonicalUrl": "https://ariavisionapps.com/apps/speed-test-live/",
       "heroImage": "screenshots/screenshot-1.png",
       "screenshots": [
         {
           "src": "screenshots/screenshot-1.png",
-          "caption": "Test Live Speed Test Live view",
-          "alt": "Speed Test Live Speed Test Live view on Windows",
-          "width": 604,
-          "height": 436
+          "caption": "Live desktop traffic",
+          "alt": "Follow live download and upload traffic on a shared timeline."
+        },
+        {
+          "src": "screenshots/screenshot-2.png",
+          "caption": "Sample Wi-Fi report in version 2.1",
+          "alt": "Compare Wi-Fi disconnects and observed time in five-minute periods. Sample link data shown."
+        },
+        {
+          "src": "screenshots/screenshot-3.png",
+          "caption": "Internet speed test",
+          "alt": "Run an internet speed test and see download, upload, latency and jitter."
+        },
+        {
+          "src": "screenshots/screenshot-4.png",
+          "caption": "Mini monitor",
+          "alt": "Keep the mini monitor above your work during a transfer."
+        },
+        {
+          "src": "screenshots/screenshot-5.png",
+          "caption": "Local test history",
+          "alt": "Compare completed internet tests in a history saved on this PC."
         }
       ],
-      "imageAltTexts": {
-        "screenshots/screenshot-1.png": "Speed Test Live Speed Test Live view on Windows"
-      },
+      "imageAltTexts": [
+        "Follow live download and upload traffic on a shared timeline.",
+        "Compare Wi-Fi disconnects and observed time in five-minute periods. Sample link data shown.",
+        "Run an internet speed test and see download, upload, latency and jitter.",
+        "Keep the mini monitor above your work during a transfer.",
+        "Compare completed internet tests in a history saved on this PC."
+      ],
       "keyFeatures": [
-        "Real-Time Speed Test",
-        "Wi-Fi and Ethernet Status",
-        "Speed Metrics",
-        "Data Usage Statistics",
-        "Real-Time Traffic Monitoring: Keep track of your system&#039;s inbound and outbound network traffic with detailed statistics.",
-        "Wi-Fi and Ethernet Status: View the current status of your Wi-Fi and Ethernet connections, including signal strength and connectivity details.",
-        "Speed Metrics: Analyze your network performance with average, minimum, and maximum speed indicators.",
-        "Data Usage Statistics: Monitor your total download and upload amounts to manage your data consumption effectively."
+        "Follow live download and upload traffic on Windows.",
+        "Version 2.1 preview · Compare disconnects and time offline by Wi-Fi or Ethernet adapter.",
+        "Version 2.1 preview · Group observations into 5, 15 or 60-minute periods and export a link report to CSV.",
+        "Run a Quick or Extended HTTPS speed test on demand.",
+        "Measure latency and jitter alongside download and upload speeds.",
+        "Inspect up to 3,600 recent traffic samples and export CSV files.",
+        "Compare your last 100 completed speed tests on this PC.",
+        "Pin the mini monitor above your work and switch between light and dark themes.",
+        "Select a Windows adapter and check Wi-Fi signal quality when available.",
+        "Review session totals and combined average, minimum and peak rates."
       ],
       "useCases": [
-        "Support Windows developers workflows",
-        "Support software teams workflows",
-        "Support database and DevOps operators workflows"
+        "Monitor uploads during a video call",
+        "Compare performance at different times of day"
       ],
       "targetUsers": [
-        "Windows developers",
-        "Software teams",
-        "Database and DevOps operators"
+        "Home office users",
+        "IT support"
       ],
-      "supportedFormats": [],
-      "offlineSupport": "",
-      "privacySummary": "App-specific privacy details should be reviewed in the Microsoft Store privacy link or the linked privacy policy.",
+      "supportedFormats": [
+        "CSV"
+      ],
+      "offlineSupport": "Yes. The monitor reads Windows counters, including local traffic. Only the optional internet test needs a connection to Cloudflare.",
+      "privacySummary": "Traffic history stays local. Optional internet tests exchange test data with Cloudflare.",
       "systemRequirements": [
-        "Windows 10 version 14393.0 or higher",
-        "Available on: PC, Mobile, Surface Hub, HoloLens"
+        "Windows 10 version 1809 or later, or Windows 11",
+        "x64 desktop PC"
       ],
       "faqItems": [
         {
-          "question": "What network details does Speed Test Live show?",
-          "answer": "It displays incoming and outgoing traffic, Wi-Fi and Ethernet status, average speed, minimum and maximum speed, and download/upload totals."
+          "question": "Can I monitor traffic without internet access?",
+          "answer": "Yes. The monitor reads Windows counters, including local traffic. Only the optional internet test needs a connection to Cloudflare."
         },
         {
-          "question": "Is Speed Test Live for continuous monitoring?",
-          "answer": "Yes. The product page describes real-time monitoring rather than a one-off browser speed test."
+          "question": "What does a disconnect mean?",
+          "answer": "In the 2.1 report, Windows saw a connected adapter go down between two nearby readings. Internet access can fail while an adapter stays connected. Short drops between readings can go undetected."
         },
         {
-          "question": "Which technical apps are related to Speed Test Live?",
-          "answer": "Git Automation, Ora TNSNames Manager, and JSON Parser Pro fit nearby developer and operations workflows."
+          "question": "How much data will a test use?",
+          "answer": "Quick transfers about 4 MB and Extended about 16 MB, plus protocol overhead. The test uploads generated bytes. Your provider may charge for data."
         },
         {
-          "question": "Where can I install Speed Test Live?",
-          "answer": "Speed Test Live is available from the Microsoft Store listing linked on this page."
+          "question": "Why do the chart and the speed test differ?",
+          "answer": "The chart shows traffic across selected adapters. The test estimates throughput over the default route to Cloudflare. VPNs and other transfers can affect both readings."
+        },
+        {
+          "question": "Where is my history?",
+          "answer": "The last 100 completed tests are stored on your PC. In version 2.1 the link report stays in memory. Export it to CSV before closing the app."
         }
       ],
       "relatedAppSlugs": [
@@ -1786,19 +1816,19 @@
         "file-auto-backup",
         "gaming-mode"
       ],
-      "lastUpdated": "2026-06-02",
+      "lastUpdated": "2026-12-28",
       "publishedDate": "2024-10-10",
-      "ogTitle": "Speed Test Live - Monitor Network Speed for Windows | Aria Vision",
-      "ogDescription": "Monitor Wi-Fi and Ethernet speed on Windows with live download and upload rates, averages, min and max values, and traffic totals.",
+      "ogTitle": "Speed Test Live | Internet speed test and traffic monitor for Windows",
+      "ogDescription": "Test internet speed, latency and jitter on Windows. Watch traffic on your PC, compare speed tests and preview Wi-Fi and Ethernet disconnect reports.",
       "ogImage": "https://ariavisionapps.com/apps/speed-test-live/screenshots/screenshot-1.png",
-      "twitterTitle": "Speed Test Live - Monitor Network Speed for Windows | Aria Vision",
-      "twitterDescription": "Monitor Wi-Fi and Ethernet speed on Windows with live download and upload rates, averages, min and max values, and traffic totals.",
+      "twitterTitle": "Speed Test Live | Internet speed test and traffic monitor for Windows",
+      "twitterDescription": "Test internet speed, latency and jitter on Windows. Watch traffic on your PC, compare speed tests and preview Wi-Fi and Ethernet disconnect reports.",
       "schemaApplicationCategory": "Developer tools",
-      "storyHeading": "Keep network performance visible while you work.",
+      "storyHeading": "When did your connection change?",
       "icon": "icon.png",
-      "privacyUrl": "https://doc-hosting.flycricket.io/network-observer-privacy-policy/94598c68-c3f9-4aa6-93ea-1b7425b9151d/privacy",
-      "supportUrl": "mailto:sn.moosavi@gmail.com",
-      "approximateSizeInBytes": 434362907
+      "privacyUrl": "https://ariavisionapps.com/apps/speed-test-live/#privacy",
+      "supportUrl": "mailto:sn.moosavi@gmail.com?subject=Speed%20Test%20Live",
+      "approximateSizeInBytes": null
     },
     {
       "slug": "svn-autocommit",

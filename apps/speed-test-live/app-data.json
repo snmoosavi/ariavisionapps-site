@@ -1,105 +1,75 @@
 {
-  "productId": "9njxnb3j0j9w",
+  "productId": "9NJXNB3J0J9W",
   "slug": "speed-test-live",
   "title": "Speed Test Live",
-  "publisherName": "aria vision",
+  "publisherName": "Aria Vision",
   "sourcePublisherQuery": "aria vision",
   "categories": [
     "Developer tools"
   ],
-  "shortDescription": "Monitor your system's incoming and outgoing network traffic in real time with Speed Test Live. This tool displays the status of your Wi-Fi and Ethernet connections, shows average, minimum, and maximum speeds, and tracks your total download and upload amounts  \nall in a user-friendly interface.",
-  "description": "Speed Test Live is a simple and powerful tool to measure your internet speed in real-time. With one tap, check your download, upload, and ping rates to ensure optimal connection performance. A reliable companion for monitoring your internet anytime, anywhere.",
+  "shortDescription": "See how much data your PC is moving right now. Run a speed test, then compare download, upload and latency with earlier results.",
+  "description": "Version 2.1 preview. Did your Wi-Fi disconnect during a call, or did traffic just slow down? Speed Test Live lets you compare Windows link status, local traffic and on-demand internet speed tests.\n\nCompare disconnects by time of day\nOpen Links and choose a Wi-Fi or Ethernet adapter. Compare the number of disconnects, time offline and observed time in 5-minute, 15-minute or hourly periods. Export a CSV before you close the app. The report covers the current UTC hour and up to 23 earlier hours while the app stays open.\n\nA disconnect means Windows reported that a connected adapter went down. A working link does not guarantee internet access. Pauses, missing readings and long gaps are excluded. Short interruptions between readings can go undetected.\n\nSee traffic as it happens\nOpen Monitor to follow incoming and outgoing traffic without starting a speed test. Select one Windows network adapter or see them all together. View a short spike, compare both directions on the same scale or follow an hour of activity. Point to a sample to see its time and rates.\n\nCheck your internet connection\nChoose Quick for a short check or Extended for a longer measurement. See download speed, upload speed, latency and jitter in one view. History keeps the last 100 completed tests on this PC so you can compare results across different times of day.\n\nKeep an eye on a transfer\nPin the mini monitor above other windows during a download, backup or video call. Switch between Mbps, MB/s and KB/s. Review combined average, minimum and peak rates, plus separate download and upload totals. Export recent samples or test history to CSV for your own analysis.\n\nHow measurements work\nMonitor uses Windows adapter counters. Local traffic is included, and virtual adapters or VPNs can count traffic more than once in the combined view. Wi-Fi signal quality appears when Windows provides it.\n\nOptional speed tests use the default network route and speed.cloudflare.com. Cloudflare sees your IP address. Quick transfers about 4 MB and Extended about 16 MB, plus protocol overhead. Data charges may apply. Single-stream HTTPS estimates vary with the route, server, background traffic and device. Latency uses HTTPS round trips.\n\nNo app account required. Monitoring works without running an internet test.",
   "features": [
-    "Real-Time Speed Test",
-    "Wi-Fi and Ethernet Status",
-    "Speed Metrics",
-    "Data Usage Statistics",
-    "Real-Time Traffic Monitoring: Keep track of your system's inbound and outbound network traffic with detailed statistics.",
-    "Wi-Fi and Ethernet Status: View the current status of your Wi-Fi and Ethernet connections, including signal strength and connectivity details.",
-    "Speed Metrics: Analyze your network performance with average, minimum, and maximum speed indicators.",
-    "Data Usage Statistics: Monitor your total download and upload amounts to manage your data consumption effectively."
+    "Follow live download and upload traffic on Windows.",
+    "Version 2.1 preview · Compare disconnects and time offline by Wi-Fi or Ethernet adapter.",
+    "Version 2.1 preview · Group observations into 5, 15 or 60-minute periods and export a link report to CSV.",
+    "Run a Quick or Extended HTTPS speed test on demand.",
+    "Measure latency and jitter alongside download and upload speeds.",
+    "Inspect up to 3,600 recent traffic samples and export CSV files.",
+    "Compare your last 100 completed speed tests on this PC.",
+    "Pin the mini monitor above your work and switch between light and dark themes.",
+    "Select a Windows adapter and check Wi-Fi signal quality when available.",
+    "Review session totals and combined average, minimum and peak rates."
   ],
   "targetUsers": [
-    "Windows developers",
-    "software teams",
-    "database and DevOps operators"
+    "Home office users",
+    "IT support"
   ],
   "benefits": [
-    "Reduce repetitive setup work",
-    "Keep technical workflows visible and controlled",
-    "Move from task to result with fewer manual steps",
-    "Built around real-Time Speed Test",
-    "Built around wi-Fi and Ethernet Status",
-    "Built around speed Metrics"
+    "Follow traffic during a call",
+    "Compare test results",
+    "Export CSV reports"
   ],
-  "storeUrl": "https://apps.microsoft.com/detail/9njxnb3j0j9w?hl=en-US&gl=US",
+  "storeUrl": "https://apps.microsoft.com/detail/9NJXNB3J0J9W?cid=avstl",
   "icon": "icon.png",
   "screenshots": [
     {
       "file": "screenshots/screenshot-1.png",
-      "sourceUrl": "https://store-images.s-microsoft.com/image/apps.63380.13671884893311470.e2f940f3-32c0-4fa4-8492-334eb4700929.0c12d09a-5bee-45ef-96f9-15782528e354",
-      "caption": "Speed Test Live",
-      "width": 604,
-      "height": 436
+      "caption": "Live desktop traffic",
+      "alt": "Follow live download and upload traffic on a shared timeline."
+    },
+    {
+      "file": "screenshots/screenshot-2.png",
+      "caption": "Sample Wi-Fi report in version 2.1",
+      "alt": "Compare Wi-Fi disconnects and observed time in five-minute periods. Sample link data shown."
+    },
+    {
+      "file": "screenshots/screenshot-3.png",
+      "caption": "Internet speed test",
+      "alt": "Run an internet speed test and see download, upload, latency and jitter."
+    },
+    {
+      "file": "screenshots/screenshot-4.png",
+      "caption": "Mini monitor",
+      "alt": "Keep the mini monitor above your work during a transfer."
+    },
+    {
+      "file": "screenshots/screenshot-5.png",
+      "caption": "Local test history",
+      "alt": "Compare completed internet tests in a history saved on this PC."
     }
   ],
   "releaseDateUtc": "2024-10-10T03:36:56.3407058Z",
-  "lastUpdateDateUtc": "2026-06-02T23:14:48Z",
-  "version": "",
-  "approximateSizeInBytes": 434362907,
-  "privacyUrl": "https://doc-hosting.flycricket.io/network-observer-privacy-policy/94598c68-c3f9-4aa6-93ea-1b7425b9151d/privacy",
-  "appWebsiteUrl": "",
+  "version": "2.0.0.0",
+  "approximateSizeInBytes": null,
+  "privacyUrl": "https://ariavisionapps.com/apps/speed-test-live/#privacy",
+  "appWebsiteUrl": "https://ariavisionapps.com/apps/speed-test-live/",
   "supportUris": [
-    {
-      "uri": "mailto:sn.moosavi@gmail.com"
-    }
+    "mailto:sn.moosavi@gmail.com?subject=Speed%20Test%20Live"
   ],
-  "systemRequirements": {
-    "minimum": {
-      "title": "Minimum",
-      "items": [
-        {
-          "level": "HardBlock",
-          "itemCode": "dvc",
-          "name": "Available on",
-          "description": "PC, Mobile, Surface Hub, HoloLens",
-          "isValidationPassed": true,
-          "priority": "Default"
-        },
-        {
-          "level": "HardBlock",
-          "itemCode": "ops",
-          "name": "OS",
-          "description": "Windows 10 version 14393.0 or higher",
-          "validationHint": "required",
-          "isValidationPassed": true,
-          "priority": "Default"
-        }
-      ]
-    },
-    "recommended": {
-      "title": "Recommended",
-      "items": [
-        {
-          "level": "HardBlock",
-          "itemCode": "dvc",
-          "name": "Available on",
-          "description": "PC, Mobile, Surface Hub, HoloLens",
-          "isValidationPassed": true,
-          "priority": "Default"
-        },
-        {
-          "level": "HardBlock",
-          "itemCode": "ops",
-          "name": "OS",
-          "description": "Windows 10 version 14393.0 or higher",
-          "validationHint": "required",
-          "isValidationPassed": true,
-          "priority": "Default"
-        }
-      ]
-    }
-  },
-  "extractedFrom": "Microsoft Store publisher search and product detail APIs",
-  "extractedAt": "2026-06-18"
+  "systemRequirements": [
+    "Windows 10 version 1809 or later, or Windows 11",
+    "x64 desktop PC"
+  ],
+  "previewVersion": "2.1.0.0"
 }
