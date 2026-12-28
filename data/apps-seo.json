@@ -37,6 +37,7 @@
       "description": "Developer tools from Aria Vision help Windows users package Python apps, inspect JSON and XML, automate Git or SVN tasks, manage Oracle connection files, and test network speed with focused desktop workflows.",
       "appSlugs": [
         "git-automation",
+        "icon-scaler-pro",
         "json-parser-pro",
         "ora-tnsnames-manager",
         "pyinstaller",
@@ -3103,6 +3104,111 @@
       "privacyUrl": "https://doc-hosting.flycricket.io/markdown-to-html-converter-privacy-policy/9b074282-b0c0-49ce-a100-a757583ed11f/privacy",
       "supportUrl": "mailto:sn.moosavi@gmail.com",
       "approximateSizeInBytes": 54050413
+    },
+    {
+      "slug": "icon-scaler-pro",
+      "appName": "Icon Scaler Pro",
+      "shortName": "Icon Scaler Pro",
+      "primaryKeyword": "Windows icon scaler",
+      "secondaryKeywords": [
+        "ICO generator",
+        "MSIX logo sizes",
+        "PNG icon pack"
+      ],
+      "seoTitle": "Icon Scaler Pro for Windows | ICO packs and MSIX logos",
+      "metaDescription": "Create multi-size Windows ICO files and PNG icon packs offline. Preview the MSIX checklist in Icon Scaler Pro 2.1 to find missing logos and incorrect sizes.",
+      "h1": "Icon Scaler Pro",
+      "shortDescription": "Turn one image into a Windows ICO or PNG pack. Preview the MSIX logo checker in 2.1.",
+      "fullDescription": "Turn one image into a multi-size ICO or a folder of PNGs. Preview small icons, adjust the padding and export your files offline.",
+      "category": "Developer tools",
+      "operatingSystem": "Windows 10 and Windows 11 x64",
+      "microsoftStoreUrl": "https://apps.microsoft.com/detail/9P2QDL65M9DL?cid=avlogos",
+      "canonicalUrl": "https://ariavisionapps.com/apps/icon-scaler-pro/",
+      "heroImage": "screenshots/msix-check.png",
+      "ogImage": "https://ariavisionapps.com/apps/icon-scaler-pro/screenshots/msix-check.png",
+      "ogTitle": "Icon Scaler Pro for Windows | ICO packs and MSIX logos",
+      "ogDescription": "Create multi-size Windows ICO files and PNG icon packs offline. Preview the MSIX checklist in Icon Scaler Pro 2.1 to find missing logos and incorrect sizes.",
+      "twitterTitle": "Icon Scaler Pro for Windows | ICO packs and MSIX logos",
+      "twitterDescription": "Create multi-size Windows ICO files and PNG icon packs offline. Preview the MSIX checklist in Icon Scaler Pro 2.1 to find missing logos and incorrect sizes.",
+      "storyHeading": "Which two logos need attention?",
+      "screenshots": [
+        {
+          "src": "screenshots/msix-check.png",
+          "alt": "Icon Scaler Pro finds a 32 px logo where 44 px is expected and a missing StoreLogo.png",
+          "caption": "Find one missing file and one incorrect size.",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "src": "screenshots/msix-export.png",
+          "alt": "Nine PNGs verified in a separate MSIX Assets folder",
+          "caption": "Review the nine newly generated PNGs.",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "src": "screenshots/artwork.png",
+          "alt": "Icon Scaler Pro artwork and six small previews for a Windows icon",
+          "caption": "See how your artwork looks at small sizes.",
+          "width": 1320,
+          "height": 832
+        }
+      ],
+      "imageAltTexts": [
+        "Icon Scaler Pro finds a 32 px logo where 44 px is expected and a missing StoreLogo.png",
+        "Nine PNGs verified in a separate MSIX Assets folder",
+        "Icon Scaler Pro artwork and six small previews for a Windows icon"
+      ],
+      "keyFeatures": [
+        "Combine square sizes up to 256 px into one Windows ICO.",
+        "Preview small sizes and adjust framing, padding and corners.",
+        "Save profiles for repeat projects.",
+        "Verify each output and save a folder or ZIP."
+      ],
+      "faqItems": [
+        {
+          "question": "What does MSIX check look for?",
+          "answer": "Version 2.1 compares PNG names and dimensions for Square44x44Logo, Square150x150Logo and StoreLogo. Check three, nine or 21 files depending on your selected scales."
+        },
+        {
+          "question": "Can I check a signed package?",
+          "answer": "Choose a folder of PNGs. This tool does not open MSIX files, read custom manifest names or test Store eligibility. Verify manifest paths separately."
+        },
+        {
+          "question": "Which sizes do I need?",
+          "answer": "Use the checklist that matches your project. Core uses 44, 150 and 50 pixels. Multi-scale adds 200% and 400%. All seven adds 125%, 150%, 250% and 300%. Windows can use other resource layouts."
+        },
+        {
+          "question": "Will it change my original logos?",
+          "answer": "The checker reads your files. Export new set renders a separate folder using the image on Artwork and the current Appearance settings. Review those files before using them in your project."
+        },
+        {
+          "question": "Can I make icons offline?",
+          "answer": "Yes. Open a local static PNG, WebP, JPEG, BMP, TIFF or ICO image. The app uses the largest layer of an ICO. Choose up to 64 sizes and export a pack without an account."
+        },
+        {
+          "question": "Which Windows versions are supported?",
+          "answer": "Use an x64 PC running Windows 10 version 1809 or later, or Windows 11. The app accepts images up to 40 megapixels."
+        }
+      ],
+      "lastUpdated": "2026-12-28",
+      "systemRequirements": [
+        "Use an x64 PC running Windows 10 version 1809 or later, or Windows 11. The app accepts images up to 40 megapixels."
+      ],
+      "offlineSupport": "Local processing",
+      "privacySummary": "Local images and profiles.",
+      "supportedFormats": [
+        "PNG",
+        "WebP",
+        "JPEG",
+        "BMP",
+        "TIFF input",
+        "ICO"
+      ],
+      "icon": "icon.png",
+      "privacyUrl": "https://github.com/snmoosavi/Icon-Scaler-pro/blob/main/PRIVACY_POLICY_ICON_SCALER.md",
+      "supportUrl": "https://ariavisionapps.com/#contact",
+      "schemaApplicationCategory": "DeveloperApplication"
     },
     {
       "slug": "json-parser-pro",

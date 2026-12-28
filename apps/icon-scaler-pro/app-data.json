@@ -1,0 +1,36 @@
+{
+  "productId": "9P2QDL65M9DL",
+  "slug": "icon-scaler-pro",
+  "title": "Icon Scaler Pro",
+  "categories": [
+    "Developer tools"
+  ],
+  "shortDescription": "Turn one image into a Windows ICO or PNG pack. Preview the MSIX logo checker in 2.1.",
+  "storeUrl": "https://apps.microsoft.com/detail/9P2QDL65M9DL?cid=avlogos",
+  "icon": "icon.png",
+  "screenshots": [
+    {
+      "file": "screenshots/msix-check.png",
+      "caption": "Find one missing file and one incorrect size."
+    },
+    {
+      "file": "screenshots/msix-export.png",
+      "caption": "Review the nine newly generated PNGs."
+    },
+    {
+      "file": "screenshots/artwork.png",
+      "caption": "See how your artwork looks at small sizes."
+    }
+  ],
+  "publisherName": "Aria Vision",
+  "description": "Create multi-size Windows ICO files and PNG icon packs offline. Preview the MSIX checklist in Icon Scaler Pro 2.1 to find missing logos and incorrect sizes.",
+  "features": [
+    "Combine square sizes up to 256 px into one Windows ICO.",
+    "Preview small sizes and adjust framing, padding and corners.",
+    "Save profiles for repeat projects.",
+    "Verify each output and save a folder or ZIP."
+  ],
+  "appWebsiteUrl": "https://ariavisionapps.com/apps/icon-scaler-pro/",
+  "supportUrl": "https://ariavisionapps.com/#contact",
+  "privacyUrl": "https://github.com/snmoosavi/Icon-Scaler-pro/blob/main/PRIVACY_POLICY_ICON_SCALER.md"
+}
