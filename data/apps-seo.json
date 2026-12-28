@@ -218,6 +218,63 @@
   ],
   "apps": [
     {
+      "slug": "authenticator-suite",
+      "appName": "Authenticator Suite",
+      "shortName": "Authenticator Suite",
+      "category": "Security",
+      "primaryKeyword": "offline authenticator for Windows",
+      "secondaryKeywords": [
+        "TOTP",
+        "HOTP",
+        "two factor authentication",
+        "offline verification codes"
+      ],
+      "seoTitle": "Authenticator Suite for Windows, Android and browsers | Aria Vision",
+      "metaDescription": "Explore offline verification codes with Authenticator Suite. Learn how to pair selected accounts, protect local vaults and check Android and browser availability.",
+      "h1": "Authenticator Suite",
+      "shortDescription": "Explore offline verification codes with Authenticator Suite. Learn how to pair selected accounts, protect local vaults and check Android and browser availability.",
+      "fullDescription": "Windows preview with independent local vaults for selected time-based accounts.",
+      "operatingSystem": "Windows 10 and 11",
+      "appVersion": null,
+      "microsoftStoreUrl": "https://apps.microsoft.com/detail/9PLC71SV441C",
+      "canonicalUrl": "https://ariavisionapps.com/apps/authenticator-suite/",
+      "heroImage": "cover.png",
+      "icon": "icon.png",
+      "keyFeatures": [
+        "Local vaults",
+        "Selective pairing",
+        "Offline codes"
+      ],
+      "faqItems": [
+        {
+          "question": "Does my PC have to stay on?",
+          "answer": "After a successful pairing, your device can generate codes using its local clock. Reconnect to the Windows app to update your selected accounts."
+        },
+        {
+          "question": "Why is a code being rejected?",
+          "answer": "Check the clock and time zone on the device. Confirm that you selected the right account and code type. For counter-based accounts, check the counter with your service."
+        },
+        {
+          "question": "What happens if I lose a device?",
+          "answer": "Revoke the device on Windows. An offline copy can keep working. Use recovery codes to regain access and replace the setup keys at each issuing service."
+        },
+        {
+          "question": "Can you reset my passphrase?",
+          "answer": "No. Keep recovery codes and an encrypted backup. Clearing a browser profile or removing its extension requires a new pairing."
+        },
+        {
+          "question": "Will the extension submit my sign-in?",
+          "answer": "No. Fill requires your action, an exact approved HTTPS origin and a focused top-level one-time code field. Check the destination before signing in."
+        }
+      ],
+      "privacyUrl": "https://ariavisionapps.com/apps/authenticator-suite/#privacy",
+      "supportUrl": "https://ariavisionapps.com/apps/authenticator-suite/#support",
+      "lastUpdated": "2026-12-28",
+      "publishedDate": null,
+      "ogImage": "https://ariavisionapps.com/apps/authenticator-suite/cover.png",
+      "schemaApplicationCategory": "SecurityApplication"
+    },
+    {
       "slug": "trading-journal-pro",
       "appName": "Trading Journal Pro",
       "shortName": "Trading Journal Pro",

@@ -1,0 +1,22 @@
+{
+  "productId": "9PLC71SV441C",
+  "slug": "authenticator-suite",
+  "title": "Authenticator Suite",
+  "publisherName": "Aria Vision",
+  "categories": [
+    "Security"
+  ],
+  "shortDescription": "Explore offline verification codes with Authenticator Suite. Learn how to pair selected accounts, protect local vaults and check Android and browser availability.",
+  "description": "Windows preview with independent local vaults for selected time-based accounts.",
+  "storeUrl": "https://apps.microsoft.com/detail/9PLC71SV441C",
+  "appWebsiteUrl": "https://ariavisionapps.com/apps/authenticator-suite/",
+  "privacyUrl": "https://ariavisionapps.com/apps/authenticator-suite/#privacy",
+  "supportUris": [
+    "https://ariavisionapps.com/apps/authenticator-suite/#support"
+  ],
+  "version": null,
+  "previewVersion": "1.0.0.0",
+  "icon": "icon.png",
+  "screenshots": [],
+  "availability": "Preview"
+}

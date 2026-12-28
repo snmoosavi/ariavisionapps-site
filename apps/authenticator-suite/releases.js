@@ -1,0 +1,1 @@
+window.suiteReleases = Object.freeze({windows:false,android:null,chrome:null,edge:null,firefox:null,chromiumCompatible:false});
