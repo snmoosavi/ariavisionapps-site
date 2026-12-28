@@ -1551,161 +1551,104 @@
     },
     {
       "slug": "git-automation",
-      "appName": "Git Automation",
-      "shortName": "Git Automation",
-      "primaryKeyword": "Manage GitHub Workflows for Windows",
+      "appName": "Git Automation Pro",
+      "shortName": "Git Automation Pro",
+      "primaryKeyword": "Git client for Windows",
       "secondaryKeywords": [
-        "Developer tools",
-        "Git Automation Windows app",
-        "🔐 Secure GitHub connection",
-        "📂 Auto-load repositories",
-        "⬇️ Clone repositories"
+        "Git repository status",
+        "Git staging",
+        "GitHub workflows",
+        "multiple Git repositories"
       ],
-      "seoTitle": "Git Automation - Manage GitHub Workflows for Windows | Aria Vision",
-      "metaDescription": "Manage Git and GitHub on Windows with repository loading, commits, branches, pull requests, issues, safe mode, dry runs, and activity logs.",
-      "h1": "Git Automation",
-      "shortDescription": "Manage Git and GitHub tasks from a secure Windows desktop app with commits, branches, pull requests, issues, dry runs, and activity logs.",
-      "fullDescription": "Git Automation helps developers handle everyday Git and GitHub work without repeating the same command-line steps. Load repositories, review status, commit, push, manage branches, create pull requests, and view issues from one interface.\n\nSafe Mode, dry-run previews, activity logs, and secure token handling help make actions more visible before they run. That is valuable when working across multiple repositories or repetitive workflows.\n\nIt is made for developers who still want control, but prefer a cleaner desktop workflow for routine repository operations.",
+      "seoTitle": "Git Automation Pro for Windows | Git repository status and staging",
+      "metaDescription": "Review Git changes on Windows, stage one file at a time and preview commands. See how Git Automation Pro 2.1 checks up to 10 recent repositories.",
+      "h1": "Git Automation Pro",
+      "shortDescription": "Review Git patches and stage the files you want to commit. Preview version 2.1 to see changes across up to 10 repositories.",
+      "fullDescription": "Make a focused commit even when you have changes in several projects. Read a patch, stage the files that belong together and preview the Git commands before you run them. Version 2.1 preview adds Repo status. Compare up to 10 trusted recent worktrees, filter by conflict or tracking status and open a specific file for review. The check uses local tracking information.",
       "category": "Developer tools",
       "operatingSystem": "Windows",
       "appVersion": null,
       "pricingType": null,
       "price": null,
       "currency": null,
-      "microsoftStoreUrl": "https://apps.microsoft.com/detail/9nv6zj5ql54v?hl=en-US&gl=US",
+      "microsoftStoreUrl": "https://apps.microsoft.com/detail/9NV6ZJ5QL54V?cid=avgit",
       "canonicalUrl": "https://ariavisionapps.com/apps/git-automation/",
-      "heroImage": "screenshots/screenshot-1.jpg",
+      "heroImage": "screenshots/status.png",
       "screenshots": [
         {
-          "src": "screenshots/screenshot-1.jpg",
-          "caption": "Dashboard",
-          "alt": "Git Automation dashboard for repository status and common actions",
-          "width": 1707,
-          "height": 921
+          "src": "screenshots/status.png",
+          "caption": "Check seven recent repositories in one view.",
+          "alt": "Repo status shows a conflict in Harbor API and three incoming commits for Coastline docs"
         },
         {
-          "src": "screenshots/screenshot-2.jpg",
-          "caption": "Repository Manager",
-          "alt": "Git Automation repository manager for local projects",
-          "width": 1670,
-          "height": 941
+          "src": "screenshots/overview.png",
+          "caption": "Start with the current branch.",
+          "alt": "Lighthouse repository overview with seven changes and two staged files"
         },
         {
-          "src": "screenshots/screenshot-3.jpg",
-          "caption": "Git Status",
-          "alt": "Git Automation status view for changed files",
-          "width": 1672,
-          "height": 941
+          "src": "screenshots/patch.png",
+          "caption": "Review one file before staging it.",
+          "alt": "A CSS patch with additions and deletions in the light theme"
         },
         {
-          "src": "screenshots/screenshot-4.jpg",
-          "caption": "Commit & Push",
-          "alt": "Git Automation commit and push workflow",
-          "width": 1672,
-          "height": 941
-        },
-        {
-          "src": "screenshots/screenshot-5.jpg",
-          "caption": "Branch Manager",
-          "alt": "Git Automation branch manager for switching branches",
-          "width": 1672,
-          "height": 941
-        },
-        {
-          "src": "screenshots/screenshot-6.jpg",
-          "caption": "Pull Request",
-          "alt": "Git Automation pull request helper view",
-          "width": 1672,
-          "height": 941
-        },
-        {
-          "src": "screenshots/screenshot-7.jpg",
-          "caption": "Issues",
-          "alt": "Git Automation remote repository settings",
-          "width": 1672,
-          "height": 941
-        },
-        {
-          "src": "screenshots/screenshot-8.jpg",
-          "caption": "Automation Workflows",
-          "alt": "Git Automation history view for recent Git activity",
-          "width": 1672,
-          "height": 941
-        },
-        {
-          "src": "screenshots/screenshot-9.jpg",
-          "caption": "Activity Log",
-          "alt": "Git Automation safe mode and validation panel",
-          "width": 1672,
-          "height": 941
-        },
-        {
-          "src": "screenshots/screenshot-10.jpg",
-          "caption": "Settings",
-          "alt": "Git Automation shortcuts for repeated repository tasks",
-          "width": 1672,
-          "height": 941
+          "src": "screenshots/history.png",
+          "caption": "Search for a commit by subject.",
+          "alt": "Three commits matching the search for map"
         }
       ],
       "imageAltTexts": {
-        "screenshots/screenshot-1.jpg": "Git Automation dashboard for repository status and common actions",
-        "screenshots/screenshot-2.jpg": "Git Automation repository manager for local projects",
-        "screenshots/screenshot-3.jpg": "Git Automation status view for changed files",
-        "screenshots/screenshot-4.jpg": "Git Automation commit and push workflow",
-        "screenshots/screenshot-5.jpg": "Git Automation branch manager for switching branches",
-        "screenshots/screenshot-6.jpg": "Git Automation pull request helper view",
-        "screenshots/screenshot-7.jpg": "Git Automation remote repository settings",
-        "screenshots/screenshot-8.jpg": "Git Automation history view for recent Git activity",
-        "screenshots/screenshot-9.jpg": "Git Automation safe mode and validation panel",
-        "screenshots/screenshot-10.jpg": "Git Automation shortcuts for repeated repository tasks"
+        "screenshots/status.png": "Repo status shows a conflict in Harbor API and three incoming commits for Coastline docs",
+        "screenshots/overview.png": "Lighthouse repository overview with seven changes and two staged files",
+        "screenshots/patch.png": "A CSS patch with additions and deletions in the light theme",
+        "screenshots/history.png": "Three commits matching the search for map"
       },
       "keyFeatures": [
-        "\udd10 Secure GitHub connection",
-        "\udcc2 Auto-load repositories",
-        "⬇ Clone repositories",
-        "\udd0d Git status preview",
-        "➕ Add files",
-        "\udcac Commit changes",
-        "Push to branch",
-        "\udd04 Pull latest changes",
-        "\udf3f Branch management",
-        "\udd00 Create Pull Requests",
-        "\udc1e View Issues",
-        "\udccb View PRs"
+        "Preview in 2.1 — compare the working trees and branches of up to 10 recent Git folders.",
+        "Compare staged and unstaged patches before committing.",
+        "Stage or unstage a single file while keeping other changes separate.",
+        "Find a commit in the latest 100 by author, subject, date or hash.",
+        "Preview the commands in a workflow and check its activity log.",
+        "Connect GitHub to browse repositories, issues and pull requests."
       ],
       "useCases": [
-        "Support Windows developers workflows",
-        "Support software teams workflows",
-        "Support database and DevOps operators workflows"
+        "Review staged changes",
+        "Compare recent worktrees in 2.1 preview"
       ],
       "targetUsers": [
-        "Windows developers",
-        "Software teams",
-        "Database and DevOps operators"
+        "Developers using Git on Windows"
       ],
       "supportedFormats": [],
-      "offlineSupport": "",
-      "privacySummary": "App-specific privacy details should be reviewed in the Microsoft Store privacy link or the linked privacy policy.",
+      "offlineSupport": "Local review and commits work without one. GitHub features need internet, appropriate permissions and a token or a GitHub OAuth client ID with device flow enabled.",
+      "privacySummary": "The recent list stores folder paths on your PC. Clear it from the repository selector. Saved GitHub tokens use Windows Credential Manager.",
       "systemRequirements": [
-        "Windows 10 version 14393.0 or higher",
-        "Available on: PC, Mobile, Surface Hub, HoloLens"
+        "Windows 10 version 1809 or later, or Windows 11, x64 PC",
+        "Git for Windows on PATH",
+        "Internet access and authorization for remote operations"
       ],
       "faqItems": [
         {
-          "question": "Can Git Automation create pull requests from the desktop?",
-          "answer": "Yes. The app includes repository loading, branch management, commits, pushes, pull request creation, issue viewing, and PR viewing."
+          "question": "How do I check several projects?",
+          "answer": "In the 2.1 preview, open each trusted Git folder once. Choose Repo status, then Check recent. Filter by conflicts or changes and press Enter on a row to open its files."
         },
         {
-          "question": "Does Git Automation include safeguards before running Git actions?",
-          "answer": "Yes. Safe Mode, Dry Run previews, secure token storage, activity logs, and background execution are part of the workflow."
+          "question": "Does a check pull from my remote?",
+          "answer": "No. Repo status uses local tracking information. Fetch separately and check again to see recent remote changes."
         },
         {
-          "question": "Which developer apps pair well with Git Automation?",
-          "answer": "PyInstaller, SVN AutoCommit, and JSON Parser Pro support adjacent packaging, version-control, and data-inspection work."
+          "question": "Can a clean branch be behind?",
+          "answer": "Yes. Clean means there are no local file changes. The upstream column compares commits against the last known tracking branch."
         },
         {
-          "question": "Where can I install Git Automation?",
-          "answer": "Git Automation is available from the Microsoft Store listing linked on this page."
+          "question": "What do I need to install?",
+          "answer": "Use an x64 Windows 10 or 11 PC and install Git for Windows separately. Make sure git.exe is on PATH. Set your Git author name and email before committing."
+        },
+        {
+          "question": "Do I need a GitHub account?",
+          "answer": "Local review and commits work without one. GitHub features need internet, appropriate permissions and a token or a GitHub OAuth client ID with device flow enabled."
+        },
+        {
+          "question": "Does it commit everything?",
+          "answer": "A standard commit uses the staged files. Review the preview first. Stage all and some workflows can include untracked files."
         }
       ],
       "relatedAppSlugs": [
@@ -1716,19 +1659,19 @@
         "ora-tnsnames-manager",
         "xml-to-json-converter-pro"
       ],
-      "lastUpdated": "2026-06-08",
+      "lastUpdated": "2026-12-28",
       "publishedDate": "2026-06-08",
-      "ogTitle": "Git Automation - Manage GitHub Workflows for Windows | Aria Vision",
-      "ogDescription": "Manage Git and GitHub on Windows with repository loading, commits, branches, pull requests, issues, safe mode, dry runs, and activity logs.",
-      "ogImage": "https://ariavisionapps.com/apps/git-automation/screenshots/screenshot-1.jpg",
-      "twitterTitle": "Git Automation - Manage GitHub Workflows for Windows | Aria Vision",
-      "twitterDescription": "Manage Git and GitHub on Windows with repository loading, commits, branches, pull requests, issues, safe mode, dry runs, and activity logs.",
+      "ogTitle": "Git Automation Pro for Windows | Git repository status and staging",
+      "ogDescription": "Review Git changes on Windows, stage one file at a time and preview commands. See how Git Automation Pro 2.1 checks up to 10 recent repositories.",
+      "ogImage": "https://ariavisionapps.com/apps/git-automation/screenshots/status.png",
+      "twitterTitle": "Git Automation Pro for Windows | Git repository status and staging",
+      "twitterDescription": "Review Git changes on Windows, stage one file at a time and preview commands. See how Git Automation Pro 2.1 checks up to 10 recent repositories.",
       "schemaApplicationCategory": "Developer tools",
-      "storyHeading": "Bring common GitHub work into one controlled workspace.",
+      "storyHeading": "Which project needs attention first?",
       "icon": "icon.png",
       "privacyUrl": "https://github.com/snmoosavi/Git_automation/blob/da287067547fa9e0578349aaa19c45cdfd3654ae/PRIVACY_POLICY_Git_Automation_Pro.md",
       "supportUrl": "mailto:sn.moosavi@gmail.com",
-      "approximateSizeInBytes": 47577309
+      "approximateSizeInBytes": null
     },
     {
       "slug": "speed-test-live",

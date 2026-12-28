@@ -314,55 +314,31 @@
     "lastUpdateDateUtc": "2026-06-13T00:09:51Z"
   },
   {
-    "productId": "9nv6zj5ql54v",
+    "productId": "9NV6ZJ5QL54V",
     "slug": "git-automation",
-    "title": "Git Automation",
+    "title": "Git Automation Pro",
     "categories": [
       "Developer tools"
     ],
-    "shortDescription": "Control GitHub faster with a secure desktop app for commits, branches, pull requests, issues, and automated Git workflows.",
-    "storeUrl": "https://apps.microsoft.com/detail/9nv6zj5ql54v?hl=en-US&gl=US",
+    "shortDescription": "Review Git patches and stage the files you want to commit. Preview version 2.1 to see changes across up to 10 repositories.",
+    "storeUrl": "https://apps.microsoft.com/detail/9NV6ZJ5QL54V?cid=avgit",
     "icon": "icon.png",
     "screenshots": [
       {
-        "file": "screenshots/screenshot-1.jpg",
-        "caption": "Dashboard"
+        "file": "screenshots/status.png",
+        "caption": "Check seven recent repositories in one view."
       },
       {
-        "file": "screenshots/screenshot-2.jpg",
-        "caption": "Repository Manager"
+        "file": "screenshots/overview.png",
+        "caption": "Start with the current branch."
       },
       {
-        "file": "screenshots/screenshot-3.jpg",
-        "caption": "Git Status"
+        "file": "screenshots/patch.png",
+        "caption": "Review one file before staging it."
       },
       {
-        "file": "screenshots/screenshot-4.jpg",
-        "caption": "Commit & Push"
-      },
-      {
-        "file": "screenshots/screenshot-5.jpg",
-        "caption": "Branch Manager"
-      },
-      {
-        "file": "screenshots/screenshot-6.jpg",
-        "caption": "Pull Request"
-      },
-      {
-        "file": "screenshots/screenshot-7.jpg",
-        "caption": "Issues"
-      },
-      {
-        "file": "screenshots/screenshot-8.jpg",
-        "caption": "Automation Workflows"
-      },
-      {
-        "file": "screenshots/screenshot-9.jpg",
-        "caption": "Activity Log"
-      },
-      {
-        "file": "screenshots/screenshot-10.jpg",
-        "caption": "Settings"
+        "file": "screenshots/history.png",
+        "caption": "Search for a commit by subject."
       }
     ],
     "releaseDateUtc": "2026-06-08T20:07:46.6418317Z",
