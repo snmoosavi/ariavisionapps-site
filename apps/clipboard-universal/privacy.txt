@@ -1,0 +1,11 @@
+Clipboard Universal privacy policy — December 28, 2026
+
+Clipboard capture starts only after you enable it. While running, including in the system tray, the app checks new clipboard changes and saves the types you choose. This may include private messages, passwords, images, links and file paths. Pause before copying anything sensitive. You can also add text or drag in content manually.
+
+The library stays on this PC. Saved clip content, notes, tags and paths use encryption with a key protected by your Windows account. Types, dates, sizes, flags, copy counts and settings are stored without encryption. Other software running as you may access your data. Files remain at their original locations. Previews and file exports read the referenced local files on request.
+
+The app does not send your history to Aria Vision or third parties, use analytics, show ads or provide cloud sync. When you copy, request a paste or export, content can be read by Windows, other apps or people with access to the destination. Exports are ordinary unencrypted files. Windows clipboard history and sync have separate controls. The optional Skip Windows history and sync setting asks Windows to exclude new copies made in this app. It does not erase older copies or block other apps from reading the clipboard. We skip recognized no-history markers, but not every app marks private content.
+
+Pause or quit to stop capture. Remove individual clips or clear the library in Tools. The count limit applies to unpinned clips. Pins remain until you remove them. Importing from the previous version leaves its original unencrypted database in your user folder. Clearing the new library does not remove that database, exported files, original files, backups or Windows clipboard history.
+
+If you contact support, we use information you provide to respond. Please avoid sending private clips. Contact Aria Vision at https://ariavisionapps.com/#contact.

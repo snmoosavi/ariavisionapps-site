@@ -448,23 +448,31 @@
     "lastUpdateDateUtc": "2026-05-28T15:49:44Z"
   },
   {
-    "productId": "9msvp97jmm53",
+    "productId": "9MSVP97JMM53",
     "slug": "clipboard-universal",
     "title": "Clipboard Universal",
     "categories": [
       "Utilities & tools"
     ],
-    "shortDescription": "Clipboard Universal is a Windows clipboard manager that saves text, images, audio, video, PDFs, and files in one organized place, always ready to paste and unobtrusive.",
-    "storeUrl": "https://apps.microsoft.com/detail/9msvp97jmm53?hl=en-US&gl=US",
+    "shortDescription": "Find a pinned reply, combine text and reuse images. Search your local clipboard library even while capture is paused.",
+    "storeUrl": "https://apps.microsoft.com/detail/9MSVP97JMM53?cid=avclip",
     "icon": "icon.png",
     "screenshots": [
       {
-        "file": "screenshots/screenshot-1.jpg",
-        "caption": "Show Clipboard"
+        "file": "screenshots/paused.png",
+        "caption": "Reuse a reply while capture is paused."
       },
       {
-        "file": "screenshots/screenshot-2.jpg",
-        "caption": "Paste all items at once"
+        "file": "screenshots/controls.png",
+        "caption": "Preview the new history and sync setting."
+      },
+      {
+        "file": "screenshots/search.png",
+        "caption": "Find project clips by tag."
+      },
+      {
+        "file": "screenshots/combine.png",
+        "caption": "Join three notes into one draft."
       }
     ],
     "releaseDateUtc": "2025-09-08T09:26:51.9089495Z",

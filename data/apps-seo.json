@@ -2337,95 +2337,102 @@
       "slug": "clipboard-universal",
       "appName": "Clipboard Universal",
       "shortName": "Clipboard Universal",
-      "primaryKeyword": "Organize Clipboard History for Windows",
+      "primaryKeyword": "clipboard manager for Windows",
       "secondaryKeywords": [
-        "Utilities & tools",
-        "Clipboard Universal Windows app",
-        "Complete history for text, images, audio, video, PDFs, and files",
-        "Fast search by text, tags, and file name",
-        "Pin favorites, clear non pinned"
+        "clipboard history",
+        "pin replies",
+        "local clipboard search",
+        "combine text"
       ],
-      "seoTitle": "Clipboard Universal - Organize Clipboard History for Windows | Aria Vision",
-      "metaDescription": "Save text, images, media, PDFs, and files in an organized Windows clipboard manager so copied items stay searchable, ready to find, and easy to paste.",
+      "seoTitle": "Clipboard Universal | Local clipboard history for Windows",
+      "metaDescription": "Search saved clips, pin replies and combine text on Windows. Preview Clipboard Universal 2.1 and its optional control for Windows history and sync.",
       "h1": "Clipboard Universal",
-      "shortDescription": "Keep copied text, images, media, PDFs, and files organized in a Windows clipboard manager that makes reused content easy to find and paste.",
-      "fullDescription": "Clipboard Universal turns the Windows clipboard into an organized history for text, images, audio, video, PDFs, and files. It is useful for users who copy information all day and need to find it again quickly.\n\nRunning quietly in the system tray, it keeps clipboard items available without interrupting the current task. That makes it practical for support work, research, writing, development, and office workflows.\n\nThe goal is simple: keep frequently reused content close, searchable, and ready to paste when needed.",
+      "shortDescription": "Find a pinned reply, combine text and reuse images. Search your local clipboard library even while capture is paused.",
+      "fullDescription": "Keep the replies, links and pictures you use every day close at hand. Search by a word or tag, check the preview and copy the right clip without switching back to the original app. Find a pinned reply, combine text and reuse images. Search your local clipboard library even while capture is paused. In the version 2.1 preview, you can ask Windows to skip clipboard history and sync for copies from this app.",
       "category": "Utilities & tools",
       "operatingSystem": "Windows",
       "appVersion": null,
       "pricingType": null,
       "price": null,
       "currency": null,
-      "microsoftStoreUrl": "https://apps.microsoft.com/detail/9msvp97jmm53?hl=en-US&gl=US",
+      "microsoftStoreUrl": "https://apps.microsoft.com/detail/9MSVP97JMM53?cid=avclip",
       "canonicalUrl": "https://ariavisionapps.com/apps/clipboard-universal/",
-      "heroImage": "screenshots/screenshot-1.jpg",
+      "heroImage": "screenshots/paused.png",
       "screenshots": [
         {
-          "src": "screenshots/screenshot-1.jpg",
-          "caption": "Show Clipboard",
-          "alt": "Clipboard Universal clipboard history list with saved text items",
-          "width": 1239,
-          "height": 778
+          "src": "screenshots/paused.png",
+          "caption": "Reuse a reply while capture is paused.",
+          "alt": "A search for onboarding shows one saved welcome message with capture paused"
         },
         {
-          "src": "screenshots/screenshot-2.jpg",
-          "caption": "Paste all items at once",
-          "alt": "Clipboard Universal paste all items workflow for repeated clipboard entries",
-          "width": 1639,
-          "height": 988
+          "src": "screenshots/controls.png",
+          "caption": "Preview the new history and sync setting.",
+          "alt": "Dark settings window showing Skip Windows history and sync checked in version 2.1"
+        },
+        {
+          "src": "screenshots/search.png",
+          "caption": "Find project clips by tag.",
+          "alt": "A search for studio with a mountain illustration in the preview pane"
+        },
+        {
+          "src": "screenshots/combine.png",
+          "caption": "Join three notes into one draft.",
+          "alt": "Combine text editor with three tasks separated by blank lines"
         }
       ],
       "imageAltTexts": {
-        "screenshots/screenshot-1.jpg": "Clipboard Universal clipboard history list with saved text items",
-        "screenshots/screenshot-2.jpg": "Clipboard Universal paste all items workflow for repeated clipboard entries"
+        "screenshots/paused.png": "A search for onboarding shows one saved welcome message with capture paused",
+        "screenshots/controls.png": "Dark settings window showing Skip Windows history and sync checked in version 2.1",
+        "screenshots/search.png": "A search for studio with a mountain illustration in the preview pane",
+        "screenshots/combine.png": "Combine text editor with three tasks separated by blank lines"
       },
       "keyFeatures": [
-        "Complete history for text, images, audio, video, PDFs, and files",
-        "Fast search by text, tags, and file name",
-        "Pin favorites, clear non pinned",
-        "Live previews for text and images",
-        "Runs in the system tray with auto refresh",
-        "Paste all items at once for faster workflow",
-        "Complete clipboard history: Save text, images, audio, video, PDFs, and files.",
-        "Modern interface: Beautiful design with light and dark themes.",
-        "Quick search: Find any item by text, tags, or file name.",
-        "Advanced file support: Works with Explorer, showing file type and details.",
-        "Pin and unpin: Keep important items always at hand.",
-        "Easy management: Clear all or only non-pinned items with one click."
+        "Choose the types of copies to keep, or add text manually while capture is paused.",
+        "Pin a welcome message and edit a copy without changing the original.",
+        "Search by text, file path, tag or note. Keep notes out of pasted text.",
+        "Join several lines of text into a new clip and remove duplicates.",
+        "Save selected clips to a folder without replacing existing files.",
+        "Version 2.1 preview — ask Windows to skip history and sync for copies made in the app."
       ],
       "useCases": [
-        "Support Windows power users workflows",
-        "Support operations teams workflows",
-        "Support office and support staff workflows"
+        "Find a pinned reply",
+        "Combine project notes"
       ],
       "targetUsers": [
-        "Windows power users",
-        "Operations teams",
-        "Office and support staff"
+        "Windows users who reuse project text and images"
       ],
       "supportedFormats": [],
-      "offlineSupport": "",
-      "privacySummary": "App-specific privacy details should be reviewed in the Microsoft Store privacy link or the linked privacy policy.",
+      "offlineSupport": "Yes. The library stays on this PC and needs no account. File clips refer to the originals. Keep those files available for preview or export.",
+      "privacySummary": "Saved clip content, notes, tags and paths use a key protected by your Windows account. Some metadata including dates and clip types stays readable. Other software running as you may access your data.",
       "systemRequirements": [
-        "Windows 10 version 14393.0 or higher",
-        "Available on: PC, Mobile, Surface Hub, HoloLens"
+        "Windows 10 version 1809 or later, or Windows 11, x64 PC",
+        "Local file access for file previews and exports",
+        "Windows codecs for media playback"
       ],
       "faqItems": [
         {
-          "question": "What content can Clipboard Universal save?",
-          "answer": "It can organize copied text, images, audio, video, PDFs, and files so they stay available for later paste and reuse."
+          "question": "How do I save my first clip?",
+          "answer": "Capture starts paused. Use New clip to save text manually or choose Enable capture and confirm. Copy something new, then select the saved item and press Enter to copy it."
         },
         {
-          "question": "Is Clipboard Universal designed to stay unobtrusive?",
-          "answer": "Yes. The app description emphasizes an organized clipboard manager that keeps copied items ready without getting in the way."
+          "question": "What happens when I pause?",
+          "answer": "Press Ctrl+P in the app to stop automatic capture. You can still search, edit and reuse saved clips. Closing the window can leave capture running in the system tray. Press Ctrl+Q to quit."
         },
         {
-          "question": "Which productivity utilities pair with Clipboard Universal?",
-          "answer": "Pomodoro Pro, Markdown to HTML Converter, and Voice to Text Converter Pro support nearby focused work and text workflows."
+          "question": "Will copies show up in Win+V?",
+          "answer": "By default, Windows controls its own history. In the 2.1 preview, select Skip Windows history and sync in Settings. It asks Windows to exclude future copies from this app. Existing entries stay in place."
         },
         {
-          "question": "Where can I install Clipboard Universal?",
-          "answer": "Clipboard Universal is available from the Microsoft Store listing linked on this page."
+          "question": "Can I use it as a password manager?",
+          "answer": "No. Some apps mark private copies, but unmarked passwords can be saved. Pause before copying anything sensitive. Other apps can read the clipboard."
+        },
+        {
+          "question": "Does it work offline?",
+          "answer": "Yes. The library stays on this PC and needs no account. File clips refer to the originals. Keep those files available for preview or export."
+        },
+        {
+          "question": "Which PCs can run it?",
+          "answer": "Use an x64 PC running Windows 10 version 1809 or later, or Windows 11. Media previews depend on Windows codecs."
         }
       ],
       "relatedAppSlugs": [
@@ -2436,19 +2443,19 @@
         "json-parser-pro",
         "xml-to-json-converter-pro"
       ],
-      "lastUpdated": "2026-05-28",
+      "lastUpdated": "2026-12-28",
       "publishedDate": "2025-09-08",
-      "ogTitle": "Clipboard Universal - Organize Clipboard History for Windows | Aria Vision",
-      "ogDescription": "Save text, images, media, PDFs, and files in an organized Windows clipboard manager so copied items stay searchable, ready to find, and easy to paste.",
-      "ogImage": "https://ariavisionapps.com/apps/clipboard-universal/screenshots/screenshot-1.jpg",
-      "twitterTitle": "Clipboard Universal - Organize Clipboard History for Windows | Aria Vision",
-      "twitterDescription": "Save text, images, media, PDFs, and files in an organized Windows clipboard manager so copied items stay searchable, ready to find, and easy to paste.",
+      "ogTitle": "Clipboard Universal | Local clipboard history for Windows",
+      "ogDescription": "Search saved clips, pin replies and combine text on Windows. Preview Clipboard Universal 2.1 and its optional control for Windows history and sync.",
+      "ogImage": "https://ariavisionapps.com/apps/clipboard-universal/screenshots/paused.png",
+      "twitterTitle": "Clipboard Universal | Local clipboard history for Windows",
+      "twitterDescription": "Search saved clips, pin replies and combine text on Windows. Preview Clipboard Universal 2.1 and its optional control for Windows history and sync.",
       "schemaApplicationCategory": "Utilities & tools",
-      "storyHeading": "Stop losing useful things you already copied.",
+      "storyHeading": "Reuse a reply without saving the next thing you copy",
       "icon": "icon.png",
-      "privacyUrl": "https://doc-hosting.flycricket.io/clipboard-universal-privacy-policy/fab47c24-6540-43a1-8aa6-10169346fe9a/privacy",
-      "supportUrl": "mailto:sn.moosavi@gmail.com",
-      "approximateSizeInBytes": 44969704
+      "privacyUrl": "https://ariavisionapps.com/apps/clipboard-universal/privacy.txt",
+      "supportUrl": "https://ariavisionapps.com/#contact",
+      "approximateSizeInBytes": null
     },
     {
       "slug": "noise-remover",
