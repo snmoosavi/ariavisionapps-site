@@ -1,0 +1,83 @@
+{
+  "productId": "9PNH2RDH5GW6",
+  "slug": "quit-porn-pro",
+  "title": "Quit Watching Porn – Private Habit Journal",
+  "publisherName": "Aria Vision",
+  "categories": [
+    "Productivity"
+  ],
+  "shortDescription": "Set a personal goal, write a private check-in and revisit earlier notes offline. No account is required. This journal does not block websites.",
+  "description": "Set a personal goal, write a private check-in and revisit earlier notes offline. No account is required. This journal does not block websites.\n\nYour first private entry\n\nOpen Today and choose a goal that matters to you. Record a short check-in about what helped today.\n\nOpen Journal to revisit an entry. Skipped days stay unmarked. Use Settings to set a workspace password or make an encrypted backup.\n\nTo remove the workspace, open Settings and choose Delete all local data. Review the warning and type DELETE to confirm. Remove exported files and backups separately.\n\nJournal records are encrypted locally under your Windows account. Readable exports are unencrypted. Keep your independent backup password safe. This self-help journal offers no diagnosis or treatment.",
+  "features": [
+    "Set a goal to quit watching porn and choose what you record",
+    "Open any day from the weekly view or four-week calendar",
+    "Search notes and triggers on your PC with Ctrl+J",
+    "Filter by date, goal or recorded status",
+    "Export the matching entries to a readable CSV file",
+    "Compare equal periods with missing days shown separately",
+    "Browse 18 practices and filter them by duration",
+    "Pause, resume or restart the optional practice timer",
+    "Open Urge Help even with the workspace locked",
+    "Keep a personal if–then plan and weekly reflections",
+    "Explore scenarios for time, activities and spending",
+    "Write a letter to open on a future date",
+    "Keep local records in an encrypted workspace with an optional password",
+    "Create and restore password-protected backups",
+    "Use dark or light mode and hide personal records with Ctrl+L"
+  ],
+  "benefits": [
+    "Daily check-in",
+    "Privacy settings",
+    "Journal calendar",
+    "Find an entry",
+    "Recorded days"
+  ],
+  "targetUsers": [
+    "Your first private entry"
+  ],
+  "storeUrl": "https://apps.microsoft.com/detail/9PNH2RDH5GW6?cid=av39guide",
+  "icon": "icon.png",
+  "screenshots": [
+    {
+      "src": "screenshots/guide-1.webp",
+      "caption": "Daily check-in",
+      "alt": "Quit Watching Porn – Private Habit Journal — Daily check-in",
+      "width": 1680,
+      "height": 945
+    },
+    {
+      "src": "screenshots/guide-2.webp",
+      "caption": "Privacy settings",
+      "alt": "Quit Watching Porn – Private Habit Journal — Privacy settings",
+      "width": 1680,
+      "height": 945
+    },
+    {
+      "src": "screenshots/guide-3.webp",
+      "caption": "Journal calendar",
+      "alt": "Quit Watching Porn – Private Habit Journal — Journal calendar",
+      "width": 1680,
+      "height": 945
+    },
+    {
+      "src": "screenshots/guide-4.webp",
+      "caption": "Find an entry",
+      "alt": "Quit Watching Porn – Private Habit Journal — Find an entry",
+      "width": 1680,
+      "height": 945
+    },
+    {
+      "src": "screenshots/guide-5.webp",
+      "caption": "Recorded days",
+      "alt": "Quit Watching Porn – Private Habit Journal — Recorded days",
+      "width": 1680,
+      "height": 945
+    }
+  ],
+  "version": "2.0.1.0",
+  "privacyUrl": "https://ariavisionapps.com/apps/quit-porn-pro/#privacy",
+  "appWebsiteUrl": "https://ariavisionapps.com/apps/quit-porn-pro/",
+  "supportUris": [
+    "mailto:sn.moosavi@gmail.com?subject=Quit%20Watching%20Porn%20%E2%80%93%20Private%20Habit%20Journal"
+  ]
+}
