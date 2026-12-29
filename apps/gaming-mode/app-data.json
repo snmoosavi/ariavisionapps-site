@@ -1,85 +1,85 @@
 {
-  "productId": "9pfphmp7wvft",
+  "productId": "9PFPHMP7WVFT",
   "slug": "gaming-mode",
   "title": "Gaming Mode",
   "publisherName": "Aria Vision",
-  "sourcePublisherQuery": "Aria Vision",
   "categories": [
     "Productivity"
   ],
-  "shortDescription": "Game Mode Pro boosts your Windows gaming performance with one-click optimization, smart profiles, live overlay stats, auto-restore, and pro-level system tuning.",
-  "description": "Game Mode Pro helps optimize your Windows gaming setup with one-click performance boost, smart game profiles, live CPU/GPU/Ping overlay, system tray mode, session history, backup tools, and safe auto-restore after gameplay.",
+  "shortDescription": "Preview a game profile without changing Windows. Review the proposed settings, run a simulation and compare session reports.",
+  "description": "Preview a game profile without changing Windows. Review the proposed settings, run a simulation and compare session reports.\n\nYour first dry run\n\nSelect a profile in Profiles. Check Tuning and Background. Leave app and service controls off for your first test.\n\nReview the proposed changes, then start a dry run. The simulation leaves Windows settings alone and does not launch a game.\n\nSelect Restore to finish. Open History to review the session. After a live run, check Activity for skipped changes or recovery warnings.\n\nProfiles and session reports stay in your Windows user profile. Backups and exported reports can include file paths and launch arguments. Review them before sharing.",
   "features": [
-    " Increase your system’s focus on your game.",
-    "Per-game profiles + ready presets (CS2, Valorant, GTA V, Fortnite)",
-    "Priority Booster — your game gets more CPU time",
-    "1 ms Timer — crisper input, tighter aim",
-    "Kill noisy services & background apps — free RAM/CPU, less stutter",
-    "Auto Power Plan (High/Ultimate) — no throttling",
-    "In-game HUD — live CPU/GPU/Ping; draggable",
-    "Compatibility flags — High-DPI & Disable Fullscreen Optimizations",
-    "Safe apply & instant restore — one click",
-    "Less lag, more headshots.",
-    "Silence the background, let FPS breathe.",
-    "Sharper input = faster reaction.",
-    "Extra overlays & launchers: out.",
-    "One-click Boost — apply all optimizations at once"
+    "Use presets or save your own game launch profiles.",
+    "Match configured executable paths with Auto mode.",
+    "Review session changes and try them in a dry run.",
+    "Monitor system activity on live CPU, memory and GPU charts.",
+    "Place a movable HUD over windowed games and enable optional ping.",
+    "Select a Windows power plan and a timer interval.",
+    "Set game process priority and CPU affinity.",
+    "Adjust fullscreen and high DPI compatibility per game.",
+    "Pause Game Bar capture for a session.",
+    "Choose which background services to pause and which apps to close.",
+    "Run a read-only system health check before changing settings.",
+    "Set a break reminder for each profile.",
+    "Filter up to 500 sessions and export time and sampled peaks to CSV.",
+    "Back up profiles and session records locally and review imports.",
+    "Review the activity log and retry restoration after interruptions."
   ],
   "targetUsers": [
-    "professionals",
-    "students",
-    "focused knowledge workers"
+    "Your first dry run"
   ],
   "benefits": [
-    "Create a clearer daily workflow",
-    "Stay focused with fewer context switches",
-    "Track progress and complete work with confidence",
-    "Built around increase your system’s focus on your game.",
-    "Built around per-game profiles + ready presets (CS2, Valorant, GTA V, Fortnite)",
-    "Built around priority Booster — your game gets more CPU time"
+    "Preview changes",
+    "Game profiles",
+    "Tuning",
+    "Session history",
+    "System health"
   ],
-  "storeUrl": "https://apps.microsoft.com/detail/9pfphmp7wvft?hl=en-US&gl=US",
+  "storeUrl": "https://apps.microsoft.com/detail/9PFPHMP7WVFT?cid=av37guide",
   "icon": "icon.png",
   "screenshots": [
     {
-      "file": "screenshots/screenshot-1.png",
-      "sourceUrl": "https://store-images.s-microsoft.com/image/apps.50650.14200980450697688.8d21371f-186c-4ddb-9944-d7f38412a431.293bda31-19dd-485b-876f-7785fb9882e5",
-      "caption": "game mode profile",
-      "width": 1277,
-      "height": 833
+      "src": "screenshots/guide-1.webp",
+      "caption": "Preview changes",
+      "alt": "Gaming Mode — Preview changes",
+      "width": 1680,
+      "height": 945
     },
     {
-      "file": "screenshots/screenshot-2.png",
-      "sourceUrl": "https://store-images.s-microsoft.com/image/apps.38637.14200980450697688.df831232-d856-4858-bef5-769a26ccfa99.b042cfeb-bf96-4f3c-a6b4-5f1b88025c4a",
-      "caption": "Services to stop during game mode",
-      "width": 494,
-      "height": 828
+      "src": "screenshots/guide-2.webp",
+      "caption": "Game profiles",
+      "alt": "Gaming Mode — Game profiles",
+      "width": 1680,
+      "height": 945
     },
     {
-      "file": "screenshots/screenshot-3.png",
-      "sourceUrl": "https://store-images.s-microsoft.com/image/apps.36895.14200980450697688.df831232-d856-4858-bef5-769a26ccfa99.941facde-55a8-4250-91b4-97be4bcfecef",
-      "caption": "background apps to close",
-      "width": 481,
-      "height": 830
+      "src": "screenshots/guide-3.webp",
+      "caption": "Tuning",
+      "alt": "Gaming Mode — Tuning",
+      "width": 1680,
+      "height": 945
     },
     {
-      "file": "screenshots/screenshot-4.png",
-      "sourceUrl": "https://store-images.s-microsoft.com/image/apps.12812.14200980450697688.df831232-d856-4858-bef5-769a26ccfa99.eeb7f4ea-f567-46b1-9a66-12bf71738096",
-      "caption": "active and restore Game Mode",
-      "width": 1204,
-      "height": 880
+      "src": "screenshots/guide-4.webp",
+      "caption": "Session history",
+      "alt": "Gaming Mode — Session history",
+      "width": 1680,
+      "height": 945
+    },
+    {
+      "src": "screenshots/guide-5.webp",
+      "caption": "System health",
+      "alt": "Gaming Mode — System health",
+      "width": 1680,
+      "height": 945
     }
   ],
   "releaseDateUtc": "2025-09-15T22:50:11.7632879Z",
-  "lastUpdateDateUtc": "2026-05-28T09:07:38Z",
-  "version": "",
-  "approximateSizeInBytes": 39893958,
-  "privacyUrl": "https://doc-hosting.flycricket.io/game-mode-privacy-policy/8f1a6a4d-3689-4e34-99fb-2f1f2c902a2f/privacy",
-  "appWebsiteUrl": "",
+  "version": "6.0.0.0",
+  "privacyUrl": "https://ariavisionapps.com/apps/gaming-mode/#privacy",
+  "appWebsiteUrl": "https://ariavisionapps.com/apps/gaming-mode/",
   "supportUris": [
-    {
-      "uri": "mailto:sn.moosavi@gmail.com"
-    }
+    "mailto:sn.moosavi@gmail.com?subject=Gaming%20Mode"
   ],
   "systemRequirements": {
     "minimum": {
@@ -126,7 +126,5 @@
         }
       ]
     }
-  },
-  "extractedFrom": "Microsoft Store publisher search and product detail APIs",
-  "extractedAt": "2026-06-18"
+  }
 }

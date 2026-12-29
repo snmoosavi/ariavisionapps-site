@@ -3732,104 +3732,105 @@
       "slug": "gaming-mode",
       "appName": "Gaming Mode",
       "shortName": "Gaming Mode",
-      "primaryKeyword": "Optimize PC Gaming Sessions for Windows",
+      "primaryKeyword": "Gaming Mode for Windows",
       "secondaryKeywords": [
-        "Productivity",
-        "Gaming Mode Windows app",
-        "Increase your system’s focus on your game.",
-        "Per-game profiles + ready presets (CS2, Valorant, GTA V, Fortnite)",
-        "Priority Booster — your game gets more CPU time"
+        "gaming mode",
+        "game launcher",
+        "performance monitor",
+        "CPU affinity",
+        "game profiles",
+        "gaming HUD",
+        "session tracker"
       ],
-      "seoTitle": "Gaming Mode - Optimize PC Gaming Sessions for Windows | Aria Vision",
-      "metaDescription": "Tune Windows gaming sessions with one-click optimization, smart profiles, live overlay stats, auto-restore, and focused system controls.",
+      "seoTitle": "Gaming Mode for Windows | Aria Vision",
+      "metaDescription": "Preview a game profile without changing Windows. Review the proposed settings, run a simulation and compare session reports.",
       "h1": "Gaming Mode",
-      "shortDescription": "Tune Windows gaming sessions with one-click optimization, smart profiles, live overlay stats, auto-restore, and practical system controls.",
-      "fullDescription": "Gaming Mode helps Windows users prepare a PC profile for play sessions with a guided desktop interface. The existing product data describes performance-focused controls such as game profiles, service management, background app handling, and restore actions after gaming.\n\nThe app is best understood as a profile and cleanup workflow rather than a performance guarantee. It gives users a visible place to review the actions they want to apply before a session and restore settings afterward.\n\nUse Gaming Mode with nearby productivity utilities such as Pomodoro Pro, Speed Test Live, File Auto Backup, or Clipboard Universal when you want a cleaner desktop routine around repeated sessions.",
+      "shortDescription": "Preview a game profile without changing Windows. Review the proposed settings, run a simulation and compare session reports.",
+      "fullDescription": "Preview a game profile without changing Windows. Review the proposed settings, run a simulation and compare session reports.\n\nYour first dry run\n\nSelect a profile in Profiles. Check Tuning and Background. Leave app and service controls off for your first test.\n\nReview the proposed changes, then start a dry run. The simulation leaves Windows settings alone and does not launch a game.\n\nSelect Restore to finish. Open History to review the session. After a live run, check Activity for skipped changes or recovery warnings.\n\nProfiles and session reports stay in your Windows user profile. Backups and exported reports can include file paths and launch arguments. Review them before sharing.",
       "category": "Productivity",
       "operatingSystem": "Windows",
-      "appVersion": null,
+      "appVersion": "6.0.0.0",
       "pricingType": null,
       "price": null,
       "currency": null,
-      "microsoftStoreUrl": "https://apps.microsoft.com/detail/9pfphmp7wvft?hl=en-US&gl=US",
+      "microsoftStoreUrl": "https://apps.microsoft.com/detail/9PFPHMP7WVFT?cid=av37guide",
       "canonicalUrl": "https://ariavisionapps.com/apps/gaming-mode/",
-      "heroImage": "screenshots/screenshot-1.png",
+      "heroImage": "screenshots/guide-1.webp",
       "screenshots": [
         {
-          "src": "screenshots/screenshot-1.png",
-          "caption": "Game mode profile",
-          "alt": "Gaming Mode Game mode profile view on Windows",
-          "width": 1277,
-          "height": 833
+          "src": "screenshots/guide-1.webp",
+          "caption": "Preview changes",
+          "alt": "Gaming Mode — Preview changes",
+          "width": 1680,
+          "height": 945
         },
         {
-          "src": "screenshots/screenshot-2.png",
-          "caption": "Services to stop during game mode",
-          "alt": "Gaming Mode Services to stop during game mode view on Windows",
-          "width": 494,
-          "height": 828
+          "src": "screenshots/guide-2.webp",
+          "caption": "Game profiles",
+          "alt": "Gaming Mode — Game profiles",
+          "width": 1680,
+          "height": 945
         },
         {
-          "src": "screenshots/screenshot-3.png",
-          "caption": "Background apps to close",
-          "alt": "Gaming Mode Background apps to close view on Windows",
-          "width": 481,
-          "height": 830
+          "src": "screenshots/guide-3.webp",
+          "caption": "Tuning",
+          "alt": "Gaming Mode — Tuning",
+          "width": 1680,
+          "height": 945
         },
         {
-          "src": "screenshots/screenshot-4.png",
-          "caption": "Active and restore Game Mode",
-          "alt": "Gaming Mode Active and restore Game Mode view on Windows",
-          "width": 1204,
-          "height": 880
+          "src": "screenshots/guide-4.webp",
+          "caption": "Session history",
+          "alt": "Gaming Mode — Session history",
+          "width": 1680,
+          "height": 945
+        },
+        {
+          "src": "screenshots/guide-5.webp",
+          "caption": "System health",
+          "alt": "Gaming Mode — System health",
+          "width": 1680,
+          "height": 945
         }
       ],
-      "imageAltTexts": {
-        "screenshots/screenshot-1.png": "Gaming Mode Game mode profile view on Windows",
-        "screenshots/screenshot-2.png": "Gaming Mode Services to stop during game mode view on Windows",
-        "screenshots/screenshot-3.png": "Gaming Mode Background apps to close view on Windows",
-        "screenshots/screenshot-4.png": "Gaming Mode Active and restore Game Mode view on Windows"
-      },
       "keyFeatures": [
-        "Game mode profiles for Windows sessions",
-        "Review services that can be stopped during game mode",
-        "Manage background apps during a gaming session",
-        "Activate and restore game mode settings",
-        "Organize repeatable gaming setup steps"
+        "Use presets or save your own game launch profiles.",
+        "Match configured executable paths with Auto mode.",
+        "Review session changes and try them in a dry run.",
+        "Monitor system activity on live CPU, memory and GPU charts.",
+        "Place a movable HUD over windowed games and enable optional ping.",
+        "Select a Windows power plan and a timer interval.",
+        "Set game process priority and CPU affinity.",
+        "Adjust fullscreen and high DPI compatibility per game.",
+        "Pause Game Bar capture for a session.",
+        "Choose which background services to pause and which apps to close.",
+        "Run a read-only system health check before changing settings.",
+        "Set a break reminder for each profile.",
+        "Filter up to 500 sessions and export time and sampled peaks to CSV.",
+        "Back up profiles and session records locally and review imports.",
+        "Review the activity log and retry restoration after interruptions."
       ],
-      "useCases": [
-        "Support professionals workflows",
-        "Support students workflows",
-        "Support focused knowledge workers workflows"
-      ],
-      "targetUsers": [
-        "Professionals",
-        "Students",
-        "Focused knowledge workers"
-      ],
-      "supportedFormats": [],
-      "offlineSupport": "",
-      "privacySummary": "App-specific privacy details should be reviewed in the Microsoft Store privacy link or the linked privacy policy.",
+      "privacySummary": "Profiles and session reports stay in your Windows user profile. Backups and exported reports can include file paths and launch arguments. Review them before sharing.",
       "systemRequirements": [
         "Windows 10 version 14393.0 or higher",
         "Available on: PC, Mobile, Surface Hub, HoloLens"
       ],
       "faqItems": [
         {
-          "question": "What does Gaming Mode optimize?",
-          "answer": "It focuses on Windows gaming sessions with one-click optimization, smart profiles, live overlay stats, auto-restore, and system tuning."
+          "question": "Will my frame rate increase?",
+          "answer": "Results depend on your PC, game and workload. Compare repeat runs under the same conditions before keeping a change."
         },
         {
-          "question": "Can Gaming Mode restore settings after gaming?",
-          "answer": "Yes. Auto-restore is called out in the product description, helping users return from an optimized gaming setup."
+          "question": "What does Restore cover?",
+          "answer": "It attempts to reverse tracked settings. It cannot reopen terminated apps or recover unsaved work. Save your work before any live session."
         },
         {
-          "question": "Which productivity apps are related to Gaming Mode?",
-          "answer": "Pomodoro Pro and Speed Test Live fit nearby performance, focus, and monitoring workflows on Windows."
+          "question": "What if a session is interrupted?",
+          "answer": "Review Activity and retry recovery in Backups before starting another session."
         },
         {
-          "question": "Where can I install Gaming Mode?",
-          "answer": "Gaming Mode is available from the Microsoft Store listing linked on this page."
+          "question": "Where is my data?",
+          "answer": "Profiles and session reports stay in your Windows user profile. Backups and exported reports can include file paths and launch arguments. Review them before sharing."
         }
       ],
       "relatedAppSlugs": [
@@ -3839,19 +3840,16 @@
         "internet-downloader-pro",
         "clipboard-universal"
       ],
-      "lastUpdated": "2026-05-28",
+      "lastUpdated": "2026-12-29",
       "publishedDate": "2025-09-15",
-      "ogTitle": "Gaming Mode - Optimize PC Gaming Sessions for Windows | Aria Vision",
-      "ogDescription": "Tune Windows gaming sessions with one-click optimization, smart profiles, live overlay stats, auto-restore, and focused system controls.",
-      "ogImage": "https://ariavisionapps.com/apps/gaming-mode/screenshots/screenshot-1.png",
-      "twitterTitle": "Gaming Mode - Optimize PC Gaming Sessions for Windows | Aria Vision",
-      "twitterDescription": "Tune Windows gaming sessions with one-click optimization, smart profiles, live overlay stats, auto-restore, and focused system controls.",
-      "schemaApplicationCategory": "Productivity",
-      "storyHeading": "Prepare and restore a Windows gaming session from one place.",
+      "ogTitle": "Gaming Mode for Windows | Aria Vision",
+      "ogDescription": "Preview a game profile without changing Windows. Review the proposed settings, run a simulation and compare session reports.",
+      "ogImage": "https://ariavisionapps.com/apps/gaming-mode/screenshots/guide-1.webp",
+      "schemaApplicationCategory": "UtilitiesApplication",
+      "storyHeading": "Try a profile before you play",
       "icon": "icon.png",
-      "privacyUrl": "https://doc-hosting.flycricket.io/game-mode-privacy-policy/8f1a6a4d-3689-4e34-99fb-2f1f2c902a2f/privacy",
-      "supportUrl": "mailto:sn.moosavi@gmail.com",
-      "approximateSizeInBytes": 39893958
+      "privacyUrl": "https://ariavisionapps.com/apps/gaming-mode/#privacy",
+      "supportUrl": "mailto:sn.moosavi@gmail.com?subject=Gaming%20Mode"
     },
     {
       "slug": "chemical-structure-viewer",
