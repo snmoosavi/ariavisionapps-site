@@ -2843,109 +2843,101 @@
     },
     {
       "slug": "puzzle-fuzzle",
-      "appName": "Puzzle Fuzzle",
-      "shortName": "Puzzle Fuzzle",
-      "primaryKeyword": "Turn Images Into Puzzles for Windows",
+      "appName": "Photo Puzzles Pro",
+      "shortName": "Photo Puzzles Pro",
+      "primaryKeyword": "Photo Puzzles Pro for Windows",
       "secondaryKeywords": [
-        "Education",
-        "Puzzle Fuzzle Windows app",
-        "Web/image import with preview",
-        "Guide overlay (opacity)",
-        "50% snap + auto-rotate"
+        "photo puzzle",
+        "tile game",
+        "picture puzzles",
+        "daily puzzle",
+        "custom jigsaw",
+        "offline puzzle",
+        "image tiles"
       ],
-      "seoTitle": "Puzzle Fuzzle - Turn Images Into Puzzles for Windows | Aria Vision",
-      "metaDescription": "Turn any image into a Windows puzzle with web search, guide overlay options, smooth solving animation, and a polished puzzle workspace.",
-      "h1": "Puzzle Fuzzle",
-      "shortDescription": "Turn any image into a polished puzzle experience with image import, web search, guide overlay, adjustable difficulty, and smooth solving animation.",
-      "fullDescription": "Puzzle Fuzzle turns images into a refined puzzle experience for casual play, learning, and visual creativity. Import a file or URL, search for images, adjust difficulty, and solve with a clean interface.\n\nGuide overlays, snap assist, auto-rotate, smooth animations, and light/dark styling help make the experience approachable and polished.\n\nIt is designed for users who want a relaxing, visual Windows game that can be personalized with their own images.",
+      "seoTitle": "Photo Puzzles Pro for Windows | Aria Vision",
+      "metaDescription": "Turn a picture from your PC into a tile puzzle. Pause the timer, save the board and resume on the same device.",
+      "h1": "Photo Puzzles Pro",
+      "shortDescription": "Turn a picture from your PC into a tile puzzle. Pause the timer, save the board and resume on the same device.",
+      "fullDescription": "Turn a picture from your PC into a tile puzzle. Pause the timer, save the board and resume on the same device.\n\nFrom picture to saved game\n\nPress Ctrl+O and choose a JPG, PNG, BMP or WebP picture from your PC. Start with a small grid so you can see how the tiles fit.\n\nIn Preferences, enable Save my current picture and board on this device. Press Space to pause.\n\nClose the app and reopen it on the same PC. Choose Resume to pick up where you stopped.\n\nLocal puzzles can be played offline. Online picture tools contact external services. Use a picture you have permission to use and turn off local saving on a shared device.",
       "category": "Education",
       "operatingSystem": "Windows",
-      "appVersion": null,
+      "appVersion": "2.0.0.0",
       "pricingType": null,
       "price": null,
       "currency": null,
-      "microsoftStoreUrl": "https://apps.microsoft.com/detail/9p0st0d9804t?hl=en-US&gl=US",
+      "microsoftStoreUrl": "https://apps.microsoft.com/detail/9P0ST0D9804T?cid=av35guide",
       "canonicalUrl": "https://ariavisionapps.com/apps/puzzle-fuzzle/",
-      "heroImage": "screenshots/screenshot-1.jpg",
+      "heroImage": "screenshots/guide-1.webp",
       "screenshots": [
         {
-          "src": "screenshots/screenshot-1.jpg",
-          "caption": "Puzzle fuzzle",
-          "alt": "Puzzle Fuzzle puzzle selection screen",
-          "width": 1919,
-          "height": 1079
+          "src": "screenshots/guide-1.webp",
+          "caption": "A local picture as a puzzle",
+          "alt": "Photo Puzzles Pro — A local picture as a puzzle",
+          "width": 1680,
+          "height": 945
         },
         {
-          "src": "screenshots/screenshot-2.jpg",
-          "caption": "Solve puzzle",
-          "alt": "Puzzle Fuzzle puzzle solving workspace",
-          "width": 1273,
-          "height": 935
+          "src": "screenshots/guide-2.webp",
+          "caption": "Pause and return later",
+          "alt": "Photo Puzzles Pro — Pause and return later",
+          "width": 1680,
+          "height": 945
         },
         {
-          "src": "screenshots/screenshot-3.jpg",
-          "caption": "Fuzzle completed puzzle preview",
-          "alt": "Puzzle Fuzzle completed puzzle preview",
-          "width": 1920,
-          "height": 1080
+          "src": "screenshots/guide-3.webp",
+          "caption": "Offline scenes",
+          "alt": "Photo Puzzles Pro — Offline scenes",
+          "width": 1680,
+          "height": 945
+        },
+        {
+          "src": "screenshots/guide-4.webp",
+          "caption": "Pick a grid",
+          "alt": "Photo Puzzles Pro — Pick a grid",
+          "width": 1680,
+          "height": 945
+        },
+        {
+          "src": "screenshots/guide-5.webp",
+          "caption": "Adjust hints",
+          "alt": "Photo Puzzles Pro — Adjust hints",
+          "width": 1680,
+          "height": 945
         }
       ],
-      "imageAltTexts": {
-        "screenshots/screenshot-1.jpg": "Puzzle Fuzzle puzzle selection screen",
-        "screenshots/screenshot-2.jpg": "Puzzle Fuzzle puzzle solving workspace",
-        "screenshots/screenshot-3.jpg": "Puzzle Fuzzle completed puzzle preview"
-      },
       "keyFeatures": [
-        "Web/image import with preview",
-        "Guide overlay (opacity)",
-        "50% snap + auto-rotate",
-        "Custom rows/cols + scatter",
-        "One-tap Solve animations",
-        "Light/Dark theme, shortcuts",
-        "In-app web image search with live preview",
-        "Guide overlay toggle + opacity slider",
-        "Light/Dark mode with theme-aware backgrounds",
-        "Smoother, faster “Solve” for large puzzles",
-        "Smarter 50% snap + auto-rotate",
-        "Better fullscreen fit + window opacity control"
+        "Play with your photos or eight built-in picture choices",
+        "Start a fresh 24-piece daily puzzle",
+        "Choose four difficulty presets or a custom grid from 2 × 2 to 80 × 80",
+        "Adjust rotation, scatter, snap distance, guide opacity and grid lines",
+        "Undo, redo or request a one-piece hint",
+        "Pause and resume the last saved puzzle on this device",
+        "Zoom in, hide the setup panel and play in full screen",
+        "Track moves, elapsed time and personal bests on eligible puzzles",
+        "Preview optional online images before playing"
       ],
-      "useCases": [
-        "Support students workflows",
-        "Support families workflows",
-        "Support casual learners workflows",
-        "Support young learners workflows",
-        "Support casual players workflows"
-      ],
-      "targetUsers": [
-        "Students",
-        "Families",
-        "Casual learners",
-        "Young learners",
-        "Casual players"
-      ],
-      "supportedFormats": [],
-      "offlineSupport": "",
-      "privacySummary": "App-specific privacy details should be reviewed in the Microsoft Store privacy link or the linked privacy policy.",
+      "privacySummary": "Local puzzles can be played offline. Online picture tools contact external services. Use a picture you have permission to use and turn off local saving on a shared device.",
       "systemRequirements": [
         "Windows 10 version 14393.0 or higher",
         "Available on: PC, Mobile, Surface Hub, HoloLens"
       ],
       "faqItems": [
         {
-          "question": "Can Puzzle Fuzzle turn custom images into puzzles?",
-          "answer": "Yes. The app description says it can turn any image into a premium puzzle experience."
+          "question": "Can I play offline?",
+          "answer": "Yes. Choose a picture from your PC or one of eight built-in scenes. Online picture search requires an internet connection."
         },
         {
-          "question": "Does Puzzle Fuzzle include solving aids?",
-          "answer": "Yes. It mentions a guide overlay and smooth animated solving, making the puzzle workflow more approachable."
+          "question": "What happens to my original photo?",
+          "answer": "The game uses a copy for the puzzle. It saves the current picture and board locally if you enable that option."
         },
         {
-          "question": "Which creative app is related to Puzzle Fuzzle?",
-          "answer": "AI Image Character Generator is a related creative app for making visual material that could inspire puzzle images."
+          "question": "Is this the game previously called Puzzle Fuzzle?",
+          "answer": "Yes. Photo Puzzles Pro is the current Store name. The original Store link still opens this game."
         },
         {
-          "question": "Where can I install Puzzle Fuzzle?",
-          "answer": "Puzzle Fuzzle is available from the Microsoft Store listing linked on this page."
+          "question": "Where is my data?",
+          "answer": "Local puzzles can be played offline. Online picture tools contact external services. Use a picture you have permission to use and turn off local saving on a shared device."
         }
       ],
       "relatedAppSlugs": [
@@ -2954,19 +2946,16 @@
         "ai-image-character-generator",
         "pomodoro-pro"
       ],
-      "lastUpdated": "2026-05-28",
+      "lastUpdated": "2026-12-29",
       "publishedDate": "2025-09-02",
-      "ogTitle": "Puzzle Fuzzle - Turn Images Into Puzzles for Windows | Aria Vision",
-      "ogDescription": "Turn any image into a Windows puzzle with web search, guide overlay options, smooth solving animation, and a polished puzzle workspace.",
-      "ogImage": "https://ariavisionapps.com/apps/puzzle-fuzzle/screenshots/screenshot-1.jpg",
-      "twitterTitle": "Puzzle Fuzzle - Turn Images Into Puzzles for Windows | Aria Vision",
-      "twitterDescription": "Turn any image into a Windows puzzle with web search, guide overlay options, smooth solving animation, and a polished puzzle workspace.",
-      "schemaApplicationCategory": "Education",
-      "storyHeading": "Create a puzzle from almost any image.",
+      "ogTitle": "Photo Puzzles Pro for Windows | Aria Vision",
+      "ogDescription": "Turn a picture from your PC into a tile puzzle. Pause the timer, save the board and resume on the same device.",
+      "ogImage": "https://ariavisionapps.com/apps/puzzle-fuzzle/screenshots/guide-1.webp",
+      "schemaApplicationCategory": "GameApplication",
+      "storyHeading": "Finish a photo puzzle in your own time",
       "icon": "icon.png",
-      "privacyUrl": "https://doc-hosting.flycricket.io/puzzle-fuzzle-privacy-policy/dc10cff5-2da1-4868-96c2-70f69cc78481/privacy",
-      "supportUrl": "mailto:sn.moosavi@gmail.com",
-      "approximateSizeInBytes": 43017665
+      "privacyUrl": "https://ariavisionapps.com/apps/puzzle-fuzzle/#privacy",
+      "supportUrl": "mailto:sn.moosavi@gmail.com?subject=Photo%20Puzzles%20Pro"
     },
     {
       "slug": "qr-code-studio",

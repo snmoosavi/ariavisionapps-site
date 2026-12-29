@@ -1,88 +1,79 @@
 {
-  "productId": "9p0st0d9804t",
+  "productId": "9P0ST0D9804T",
   "slug": "puzzle-fuzzle",
-  "title": "Puzzle Fuzzle",
+  "title": "Photo Puzzles Pro",
   "publisherName": "Aria Vision",
-  "sourcePublisherQuery": "Aria Vision",
   "categories": [
-    "Education",
-    "Family & kids",
-    "Puzzle & trivia"
+    "Education"
   ],
-  "shortDescription": "Turn any image into a premium puzzle with web search, guide overlay and smooth animated solving.",
-  "description": "Puzzle Fuzzle is a premium modern image to puzzle experience built for flow and polish. Import from file or URL, or search the web with live previews, then solve with an adjustable guide overlay, precision snap at least 50 percent overlap with magnet assist, auto rotate, and fully custom difficulty. One tap Solve delivers smooth cinematic animations, while collapsible controls, handy shortcuts, and a theme aware Light and Dark design keep everything effortless. Looking for a refined, stress free puzzle you will return to again and again? Choose Puzzle Fuzzle.",
+  "shortDescription": "Turn a picture from your PC into a tile puzzle. Pause the timer, save the board and resume on the same device.",
+  "description": "Turn a picture from your PC into a tile puzzle. Pause the timer, save the board and resume on the same device.\n\nFrom picture to saved game\n\nPress Ctrl+O and choose a JPG, PNG, BMP or WebP picture from your PC. Start with a small grid so you can see how the tiles fit.\n\nIn Preferences, enable Save my current picture and board on this device. Press Space to pause.\n\nClose the app and reopen it on the same PC. Choose Resume to pick up where you stopped.\n\nLocal puzzles can be played offline. Online picture tools contact external services. Use a picture you have permission to use and turn off local saving on a shared device.",
   "features": [
-    "Web/image import with preview",
-    "Guide overlay (opacity)",
-    "50% snap + auto-rotate",
-    "Custom rows/cols + scatter",
-    "One-tap Solve animations",
-    "Light/Dark theme, shortcuts",
-    "In-app web image search with live preview",
-    "Guide overlay toggle + opacity slider",
-    "Light/Dark mode with theme-aware backgrounds",
-    "Smoother, faster “Solve” for large puzzles",
-    "Smarter 50% snap + auto-rotate",
-    "Better fullscreen fit + window opacity control",
-    "Reliability fixes and performance improvements"
+    "Play with your photos or eight built-in picture choices",
+    "Start a fresh 24-piece daily puzzle",
+    "Choose four difficulty presets or a custom grid from 2 × 2 to 80 × 80",
+    "Adjust rotation, scatter, snap distance, guide opacity and grid lines",
+    "Undo, redo or request a one-piece hint",
+    "Pause and resume the last saved puzzle on this device",
+    "Zoom in, hide the setup panel and play in full screen",
+    "Track moves, elapsed time and personal bests on eligible puzzles",
+    "Preview optional online images before playing"
   ],
   "targetUsers": [
-    "students",
-    "families",
-    "casual learners",
-    "young learners",
-    "casual players"
+    "From picture to saved game"
   ],
   "benefits": [
-    "Make learning more playful",
-    "Support practice through interaction",
-    "Keep activities approachable for a broad audience",
-    "Provide friendly entertainment",
-    "Support low-friction learning",
-    "Create a safe desktop activity"
+    "A local picture as a puzzle",
+    "Pause and return later",
+    "Offline scenes",
+    "Pick a grid",
+    "Adjust hints"
   ],
-  "storeUrl": "https://apps.microsoft.com/detail/9p0st0d9804t?hl=en-US&gl=US",
+  "storeUrl": "https://apps.microsoft.com/detail/9P0ST0D9804T?cid=av35guide",
   "icon": "icon.png",
   "screenshots": [
     {
-      "file": "screenshots/screenshot-1.jpg",
-      "sourceUrl": "https://store-images.s-microsoft.com/image/apps.59930.14525055393405830.431d4495-c597-4bc2-bf85-48e98a18fb0a.e18fa464-4e7b-4d6e-9bae-9684722f6549",
-      "caption": "puzzle fuzzle",
-      "width": 1919,
-      "height": 1079
+      "src": "screenshots/guide-1.webp",
+      "caption": "A local picture as a puzzle",
+      "alt": "Photo Puzzles Pro — A local picture as a puzzle",
+      "width": 1680,
+      "height": 945
     },
     {
-      "file": "screenshots/screenshot-2.jpg",
-      "sourceUrl": "https://store-images.s-microsoft.com/image/apps.13721.14525055393405830.431d4495-c597-4bc2-bf85-48e98a18fb0a.d95ca7be-01fb-4099-8ffa-9db8ff878cdb",
-      "caption": "solve puzzle",
-      "width": 1273,
-      "height": 935
+      "src": "screenshots/guide-2.webp",
+      "caption": "Pause and return later",
+      "alt": "Photo Puzzles Pro — Pause and return later",
+      "width": 1680,
+      "height": 945
     },
     {
-      "file": "screenshots/screenshot-3.jpg",
-      "sourceUrl": "https://store-images.s-microsoft.com/image/apps.14507.14525055393405830.431d4495-c597-4bc2-bf85-48e98a18fb0a.7bfc1c21-01c8-4bb9-86c2-e283cb74d579",
-      "caption": "Puzzle Fuzzle screenshot 3",
-      "width": 1920,
-      "height": 1080
+      "src": "screenshots/guide-3.webp",
+      "caption": "Offline scenes",
+      "alt": "Photo Puzzles Pro — Offline scenes",
+      "width": 1680,
+      "height": 945
     },
     {
-      "file": "screenshots/screenshot-4.png",
-      "sourceUrl": "https://cdn.trailers.xboxservices.com/trailers/53D0C6AE-8844-4518-878D-E4997C834A9F/is/content/microsoftassets/f4f06af9-c9d8-403b-a2c4-a5a66b07d5dc-AVS.mpd",
-      "caption": "Puzzle Fuzzle screenshot 4",
-      "width": 1920,
-      "height": 1080
+      "src": "screenshots/guide-4.webp",
+      "caption": "Pick a grid",
+      "alt": "Photo Puzzles Pro — Pick a grid",
+      "width": 1680,
+      "height": 945
+    },
+    {
+      "src": "screenshots/guide-5.webp",
+      "caption": "Adjust hints",
+      "alt": "Photo Puzzles Pro — Adjust hints",
+      "width": 1680,
+      "height": 945
     }
   ],
   "releaseDateUtc": "2025-09-02T07:48:07.3738428Z",
-  "lastUpdateDateUtc": "2026-05-28T09:59:02Z",
-  "version": "",
-  "approximateSizeInBytes": 43017665,
-  "privacyUrl": "https://doc-hosting.flycricket.io/puzzle-fuzzle-privacy-policy/dc10cff5-2da1-4868-96c2-70f69cc78481/privacy",
-  "appWebsiteUrl": "",
+  "version": "2.0.0.0",
+  "privacyUrl": "https://ariavisionapps.com/apps/puzzle-fuzzle/#privacy",
+  "appWebsiteUrl": "https://ariavisionapps.com/apps/puzzle-fuzzle/",
   "supportUris": [
-    {
-      "uri": "mailto:sn.moosavi@gmail.com"
-    }
+    "mailto:sn.moosavi@gmail.com?subject=Photo%20Puzzles%20Pro"
   ],
   "systemRequirements": {
     "minimum": {
@@ -129,7 +120,5 @@
         }
       ]
     }
-  },
-  "extractedFrom": "Microsoft Store publisher search and product detail APIs",
-  "extractedAt": "2026-06-18"
+  }
 }
