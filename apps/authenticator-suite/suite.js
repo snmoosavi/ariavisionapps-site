@@ -7,6 +7,7 @@
    const el=document.getElementById(id);
    const target=new URL(url);
    if(target.protocol!=="https:"||target.host!==hosts[id]||target.username||target.password)return;
+   if(id==="firefox"&&target.href!==el.dataset.listing)return;
    if(id==="android"&&(!/^[a-f0-9]{64}$/.test(r.android.sha256)||target.href!=="https://github.com/snmoosavi/ariavisionapps-site/releases/download/authenticator-suite-android-v1.0.0/AuthenticatorSuite-1.0.0.apk"))return;
    const a=document.createElement("a");a.href=target.href;a.textContent=labels[id]+" ↗";a.rel="noopener";el.replaceChildren(a);
    if(id==="android"){const small=document.createElement("small");small.textContent="SHA-256 · "+r.android.sha256;el.append(small)}
