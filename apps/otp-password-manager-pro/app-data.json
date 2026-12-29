@@ -1,65 +1,81 @@
 {
-  "productId": "9p873lhkcq6c",
+  "productId": "9P873LHKCQ6C",
   "slug": "otp-password-manager-pro",
-  "title": "OTP Password Manager Pro",
+  "title": "Password Manager & OTP Authenticator Pro",
   "publisherName": "Aria Vision",
-  "sourcePublisherQuery": "Aria Vision",
   "categories": [
     "Security"
   ],
-  "shortDescription": "Manage passwords and OTP workflows faster with a secure, offline Windows credential vault.\n",
-  "description": "Stop wasting time copying passwords and OTP codes separately.\n\nOTP Password Manager is a simple, fast, and secure Windows app for storing your login credentials locally and copying passwords with manual OTP support when you need them.\nDesigned for users who want a lightweight password tool without cloud sync, accounts, subscriptions, or unnecessary complexity.\nWith OTP Password Manager, you can keep your credentials organized, search them quickly, copy usernames and passwords, and append manually entered OTP codes when required.\nYour data stays on your Windows device. Credentials are stored locally and protected using Windows security technology.",
+  "shortDescription": "Keep logins and one-time codes on Windows. Create a portable encrypted backup before changing computers.",
+  "description": "Keep logins and one-time codes on Windows. Create a portable encrypted backup before changing computers.\n\nMove a vault to another PC\n\nOn the old PC, open Tools and choose Create encrypted backup. Save the .avotp file somewhere you can access from the new PC.\n\nKeep the backup passphrase separate from the file. Keep the recovery codes for each service outside the vault.\n\nOn the new PC, open Tools and choose Import backup. Check your entries and a one-time code before retiring the old PC.\n\nVault data stays on this PC unless you export or copy it. Other apps can read the clipboard while a copied value is there. Never send a vault, code or passphrase to support.",
   "features": [
-    "Local Windows credential vault",
-    "Store login credentials on your device",
-    "Quick search for saved credentials",
-    "Copy usernames and passwords quickly",
-    "Manual OTP code support when required",
-    "No cloud sync, accounts, or subscriptions",
-    "Credentials protected using Windows security technology",
-    "Lightweight workflow for everyday login management"
+    "Store logins and notes locally with Windows data protection",
+    "Generate six- or eight-digit time-based codes with a live countdown",
+    "Copy passwords and codes separately or together, including manual six-digit codes",
+    "Create random passwords from 12 to 128 characters",
+    "Review short and reused passwords without sending them to a service",
+    "Search logins and filter favorites, one-time codes and shortcuts",
+    "Lock a passphrase-protected vault manually or after inactivity",
+    "Back up and import logins with a separate backup passphrase",
+    "Set a clipboard timer from 5 to 180 seconds",
+    "Use per-login shortcuts, a compact tray menu and optional startup with Windows",
+    "Choose light or dark mode and confirm optional auto-fill in compatible Windows apps"
   ],
   "targetUsers": [
-    "security-conscious Windows users",
-    "users who prefer local storage",
-    "people managing OTP login workflows",
-    "professionals who want a lightweight vault"
+    "Move a vault to another PC"
   ],
   "benefits": [
-    "Manage password and OTP copy workflows faster",
-    "Keep credentials organized locally on Windows",
-    "Search saved logins quickly",
-    "Use a lightweight password tool without cloud sync",
-    "Keep data on your Windows device"
+    "Your Windows vault",
+    "A separate backup passphrase",
+    "One-time codes",
+    "Password checks",
+    "Locking the vault"
   ],
-  "storeUrl": "https://apps.microsoft.com/detail/9p873lhkcq6c?hl=en-US&gl=US",
-  "icon": "https://store-images.s-microsoft.com/image/apps.36914.14093099495542792.09445a70-e9c2-4d21-ba3e-16466524684d.5179799d-314e-48dc-8706-4990bbd90381",
+  "storeUrl": "https://apps.microsoft.com/detail/9P873LHKCQ6C?cid=av33guide",
+  "icon": "icon.png",
   "screenshots": [
     {
-      "file": "https://store-images.s-microsoft.com/image/apps.48224.14093099495542792.09445a70-e9c2-4d21-ba3e-16466524684d.c104d267-7a5f-4dec-973f-efc29d93c5e2",
-      "sourceUrl": "https://store-images.s-microsoft.com/image/apps.48224.14093099495542792.09445a70-e9c2-4d21-ba3e-16466524684d.c104d267-7a5f-4dec-973f-efc29d93c5e2",
-      "caption": "OTP Password Manager Pro",
-      "width": 1672,
-      "height": 941
+      "src": "screenshots/guide-1.webp",
+      "caption": "Your Windows vault",
+      "alt": "Password Manager & OTP Authenticator Pro — Your Windows vault",
+      "width": 1680,
+      "height": 945
     },
     {
-      "file": "https://store-images.s-microsoft.com/image/apps.47969.14093099495542792.09445a70-e9c2-4d21-ba3e-16466524684d.1d775013-8e4b-4235-8cbb-b3e16564d883",
-      "sourceUrl": "https://store-images.s-microsoft.com/image/apps.47969.14093099495542792.09445a70-e9c2-4d21-ba3e-16466524684d.1d775013-8e4b-4235-8cbb-b3e16564d883",
-      "caption": "Mini Panel for OTP Password Manager",
-      "width": 1672,
-      "height": 941
+      "src": "screenshots/guide-2.webp",
+      "caption": "A separate backup passphrase",
+      "alt": "Password Manager & OTP Authenticator Pro — A separate backup passphrase",
+      "width": 1680,
+      "height": 945
+    },
+    {
+      "src": "screenshots/guide-3.webp",
+      "caption": "One-time codes",
+      "alt": "Password Manager & OTP Authenticator Pro — One-time codes",
+      "width": 1680,
+      "height": 945
+    },
+    {
+      "src": "screenshots/guide-4.webp",
+      "caption": "Password checks",
+      "alt": "Password Manager & OTP Authenticator Pro — Password checks",
+      "width": 1680,
+      "height": 945
+    },
+    {
+      "src": "screenshots/guide-5.webp",
+      "caption": "Locking the vault",
+      "alt": "Password Manager & OTP Authenticator Pro — Locking the vault",
+      "width": 1680,
+      "height": 945
     }
   ],
   "releaseDateUtc": "2026-06-21T16:38:20.2294777Z",
-  "lastUpdateDateUtc": "2026-06-21T16:38:09.5731629Z",
-  "version": "1.1.51.0",
-  "approximateSizeInBytes": 62541596,
-  "privacyUrl": "",
+  "version": "2.0.0.0",
+  "privacyUrl": "https://ariavisionapps.com/apps/otp-password-manager-pro/#privacy",
   "appWebsiteUrl": "https://ariavisionapps.com/apps/otp-password-manager-pro/",
   "supportUris": [
-    {
-      "uri": "mailto:sn.moosavi@gmail.com"
-    }
+    "mailto:sn.moosavi@gmail.com?subject=Password%20Manager%20%26%20OTP%20Authenticator%20Pro"
   ],
   "systemRequirements": {
     "minimum": {
@@ -106,7 +122,5 @@
         }
       ]
     }
-  },
-  "extractedFrom": "Microsoft Store display catalog API",
-  "extractedAt": "2026-07-04"
+  }
 }
