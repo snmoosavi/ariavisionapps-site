@@ -1956,94 +1956,100 @@
     },
     {
       "slug": "image-encryption",
-      "appName": "Image Encryption",
-      "shortName": "Image Encryption",
-      "primaryKeyword": "Protect Image Files for Windows",
+      "appName": "image encryption",
+      "shortName": "image encryption",
+      "primaryKeyword": "image encryption for Windows",
       "secondaryKeywords": [
-        "Utilities & tools",
-        "Image Encryption Windows app",
-        "image to base64",
-        "base64 to image",
-        "Image Encoder"
+        "image encryption",
+        "base64 converter",
+        "encode image",
+        "data URL",
+        "decode picture",
+        "password protect photos",
+        "image to text"
       ],
-      "seoTitle": "Image Encryption - Protect Image Files for Windows | Aria Vision",
-      "metaDescription": "Protect image files on Windows with focused conversion, encoding, and encryption tools built for practical privacy workflows.",
-      "h1": "Image Encryption",
-      "shortDescription": "Convert images to Base64 and Base64 back to images with preview, save options, and a simple workflow for developers and image data tasks.",
-      "fullDescription": "Image Encryption is useful when image data needs to move between visual files and Base64 text. Developers, designers, and technical users can upload images, preview them, convert to Base64, and rebuild images from Base64 input.\n\nThe app helps with web development, documentation, testing, data storage, and any workflow where images need to be encoded or decoded cleanly.\n\nA tabbed interface, preview area, clear actions, and save options keep the process understandable even for repeated conversion tasks.",
-      "category": "Utilities & tools",
+      "seoTitle": "image encryption for Windows | Aria Vision",
+      "metaDescription": "Use Base64 to put an image into text. For a private copy, choose Encrypt and save an AVIMG file with a passphrase. Both tools work offline.",
+      "h1": "image encryption",
+      "shortDescription": "Use Base64 to put an image into text. For a private copy, choose Encrypt and save an AVIMG file with a passphrase. Both tools work offline.",
+      "fullDescription": "Use Base64 to put an image into text. For a private copy, choose Encrypt and save an AVIMG file with a passphrase. Both tools work offline.\n\nTest recovery with a sample image\n\nOpen a small PNG, JPEG, GIF, BMP or WebP file. Use Encode for raw Base64 or a data URL. Anyone with that text can decode it.\n\nFor a protected copy, choose Encrypt and enter a unique passphrase of at least 12 characters. Keep the passphrase safe. The original picture remains in place.\n\nOpen the AVIMG copy in Decrypt and use the same passphrase. Save to a separate file and verify the restored image before changing your original.\n\nThe app processes your images on your PC. Keep source images, text exports and decrypted copies private. Encrypting a copy leaves the original unchanged.",
+      "category": "Utilities & Tools",
       "operatingSystem": "Windows",
-      "appVersion": null,
+      "appVersion": "2.0.0.0",
       "pricingType": null,
       "price": null,
       "currency": null,
-      "microsoftStoreUrl": "https://apps.microsoft.com/detail/9nt0vl81g1ds?hl=en-US&gl=US",
+      "microsoftStoreUrl": "https://apps.microsoft.com/detail/9NT0VL81G1DS?cid=av41guide",
       "canonicalUrl": "https://ariavisionapps.com/apps/image-encryption/",
-      "heroImage": "screenshots/screenshot-1.jpg",
+      "heroImage": "screenshots/guide-1.webp",
       "screenshots": [
         {
-          "src": "screenshots/screenshot-1.jpg",
-          "caption": "Encryption workspace for selecting images and encryption options",
-          "alt": "Image Encryption workspace for selecting images and encryption options",
-          "width": 1919,
-          "height": 1029
+          "src": "screenshots/guide-1.webp",
+          "caption": "Encode as text",
+          "alt": "image encryption — Encode as text",
+          "width": 1680,
+          "height": 945
         },
         {
-          "src": "screenshots/screenshot-2.jpg",
-          "caption": "Encryption result view for encrypted or restored image files",
-          "alt": "Image Encryption result view for encrypted or restored image files",
-          "width": 1920,
-          "height": 1029
+          "src": "screenshots/guide-2.webp",
+          "caption": "Protect a copy",
+          "alt": "image encryption — Protect a copy",
+          "width": 1680,
+          "height": 945
+        },
+        {
+          "src": "screenshots/guide-3.webp",
+          "caption": "Decode Base64",
+          "alt": "image encryption — Decode Base64",
+          "width": 1680,
+          "height": 945
+        },
+        {
+          "src": "screenshots/guide-4.webp",
+          "caption": "Reopen a file",
+          "alt": "image encryption — Reopen a file",
+          "width": 1680,
+          "height": 945
+        },
+        {
+          "src": "screenshots/guide-5.webp",
+          "caption": "Compare fingerprints",
+          "alt": "image encryption — Compare fingerprints",
+          "width": 1680,
+          "height": 945
         }
       ],
-      "imageAltTexts": {
-        "screenshots/screenshot-1.jpg": "Image Encryption workspace for selecting images and encryption options",
-        "screenshots/screenshot-2.jpg": "Image Encryption result view for encrypted or restored image files"
-      },
       "keyFeatures": [
-        "Image to base64",
-        "Base64 to image",
-        "Image Encoder",
-        "Image to Base64 Conversion: Upload images in various formats (PNG, JPG, JPEG) and convert them to Base64 encoding with a click of a button.",
-        "Base64 to Image Conversion: Paste or type Base64 data and instantly preview the corresponding image.",
-        "Image Preview: Display uploaded images and converted images in real-time to ensure accuracy and convenience.",
-        "High-Quality Image Save: Easily save images with their original quality intact or convert Base64 data to images and save them in various formats (PNG, JPG, JPEG).",
-        "Clear and Save Options: Conveniently clear the uploaded image or Base64 data and save Base64 data to a text file for further use.",
-        "Intuitive Tab Interface: Switch between the &#039;Image to Base64&#039; and &#039;Base64 to Image&#039; tabs for quick and efficient conversions."
+        "Convert PNG, JPEG, WebP, BMP and GIF images to Base64",
+        "Create complete image data URLs",
+        "Decode text files or pasted Base64 locally",
+        "Save the original image bytes without resizing",
+        "Protect a separate AVIMG copy with a passphrase",
+        "Check integrity on decryption",
+        "Copy the output SHA-256 fingerprint",
+        "Drop files into the app and switch themes"
       ],
-      "useCases": [
-        "Support Windows power users workflows",
-        "Support operations teams workflows",
-        "Support office and support staff workflows"
-      ],
-      "targetUsers": [
-        "Windows power users",
-        "Operations teams",
-        "Office and support staff"
-      ],
-      "supportedFormats": [],
-      "offlineSupport": "",
-      "privacySummary": "App-specific privacy details should be reviewed in the Microsoft Store privacy link or the linked privacy policy.",
+      "privacySummary": "The app processes your images on your PC. Keep source images, text exports and decrypted copies private. Encrypting a copy leaves the original unchanged.",
       "systemRequirements": [
         "Windows 10 version 14393.0 or higher",
         "Available on: PC, Mobile, Surface Hub, HoloLens"
       ],
       "faqItems": [
         {
-          "question": "Can Image Encryption convert images to Base64?",
-          "answer": "Yes. The app supports uploading images, viewing them, converting images to Base64, and converting Base64 data back into images."
+          "question": "How do I restore older Base64 text?",
+          "answer": "Paste the complete text or open the saved text file in Decode. Preview the picture and save a new copy. Base64 alone provides no confidentiality."
         },
         {
-          "question": "Who might use Image Encryption?",
-          "answer": "It is useful for developers and anyone working with image data that needs a simple image-to-Base64 or Base64-to-image workflow."
+          "question": "Can I recover a lost passphrase?",
+          "answer": "No. Keep the original and a separate backup. Test your passphrase with a sample copy first."
         },
         {
-          "question": "Which related utilities pair with Image Encryption?",
-          "answer": "Crypto Encoder Pro, XML to JSON Converter Pro, and Clipboard Universal cover nearby security, data, and clipboard workflows."
+          "question": "Which limits apply?",
+          "answer": "Images can be up to 48 MB, 40 megapixels and 24,000 pixels per side. Animated files show their first frame in preview."
         },
         {
-          "question": "Where can I install Image Encryption?",
-          "answer": "Image Encryption is available from the Microsoft Store listing linked on this page."
+          "question": "Where is my data?",
+          "answer": "The app processes your images on your PC. Keep source images, text exports and decrypted copies private. Encrypting a copy leaves the original unchanged."
         }
       ],
       "relatedAppSlugs": [
@@ -2054,19 +2060,16 @@
         "qr-code-studio",
         "xml-to-json-converter-pro"
       ],
-      "lastUpdated": "2026-05-29",
+      "lastUpdated": "2026-12-29",
       "publishedDate": "2023-08-01",
-      "ogTitle": "Image Encryption - Protect Image Files for Windows | Aria Vision",
-      "ogDescription": "Protect image files on Windows with focused conversion, encoding, and encryption tools built for practical privacy workflows.",
-      "ogImage": "https://ariavisionapps.com/apps/image-encryption/screenshots/screenshot-1.jpg",
-      "twitterTitle": "Image Encryption - Protect Image Files for Windows | Aria Vision",
-      "twitterDescription": "Protect image files on Windows with focused conversion, encoding, and encryption tools built for practical privacy workflows.",
-      "schemaApplicationCategory": "Utilities & tools",
-      "storyHeading": "Handle image and Base64 conversion without extra tooling.",
+      "ogTitle": "image encryption for Windows | Aria Vision",
+      "ogDescription": "Use Base64 to put an image into text. For a private copy, choose Encrypt and save an AVIMG file with a passphrase. Both tools work offline.",
+      "ogImage": "https://ariavisionapps.com/apps/image-encryption/screenshots/guide-1.webp",
+      "schemaApplicationCategory": "UtilitiesApplication",
+      "storyHeading": "Choose the right kind of copy",
       "icon": "icon.png",
-      "privacyUrl": "https://doc-hosting.flycricket.io/image-to-base64-converter-privacy-policy/c1312a10-d9da-43e0-9965-756902a40cb4/privacy",
-      "supportUrl": "mailto:sn.moosavi@gmail.com",
-      "approximateSizeInBytes": 96202297
+      "privacyUrl": "https://ariavisionapps.com/apps/image-encryption/#privacy",
+      "supportUrl": "mailto:sn.moosavi@gmail.com?subject=image%20encryption"
     },
     {
       "slug": "crypto-encoder-pro",
