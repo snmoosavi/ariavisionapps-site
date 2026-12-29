@@ -4899,6 +4899,107 @@
       "twitterDescription": "Plan tasks, build habits and track goals offline with FlowVita for Windows. Preview timed daily plans and optional Pomodoro Pro session review in version 2.1.",
       "storyHeading": "Fit four tasks into 90 minutes",
       "approximateSizeInBytes": null
+    },
+    {
+      "slug": "bughunter-pro",
+      "appName": "BugHunter Pro",
+      "shortName": "BugHunter Pro",
+      "category": "Developer Tools",
+      "h1": "BugHunter Pro",
+      "primaryKeyword": "BugHunter Pro for Windows",
+      "secondaryKeywords": [
+        "web security",
+        "security reports",
+        "HTTP headers",
+        "TLS review",
+        "finding tracker",
+        "remediation tracking",
+        "configuration audit"
+      ],
+      "seoTitle": "BugHunter Pro for Windows | Aria Vision",
+      "metaDescription": "Export a PDF for the review team or share an HTML summary of counts without names, URLs or evidence.",
+      "shortDescription": "Export a PDF for the review team or share an HTML summary of counts without names, URLs or evidence.",
+      "fullDescription": "Export a PDF for the review team or share an HTML summary of counts without names, URLs or evidence.\n\nReport on existing work\n\nPress Ctrl+R to open Reports. Choose a project and select the rows you want to include.\n\nUse Preview summary to check the totals for the selection. Check that the counts fit your audience.\n\nChoose Export summary HTML for a counts-only file. Use a detailed PDF or HTML report when the recipient needs individual records.\n\nProject records are local. Reports you export become separate files. The app can contact configured services during authorized checks. Keep exported reports and backups private.",
+      "appVersion": "2.0.0.0",
+      "microsoftStoreUrl": "https://apps.microsoft.com/detail/9NWWZ8MDJ4M0?cid=av34guide",
+      "canonicalUrl": "https://ariavisionapps.com/apps/bughunter-pro/",
+      "heroImage": "screenshots/guide-1.webp",
+      "icon": "icon.png",
+      "screenshots": [
+        {
+          "src": "screenshots/guide-1.webp",
+          "caption": "Preview a counts-only summary",
+          "alt": "BugHunter Pro — Preview a counts-only summary",
+          "width": 1680,
+          "height": 945
+        },
+        {
+          "src": "screenshots/guide-2.webp",
+          "caption": "Select rows for export",
+          "alt": "BugHunter Pro — Select rows for export",
+          "width": 1680,
+          "height": 945
+        },
+        {
+          "src": "screenshots/guide-3.webp",
+          "caption": "Project overview",
+          "alt": "BugHunter Pro — Project overview",
+          "width": 1680,
+          "height": 945
+        },
+        {
+          "src": "screenshots/guide-4.webp",
+          "caption": "Review a saved list",
+          "alt": "BugHunter Pro — Review a saved list",
+          "width": 1680,
+          "height": 945
+        }
+      ],
+      "keyFeatures": [
+        "See pending reviews, severity counts and 14 days of activity on one dashboard.",
+        "Open the review queue from the dashboard or use Ctrl+F to search.",
+        "Track new, under review, confirmed, resolved and false positive decisions.",
+        "Filter by project, severity, status and discovery date in UTC.",
+        "Find records by BH identifier, title, project, category or target.",
+        "Organize project scope, exact permitted hosts, notes and activity.",
+        "Register sites and APIs, import TXT or CSV lists and pause individual targets.",
+        "Review observable response headers, cookie attributes and TLS details with permission.",
+        "Set connection limits, intervals and timeouts for authorized checks.",
+        "Record manual findings, confidence, evidence and remediation notes.",
+        "Select open findings in one step and keep multi-row selections across refreshes.",
+        "Preview and export detailed reports as PDF or HTML.",
+        "Create a counts-only HTML summary with no names, URLs, notes or evidence.",
+        "Explore a built-in local demo without contacting an external website.",
+        "Choose a light or dark theme, back up SQLite data and export project JSON."
+      ],
+      "faqItems": [
+        {
+          "question": "Which report leaves out project details?",
+          "answer": "The counts-only HTML summary groups the selected records by severity and status. It omits free text, URLs, names and evidence."
+        },
+        {
+          "question": "Can I share the full report?",
+          "answer": "Review the contents first. A detailed export can include project information and recorded evidence. Share only with approved recipients."
+        },
+        {
+          "question": "Can I open a report without the workspace?",
+          "answer": "Open HTML in a browser or PDF in a reader. Keep your workspace backup separately. A report cannot restore the database."
+        },
+        {
+          "question": "Where is my data?",
+          "answer": "Project records are local. Reports you export become separate files. The app can contact configured services during authorized checks. Keep exported reports and backups private."
+        }
+      ],
+      "privacyUrl": "https://ariavisionapps.com/apps/bughunter-pro/#privacy",
+      "supportUrl": "mailto:sn.moosavi@gmail.com?subject=BugHunter%20Pro",
+      "lastUpdated": "2026-12-29",
+      "ogTitle": "BugHunter Pro for Windows | Aria Vision",
+      "ogDescription": "Export a PDF for the review team or share an HTML summary of counts without names, URLs or evidence.",
+      "ogImage": "https://ariavisionapps.com/apps/bughunter-pro/screenshots/guide-1.webp",
+      "storyHeading": "Choose what to share",
+      "privacySummary": "Project records are local. Reports you export become separate files. The app can contact configured services during authorized checks. Keep exported reports and backups private.",
+      "operatingSystem": "Windows",
+      "schemaApplicationCategory": "UtilitiesApplication"
     }
   ]
 }
