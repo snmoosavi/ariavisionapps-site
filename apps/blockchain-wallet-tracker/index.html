@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Blockchain Wallet Tracker for Windows | Aria Vision</title><meta name="description" content="Explore sample activity offline or track public EVM addresses on Windows. Live sync needs your own Etherscan API key, internet access and a compatible plan."><link rel="canonical" href="https://ariavisionapps.com/apps/blockchain-wallet-tracker/">
+<meta property="og:title" content="Blockchain Wallet Tracker for Windows | Aria Vision"><meta property="og:description" content="Explore sample activity offline or track public EVM addresses on Windows. Live sync needs your own Etherscan API key, internet access and a compatible plan."><meta property="og:image" content="https://ariavisionapps.com/apps/blockchain-wallet-tracker/screenshots/guide-1.webp"><meta property="og:url" content="https://ariavisionapps.com/apps/blockchain-wallet-tracker/"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon.png"><link rel="stylesheet" href="../../css/style.css"><style>
+.manual code{color:#acffdf;font-size:.94em}.manual #guide{scroll-margin-top:88px}.manual h1{overflow-wrap:anywhere}.manual{--ink:#221d45;--sea:#19244c;color:var(--ink);font-family:Inter,"Segoe UI",sans-serif}
+.manual .wrap{width:min(1180px,91%);margin:auto}.manual section{padding:clamp(34px,5vw,68px) 0}
+.manual-grid{display:grid;grid-template-columns:0.87fr 1.24fr;gap:clamp(24px,4vw,70px);align-items:center}
+.manual .intro{background:radial-gradient(ellipse at 86% 30%,#d6c6ff,transparent 58%),linear-gradient(130deg,#f8fbff,#f2effe)}
+.manual h1,.manual h2,.manual h3{margin:0 0 16px;line-height:1.08;letter-spacing:-.04em;color:inherit}
+.manual h1{font-size:clamp(36px,4.2vw,64px)}.manual h2{font-size:clamp(26px,3vw,44px)}
+.manual p{line-height:1.65;color:#40566c;margin:12px 0 21px;font-size:16px}
+.manual .flag{display:flex;align-items:center;gap:13px;font-size:.81rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--sea);margin-bottom:20px}
+.manual .flag img{width:53px;height:53px}.manual .footnote{font-size:13px;margin:12px 0 0}
+.manual img{width:100%;height:auto;display:block;border-radius:12px}.manual .manual-grid a>img{box-shadow:0 20px 46px #0e324c24}
+.manual .lesson{background:#19244c;color:#fff}.manual .lesson p{color:#edeafc}.manual .lesson .flag{color:#98efdf}
+.manual .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.manual figure{margin:0}.manual figcaption{padding:12px 0;font-weight:700}
+.manual details{padding:18px 0;border-top:1px solid #d5e0ec;scroll-margin-top:100px}
+.manual summary{cursor:pointer;font-weight:700;font-size:17px}.manual summary:focus-visible,.manual a:focus-visible{outline:3px solid #1e95c2;outline-offset:3px}
+.manual .faq{max-width:880px}.manual details a,.manual .support{color:#006763;text-decoration:underline}
+.manual .purchase{display:flex;align-items:center;flex-wrap:wrap;gap:23px;margin-top:24px}
+@media(max-width:820px){.manual-grid,.manual .gallery{grid-template-columns:1fr}.manual .wrap{width:89%}.manual .flag{font-size:11px}.manual .gallery{gap:12px}.manual p{font-size:15px}.manual h1{font-size:clamp(30px,8vw,46px)}}
+.manual h1{font-size:clamp(32px,3.55vw,56px);text-wrap:balance}.manual .lesson li{color:white;line-height:1.55;padding:7px 0}.manual .lesson ol{padding-left:1.25em}.manual .wrap{min-width:0}.manual img{max-width:100%}.manual .flag{color:var(--sea)}.manual .lesson .flag{color:#e0ffff}.manual .manual-grid>*{min-width:0}.manual h2{line-height:1.16}.manual .intro{background:linear-gradient(112deg,#f7fbff,#eff4fc 42%,#19244c20)}</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "SoftwareApplication", "name": "Blockchain Wallet Tracker", "operatingSystem": "Windows", "softwareVersion": "2.0.0.0", "applicationCategory": "UtilitiesApplication", "description": "Explore sample activity offline or track public EVM addresses on Windows. Live sync needs your own Etherscan API key, internet access and a compatible plan.", "url": "https://ariavisionapps.com/apps/blockchain-wallet-tracker/", "publisher": {"@type": "Organization", "name": "Aria Vision"}, "downloadUrl": "https://apps.microsoft.com/detail/9PL84762VS8K?cid=av40guide", "image": "https://ariavisionapps.com/apps/blockchain-wallet-tracker/screenshots/guide-1.webp", "screenshot": ["https://ariavisionapps.com/apps/blockchain-wallet-tracker/screenshots/guide-1.webp", "https://ariavisionapps.com/apps/blockchain-wallet-tracker/screenshots/guide-2.webp", "https://ariavisionapps.com/apps/blockchain-wallet-tracker/screenshots/guide-3.webp", "https://ariavisionapps.com/apps/blockchain-wallet-tracker/screenshots/guide-4.webp", "https://ariavisionapps.com/apps/blockchain-wallet-tracker/screenshots/guide-5.webp"]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Can the app send funds?", "acceptedAnswer": {"@type": "Answer", "text": "No. It is read-only. Never enter private keys, recovery phrases or exchange passwords."}}, {"@type": "Question", "name": "What does live sync include?", "acceptedAnswer": {"@type": "Answer", "text": "Etherscan provides native balances and normal transactions. Some networks require a paid plan. Live fiat prices, token transfers, NFTs and internal transfers are outside this scope."}}, {"@type": "Question", "name": "What if a network fails?", "acceptedAnswer": {"@type": "Answer", "text": "Review the provider status for each network before relying on a report. A failed request can leave previously saved values in view. Check your connection and plan, then retry."}}, {"@type": "Question", "name": "Where is my data?", "acceptedAnswer": {"@type": "Answer", "text": "Labels, notes and cached activity are stored on your PC. Live requests disclose your public addresses and network selections to Etherscan. Keep reports and database backups private."}}]}]}</script></head>
+<body class="detail-page">
+  
+  <header class="site-header">
+    <a class="brand" href="../../">
+      <span class="brand-mark">AV</span>
+      <span>
+        <strong>Aria Vision</strong>
+        <small>Premium Windows apps</small>
+      </span>
+    </a>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="../../#apps">Apps</a>
+      <a href="../../#solutions">Solutions</a>
+      <a href="../../#about">About</a>
+      <a href="../../#contact">Contact</a>
+    </nav>
+  </header>
+  <main class="manual">
+<section class="intro"><div class="wrap manual-grid"><div><div class="flag"><img src="icon.png" alt="" width="54" height="54">Windows · Utilities &amp; Tools</div>
+<h1>Blockchain Wallet Tracker</h1><p>Explore sample activity offline or track public EVM addresses on Windows. Live sync needs your own Etherscan API key, internet access and a compatible plan.</p><div class="purchase"><a href="https://apps.microsoft.com/detail/9PL84762VS8K?cid=av40guide" class="button primary" target="_blank" rel="noopener">View in Microsoft Store</a><a href="#guide" class="support">Quick guide</a></div>
+<p class="footnote">Check your regional price and device compatibility in the Store.</p></div><a href="screenshots/guide-1.webp" target="_blank" rel="noopener"><img src="screenshots/guide-1.webp" alt="Blockchain Wallet Tracker — Demo dashboard" width="1680" height="945" loading="eager"></a></div></section>
+<section class="lesson" id="guide"><div class="wrap manual-grid"><div><div class="flag">Start with fictional data</div><h2>Review 14 days of activity</h2><ol><li>Choose Explore Demo to inspect the dashboard without connecting an account. The sample values are fictional.</li><li>Open Activity to filter by status and add notes. Compare amounts for one network and symbol in Asset flows.</li><li>To follow a public address, switch workspaces in Settings under Data. Configure Etherscan in Providers, choose a supported network, add the public address and select Sync Now.</li></ol></div><a href="screenshots/guide-2.webp" target="_blank" rel="noopener"><img src="screenshots/guide-2.webp" alt="Blockchain Wallet Tracker — Asset flows" width="1680" height="945" loading="lazy"></a></div></section>
+<section><div class="wrap"><h2>Inside the app</h2><div class="gallery"><figure><a href="screenshots/guide-3.webp" target="_blank" rel="noopener"><img src="screenshots/guide-3.webp" alt="Blockchain Wallet Tracker — Filter activity" width="1680" height="945" loading="lazy"></a><figcaption>Filter activity</figcaption></figure><figure><a href="screenshots/guide-4.webp" target="_blank" rel="noopener"><img src="screenshots/guide-4.webp" alt="Blockchain Wallet Tracker — Export cached data" width="1680" height="945" loading="lazy"></a><figcaption>Export cached data</figcaption></figure><figure><a href="screenshots/guide-5.webp" target="_blank" rel="noopener"><img src="screenshots/guide-5.webp" alt="Blockchain Wallet Tracker — Supported networks" width="1680" height="945" loading="lazy"></a><figcaption>Supported networks</figcaption></figure></div></div></section>
+<section class="wrap faq"><h2>Common questions</h2><details><summary>Can the app send funds?</summary><p>No. It is read-only. Never enter private keys, recovery phrases or exchange passwords.</p></details><details><summary>What does live sync include?</summary><p>Etherscan provides native balances and normal transactions. Some networks require a paid plan. Live fiat prices, token transfers, NFTs and internal transfers are outside this scope.</p></details><details><summary>What if a network fails?</summary><p>Review the provider status for each network before relying on a report. A failed request can leave previously saved values in view. Check your connection and plan, then retry.</p></details>
+<h2 id="privacy" style="margin-top:42px;scroll-margin-top:95px">Privacy and support</h2><p>Labels, notes and cached activity are stored on your PC. Live requests disclose your public addresses and network selections to Etherscan. Keep reports and database backups private.</p>
+<div class="purchase"><a href="https://apps.microsoft.com/detail/9PL84762VS8K?cid=av40guide" class="button primary" target="_blank" rel="noopener">View in Microsoft Store</a><a class="support" href="mailto:sn.moosavi@gmail.com?subject=Blockchain%20Wallet%20Tracker">Contact Aria Vision</a></div></section>
+</main><footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand footer-brand" href="../../">
+          <span class="brand-mark">AV</span>
+          <span><strong>Aria Vision</strong><small>Windows apps on Microsoft Store</small></span>
+        </a>
+        <p>Official portfolio for Aria Vision Windows apps, with clear product pages, screenshots, FAQs, and Microsoft Store links.</p>
+      </div>
+      <div>
+        <strong>Explore</strong>
+        <a href="../../#apps">Apps</a>
+        <a href="../../#solutions">Solutions</a>
+        <a href="../../#about">About</a>
+        <a href="../../#contact">Contact</a>
+        <a href="../../privacy/">Privacy</a>
+      </div>
+      <div>
+        <strong>Categories</strong>
+        <a href="../../categories/developer-tools/">Developer tools</a>
+        <a href="../../categories/productivity/">Productivity</a>
+        <a href="../../categories/utilities-and-tools/">Utilities &amp; tools</a>
+        <a href="../../categories/photo-and-video/">Photo &amp; video</a>
+        <a href="../../categories/security/">Security</a>
+        <a href="../../categories/education/">Education</a>
+      </div>
+      <div>
+        <strong>Store</strong>
+        <a href="https://apps.microsoft.com/search/publisher?name=Aria+Vision&amp;hl=en-US&amp;gl=US" target="_blank" rel="noopener">Publisher page</a>
+        <a href="../../sitemap.xml">Sitemap</a>
+        <a href="mailto:sn.moosavi@gmail.com">sn.moosavi@gmail.com</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">&copy; 2026 Aria Vision. Windows apps published on Microsoft Store.</div>
+  </footer>
+  <script src="../../js/main.js"></script>
+</body>
+</html>

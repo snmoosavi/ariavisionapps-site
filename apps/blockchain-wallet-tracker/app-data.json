@@ -1,0 +1,83 @@
+{
+  "productId": "9PL84762VS8K",
+  "slug": "blockchain-wallet-tracker",
+  "title": "Blockchain Wallet Tracker",
+  "publisherName": "Aria Vision",
+  "categories": [
+    "Utilities & Tools"
+  ],
+  "shortDescription": "Explore sample activity offline or track public EVM addresses on Windows. Live sync needs your own Etherscan API key, internet access and a compatible plan.",
+  "description": "Explore sample activity offline or track public EVM addresses on Windows. Live sync needs your own Etherscan API key, internet access and a compatible plan.\n\nStart with fictional data\n\nChoose Explore Demo to inspect the dashboard without connecting an account. The sample values are fictional.\n\nOpen Activity to filter by status and add notes. Compare amounts for one network and symbol in Asset flows.\n\nTo follow a public address, switch workspaces in Settings under Data. Configure Etherscan in Providers, choose a supported network, add the public address and select Sync Now.\n\nLabels, notes and cached activity are stored on your PC. Live requests disclose your public addresses and network selections to Etherscan. Keep reports and database backups private.",
+  "features": [
+    "Track public EVM addresses without connecting a signing wallet.",
+    "Organize addresses with labels, notes and tags.",
+    "Import a watchlist from CSV and review entries before saving.",
+    "Review 14 days of recorded activity by UTC date.",
+    "Compare successful inflows and outflows by network and asset symbol.",
+    "See how many records were excluded from asset flow totals.",
+    "Find records with search, status and review filters.",
+    "Save transaction notes, categories and review states locally.",
+    "Inspect local rule alerts and alert history.",
+    "Sync native balances and normal transactions with your own Etherscan API key.",
+    "Choose networks, set a sync interval and pause monitoring.",
+    "Export reports as CSV, Excel XLSX or PDF.",
+    "Export just the records matching your current Activity filters.",
+    "Create and restore local database backups.",
+    "Try a separate offline Demo workspace with fictional activity."
+  ],
+  "benefits": [
+    "Demo dashboard",
+    "Asset flows",
+    "Filter activity",
+    "Export cached data",
+    "Supported networks"
+  ],
+  "targetUsers": [
+    "Start with fictional data"
+  ],
+  "storeUrl": "https://apps.microsoft.com/detail/9PL84762VS8K?cid=av40guide",
+  "icon": "icon.png",
+  "screenshots": [
+    {
+      "src": "screenshots/guide-1.webp",
+      "caption": "Demo dashboard",
+      "alt": "Blockchain Wallet Tracker — Demo dashboard",
+      "width": 1680,
+      "height": 945
+    },
+    {
+      "src": "screenshots/guide-2.webp",
+      "caption": "Asset flows",
+      "alt": "Blockchain Wallet Tracker — Asset flows",
+      "width": 1680,
+      "height": 945
+    },
+    {
+      "src": "screenshots/guide-3.webp",
+      "caption": "Filter activity",
+      "alt": "Blockchain Wallet Tracker — Filter activity",
+      "width": 1680,
+      "height": 945
+    },
+    {
+      "src": "screenshots/guide-4.webp",
+      "caption": "Export cached data",
+      "alt": "Blockchain Wallet Tracker — Export cached data",
+      "width": 1680,
+      "height": 945
+    },
+    {
+      "src": "screenshots/guide-5.webp",
+      "caption": "Supported networks",
+      "alt": "Blockchain Wallet Tracker — Supported networks",
+      "width": 1680,
+      "height": 945
+    }
+  ],
+  "version": "2.0.0.0",
+  "privacyUrl": "https://ariavisionapps.com/apps/blockchain-wallet-tracker/#privacy",
+  "appWebsiteUrl": "https://ariavisionapps.com/apps/blockchain-wallet-tracker/",
+  "supportUris": [
+    "mailto:sn.moosavi@gmail.com?subject=Blockchain%20Wallet%20Tracker"
+  ]
+}
