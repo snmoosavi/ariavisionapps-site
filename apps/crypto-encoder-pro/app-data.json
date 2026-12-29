@@ -1,59 +1,79 @@
 {
-  "productId": "9nqzqq4fh0x6",
+  "productId": "9NQZQQ4FH0X6",
   "slug": "crypto-encoder-pro",
   "title": "Crypto Encoder Pro",
-  "publisherName": "aria vision",
-  "sourcePublisherQuery": "aria vision",
+  "publisherName": "Aria Vision",
   "categories": [
     "Security"
   ],
-  "shortDescription": "Unlock the power of secure and seamless communication with Crypto Encoder Pro. This innovative app lets you hide sensitive messages inside images with ease, ensuring your information stays pri",
-  "description": "Unlock the power of secure and seamless communication with Crypto Encoder Pro. This innovative app lets you hide sensitive messages inside images with ease, ensuring your information stays private",
+  "shortDescription": "Write a trip memory, save it in a PNG copy and reopen the picture to read the note offline. A password can protect the words. The picture stays visible.",
+  "description": "Write a trip memory, save it in a PNG copy and reopen the picture to read the note offline. A password can protect the words. The picture stays visible.\n\nTry it with a lake illustration\n\nChoose a built-in illustration or open a photo. Write a short memory such as “We stayed until the last of the light faded.”\n\nSelect PNG. For a private note, add a unique password of at least 12 characters. Press Ctrl + S to save a separate copy.\n\nChoose Read saved copy, open the PNG and enter the password if you used one. Select Read note and compare the text with your original.\n\nPictures and text are processed locally. The original picture remains in place. Copied text can appear in Windows clipboard history. Clear the workspace after use.",
   "features": [
-    "Encrypt Messages",
-    "Custom Passwords",
-    "Retrieve Hidden Text",
-    "High-Level Security",
-    "Encrypt Messages: Hide your text securely within any image with just one click.",
-    "Custom Passwords: Add an extra layer of security by creating personalized passwords.",
-    "Retrieve Hidden Text: Effortlessly extract messages from encrypted images, even without a password.",
-    "User-Friendly Interface: Simple, intuitive, and designed for all skill levels.",
-    "High-Level Security: Built to prioritize your privacy and data protection."
+    "Save a text note inside a separate copy of a picture",
+    "Protect new notes with optional AES-256-GCM encryption",
+    "Read saved pictures and compatible notes from earlier versions",
+    "Choose from six built-in illustrations or open your own picture",
+    "Import UTF-8 text and check the available space as you type",
+    "Verify each exported note before committing the new file",
+    "Open PNG, JPEG, BMP, GIF, TIFF and WebP files",
+    "Switch between light and dark themes and use keyboard shortcuts",
+    "Work offline without an account or cloud upload"
   ],
   "targetUsers": [
-    "privacy-conscious users",
-    "security learners",
-    "technical teams"
+    "Try it with a lake illustration"
   ],
   "benefits": [
-    "Protect sensitive information",
-    "Learn encryption workflows practically",
-    "Work with security tasks in a guided interface",
-    "Built around encrypt Messages",
-    "Built around custom Passwords",
-    "Built around retrieve Hidden Text"
+    "Write a lake memory",
+    "Read the saved copy",
+    "Choose a cover",
+    "Write a postcard",
+    "Verify the saved file"
   ],
-  "storeUrl": "https://apps.microsoft.com/detail/9nqzqq4fh0x6?hl=en-US&gl=US",
+  "storeUrl": "https://apps.microsoft.com/detail/9NQZQQ4FH0X6?cid=av42guide",
   "icon": "icon.png",
   "screenshots": [
     {
-      "file": "screenshots/screenshot-1.jpg",
-      "sourceUrl": "https://store-images.s-microsoft.com/image/apps.19569.13764288660696129.b67a88e2-6723-4937-ba70-a173d5f65bb8.06e7c41e-fac0-4f0a-a52b-7016a449d049",
-      "caption": "Crypto Encoder Pro screenshot 1",
-      "width": 1919,
-      "height": 1020
+      "src": "screenshots/guide-1.webp",
+      "caption": "Write a lake memory",
+      "alt": "Crypto Encoder Pro — Write a lake memory",
+      "width": 1680,
+      "height": 945
+    },
+    {
+      "src": "screenshots/guide-2.webp",
+      "caption": "Read the saved copy",
+      "alt": "Crypto Encoder Pro — Read the saved copy",
+      "width": 1680,
+      "height": 945
+    },
+    {
+      "src": "screenshots/guide-3.webp",
+      "caption": "Choose a cover",
+      "alt": "Crypto Encoder Pro — Choose a cover",
+      "width": 1680,
+      "height": 945
+    },
+    {
+      "src": "screenshots/guide-4.webp",
+      "caption": "Write a postcard",
+      "alt": "Crypto Encoder Pro — Write a postcard",
+      "width": 1680,
+      "height": 945
+    },
+    {
+      "src": "screenshots/guide-5.webp",
+      "caption": "Verify the saved file",
+      "alt": "Crypto Encoder Pro — Verify the saved file",
+      "width": 1680,
+      "height": 945
     }
   ],
   "releaseDateUtc": "2025-01-14T11:03:59.3086942Z",
-  "lastUpdateDateUtc": "2026-05-28T17:14:53Z",
-  "version": "",
-  "approximateSizeInBytes": 54339606,
-  "privacyUrl": "https://doc-hosting.flycricket.io/crypto-encoder-pro-privacy-policy/ac0f5219-1864-43fd-be84-d7e9a38e6e3e/privacy",
-  "appWebsiteUrl": "",
+  "version": "2.0.0.0",
+  "privacyUrl": "https://ariavisionapps.com/apps/crypto-encoder-pro/#privacy",
+  "appWebsiteUrl": "https://ariavisionapps.com/apps/crypto-encoder-pro/",
   "supportUris": [
-    {
-      "uri": "mailto:sn.moosavi@gmail.com"
-    }
+    "mailto:sn.moosavi@gmail.com?subject=Crypto%20Encoder%20Pro"
   ],
   "systemRequirements": {
     "minimum": {
@@ -100,7 +120,5 @@
         }
       ]
     }
-  },
-  "extractedFrom": "Microsoft Store publisher search and product detail APIs",
-  "extractedAt": "2026-06-18"
+  }
 }

@@ -2075,84 +2075,99 @@
       "slug": "crypto-encoder-pro",
       "appName": "Crypto Encoder Pro",
       "shortName": "Crypto Encoder Pro",
-      "primaryKeyword": "Hide Messages in Images for Windows",
+      "primaryKeyword": "Crypto Encoder Pro for Windows",
       "secondaryKeywords": [
-        "Security",
-        "Crypto Encoder Pro Windows app",
-        "Encrypt Messages",
-        "Custom Passwords",
-        "Retrieve Hidden Text"
+        "image steganography",
+        "photo notes",
+        "hide text",
+        "encrypted messages",
+        "picture captions",
+        "PNG encoder",
+        "offline text encryption"
       ],
-      "seoTitle": "Crypto Encoder Pro - Hide Messages in Images for Windows | Aria Vision",
-      "metaDescription": "Hide sensitive messages inside images on Windows with Crypto Encoder Pro, a focused steganography-style utility for private text sharing.",
+      "seoTitle": "Crypto Encoder Pro for Windows | Aria Vision",
+      "metaDescription": "Write a trip memory, save it in a PNG copy and reopen the picture to read the note offline. A password can protect the words. The picture stays visible.",
       "h1": "Crypto Encoder Pro",
-      "shortDescription": "Hide sensitive text inside images with a focused Windows utility for private message encoding and simple image-based sharing workflows.",
-      "fullDescription": "Crypto Encoder Pro is built for users who want to hide text messages inside image files through a simple desktop workflow. It focuses on message privacy, image-based encoding, and easy handling without unnecessary complexity.\n\nUse it when you need a lightweight way to prepare a concealed message for personal, educational, or technical demonstrations.\n\nThe app pairs naturally with image utilities in the Aria Vision catalog for users who work with visual files and encoded data.",
+      "shortDescription": "Write a trip memory, save it in a PNG copy and reopen the picture to read the note offline. A password can protect the words. The picture stays visible.",
+      "fullDescription": "Write a trip memory, save it in a PNG copy and reopen the picture to read the note offline. A password can protect the words. The picture stays visible.\n\nTry it with a lake illustration\n\nChoose a built-in illustration or open a photo. Write a short memory such as “We stayed until the last of the light faded.”\n\nSelect PNG. For a private note, add a unique password of at least 12 characters. Press Ctrl + S to save a separate copy.\n\nChoose Read saved copy, open the PNG and enter the password if you used one. Select Read note and compare the text with your original.\n\nPictures and text are processed locally. The original picture remains in place. Copied text can appear in Windows clipboard history. Clear the workspace after use.",
       "category": "Security",
       "operatingSystem": "Windows",
-      "appVersion": null,
+      "appVersion": "2.0.0.0",
       "pricingType": null,
       "price": null,
       "currency": null,
-      "microsoftStoreUrl": "https://apps.microsoft.com/detail/9nqzqq4fh0x6?hl=en-US&gl=US",
+      "microsoftStoreUrl": "https://apps.microsoft.com/detail/9NQZQQ4FH0X6?cid=av42guide",
       "canonicalUrl": "https://ariavisionapps.com/apps/crypto-encoder-pro/",
-      "heroImage": "screenshots/screenshot-1.jpg",
+      "heroImage": "screenshots/guide-1.webp",
       "screenshots": [
         {
-          "src": "screenshots/screenshot-1.jpg",
-          "caption": "Encoder Pro encoding and decoding workspace for text or data",
-          "alt": "Crypto Encoder Pro encoding and decoding workspace for text or data",
-          "width": 1919,
-          "height": 1020
+          "src": "screenshots/guide-1.webp",
+          "caption": "Write a lake memory",
+          "alt": "Crypto Encoder Pro — Write a lake memory",
+          "width": 1680,
+          "height": 945
+        },
+        {
+          "src": "screenshots/guide-2.webp",
+          "caption": "Read the saved copy",
+          "alt": "Crypto Encoder Pro — Read the saved copy",
+          "width": 1680,
+          "height": 945
+        },
+        {
+          "src": "screenshots/guide-3.webp",
+          "caption": "Choose a cover",
+          "alt": "Crypto Encoder Pro — Choose a cover",
+          "width": 1680,
+          "height": 945
+        },
+        {
+          "src": "screenshots/guide-4.webp",
+          "caption": "Write a postcard",
+          "alt": "Crypto Encoder Pro — Write a postcard",
+          "width": 1680,
+          "height": 945
+        },
+        {
+          "src": "screenshots/guide-5.webp",
+          "caption": "Verify the saved file",
+          "alt": "Crypto Encoder Pro — Verify the saved file",
+          "width": 1680,
+          "height": 945
         }
       ],
-      "imageAltTexts": {
-        "screenshots/screenshot-1.jpg": "Crypto Encoder Pro encoding and decoding workspace for text or data"
-      },
       "keyFeatures": [
-        "Encrypt Messages",
-        "Custom Passwords",
-        "Retrieve Hidden Text",
-        "High-Level Security",
-        "Encrypt Messages: Hide your text securely within any image with just one click.",
-        "Custom Passwords: Add an extra layer of security by creating personalized passwords.",
-        "Retrieve Hidden Text: Effortlessly extract messages from encrypted images, even without a password.",
-        "User-Friendly Interface: Simple, intuitive, and designed for all skill levels.",
-        "High-Level Security: Built to prioritize your privacy and data protection."
+        "Save a text note inside a separate copy of a picture",
+        "Protect new notes with optional AES-256-GCM encryption",
+        "Read saved pictures and compatible notes from earlier versions",
+        "Choose from six built-in illustrations or open your own picture",
+        "Import UTF-8 text and check the available space as you type",
+        "Verify each exported note before committing the new file",
+        "Open PNG, JPEG, BMP, GIF, TIFF and WebP files",
+        "Switch between light and dark themes and use keyboard shortcuts",
+        "Work offline without an account or cloud upload"
       ],
-      "useCases": [
-        "Support privacy-conscious users workflows",
-        "Support security learners workflows",
-        "Support technical teams workflows"
-      ],
-      "targetUsers": [
-        "Privacy-conscious users",
-        "Security learners",
-        "Technical teams"
-      ],
-      "supportedFormats": [],
-      "offlineSupport": "",
-      "privacySummary": "App-specific privacy details should be reviewed in the Microsoft Store privacy link or the linked privacy policy.",
+      "privacySummary": "Pictures and text are processed locally. The original picture remains in place. Copied text can appear in Windows clipboard history. Clear the workspace after use.",
       "systemRequirements": [
         "Windows 10 version 14393.0 or higher",
         "Available on: PC, Mobile, Surface Hub, HoloLens"
       ],
       "faqItems": [
         {
-          "question": "What does Crypto Encoder Pro hide inside images?",
-          "answer": "It is designed to hide sensitive text messages inside images so information can be shared in a more private image-based form."
+          "question": "What does the password protect?",
+          "answer": "Only the note is encrypted. Without a password, anyone with the file can read the words. There is no password reset."
         },
         {
-          "question": "Is Crypto Encoder Pro the same as image-to-Base64 conversion?",
-          "answer": "No. Crypto Encoder Pro focuses on hiding messages in images, while Image Encryption handles image and Base64 conversion workflows."
+          "question": "Will a messaging app keep my note?",
+          "answer": "Editing or recompressing the picture can remove the note. Keep the saved copy unchanged and store important text separately."
         },
         {
-          "question": "Which Aria Vision security utility is related?",
-          "answer": "Image Encryption is the closest related utility because it also works with image data and encoding-style workflows."
+          "question": "Which pictures can I use?",
+          "answer": "Start with PNG, JPEG, BMP, GIF, TIFF or WebP. The app exports only the first frame of an animated or multipage input. Older versions cannot open new files."
         },
         {
-          "question": "Where can I install Crypto Encoder Pro?",
-          "answer": "Crypto Encoder Pro is available from the Microsoft Store listing linked on this page."
+          "question": "Where is my data?",
+          "answer": "Pictures and text are processed locally. The original picture remains in place. Copied text can appear in Windows clipboard history. Clear the workspace after use."
         }
       ],
       "relatedAppSlugs": [
@@ -2163,19 +2178,16 @@
         "clipboard-universal",
         "file-auto-backup"
       ],
-      "lastUpdated": "2026-05-28",
+      "lastUpdated": "2026-12-29",
       "publishedDate": "2025-01-14",
-      "ogTitle": "Crypto Encoder Pro - Hide Messages in Images for Windows | Aria Vision",
-      "ogDescription": "Hide sensitive messages inside images on Windows with Crypto Encoder Pro, a focused steganography-style utility for private text sharing.",
-      "ogImage": "https://ariavisionapps.com/apps/crypto-encoder-pro/screenshots/screenshot-1.jpg",
-      "twitterTitle": "Crypto Encoder Pro - Hide Messages in Images for Windows | Aria Vision",
-      "twitterDescription": "Hide sensitive messages inside images on Windows with Crypto Encoder Pro, a focused steganography-style utility for private text sharing.",
-      "schemaApplicationCategory": "Security",
-      "storyHeading": "Add a private-message layer to ordinary images.",
+      "ogTitle": "Crypto Encoder Pro for Windows | Aria Vision",
+      "ogDescription": "Write a trip memory, save it in a PNG copy and reopen the picture to read the note offline. A password can protect the words. The picture stays visible.",
+      "ogImage": "https://ariavisionapps.com/apps/crypto-encoder-pro/screenshots/guide-1.webp",
+      "schemaApplicationCategory": "UtilitiesApplication",
+      "storyHeading": "Save a lake trip in a picture",
       "icon": "icon.png",
-      "privacyUrl": "https://doc-hosting.flycricket.io/crypto-encoder-pro-privacy-policy/ac0f5219-1864-43fd-be84-d7e9a38e6e3e/privacy",
-      "supportUrl": "mailto:sn.moosavi@gmail.com",
-      "approximateSizeInBytes": 54339606
+      "privacyUrl": "https://ariavisionapps.com/apps/crypto-encoder-pro/#privacy",
+      "supportUrl": "mailto:sn.moosavi@gmail.com?subject=Crypto%20Encoder%20Pro"
     },
     {
       "slug": "otp-password-manager-pro",
