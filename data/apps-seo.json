@@ -4603,85 +4603,102 @@
     },
     {
       "slug": "media-downloader-pro",
-      "appName": "Media Downloader Pro",
-      "shortName": "Media Downloader Pro",
-      "primaryKeyword": "Save YouTube Media for Windows",
+      "appName": "Media Downloader pro",
+      "shortName": "Media Downloader pro",
+      "primaryKeyword": "Media Downloader pro for Windows",
       "secondaryKeywords": [
-        "Utilities & tools",
-        "Media Downloader Pro Windows app",
-        "download video from YouTube",
-        "Media Downloader Pro: A Professional and very simple App for Downloading Top Content from YouTube!",
-        "Are you looking for a simple and effective way to download your favorite videos and music from YouTube? Now, with Media Downloader Pro, this process is effortlessly achievable."
+        "media downloader",
+        "save video",
+        "audio download",
+        "direct link",
+        "MP4",
+        "WAV",
+        "file checksum"
       ],
-      "seoTitle": "Media Downloader Pro - Save YouTube Media for Windows | Aria Vision",
-      "metaDescription": "Download YouTube media and organize saved audio or video files with a simple Windows desktop app from Aria Vision.",
-      "h1": "Media Downloader Pro",
-      "shortDescription": "Download YouTube media through a simple Windows workflow with a focused interface for saving videos or music from supported links.",
-      "fullDescription": "Media Downloader Pro is a Windows utility for users who want a simple way to download media from YouTube links. The app focuses on a direct workflow: provide the media link, choose the content you need, and save it locally for later use.\n\nThe current product data describes YouTube video and music download use cases. This site does not add unsupported platform claims or guarantee availability for every site, format, or protected stream. Users should review the Microsoft Store listing for the current capabilities before installing.\n\nMedia Downloader Pro fits users who need a lightweight media-saving tool and may pair with Video Downloader Pro, Video Optimizer Pro, or Subtitle Generator Pro when the next step is processing, compressing, or captioning saved media.",
-      "category": "Utilities & tools",
+      "seoTitle": "Media Downloader pro for Windows | Aria Vision",
+      "metaDescription": "Save one authorized media file at a time on Windows. Check the original format, choose a destination and compare the saved file with a checksum from its creator.",
+      "h1": "Media Downloader pro",
+      "shortDescription": "Save one authorized media file at a time on Windows. Check the original format, choose a destination and compare the saved file with a checksum from its creator.",
+      "fullDescription": "Save one authorized media file at a time on Windows. Check the original format, choose a destination and compare the saved file with a checksum from its creator.\n\nSave a file from a direct link\n\nPaste a link that both the site and the creator allow you to download. Check the type and size shown by the source.\n\nChoose an available format. Give the file a name and confirm the destination before starting.\n\nOpen the saved folder. If the creator provides a SHA-256 checksum, compare it with the one in your session report.\n\nThe session list clears on exit. Files you save and reports you export remain on your PC. Review CSV files before sharing file names.",
+      "category": "Utilities & Tools",
       "operatingSystem": "Windows",
-      "appVersion": null,
+      "appVersion": "2.0.0.0",
       "pricingType": null,
       "price": null,
       "currency": null,
-      "microsoftStoreUrl": "https://apps.microsoft.com/detail/9nsc6k5j8c67?hl=en-US&gl=US",
+      "microsoftStoreUrl": "https://apps.microsoft.com/detail/9NSC6K5J8C67?cid=av38guide",
       "canonicalUrl": "https://ariavisionapps.com/apps/media-downloader-pro/",
-      "heroImage": "screenshots/screenshot-1.png",
+      "heroImage": "screenshots/guide-1.webp",
       "screenshots": [
         {
-          "src": "screenshots/screenshot-1.png",
-          "caption": "Downloader Pro main Windows app workspace",
-          "alt": "Media Downloader Pro main Windows app workspace",
-          "width": 480,
-          "height": 359
+          "src": "screenshots/guide-1.webp",
+          "caption": "Check a link",
+          "alt": "Media Downloader pro — Check a link",
+          "width": 1680,
+          "height": 945
+        },
+        {
+          "src": "screenshots/guide-2.webp",
+          "caption": "Original format",
+          "alt": "Media Downloader pro — Original format",
+          "width": 1680,
+          "height": 945
+        },
+        {
+          "src": "screenshots/guide-3.webp",
+          "caption": "File name",
+          "alt": "Media Downloader pro — File name",
+          "width": 1680,
+          "height": 945
+        },
+        {
+          "src": "screenshots/guide-4.webp",
+          "caption": "Compare a checksum",
+          "alt": "Media Downloader pro — Compare a checksum",
+          "width": 1680,
+          "height": 945
+        },
+        {
+          "src": "screenshots/guide-5.webp",
+          "caption": "Export a report",
+          "alt": "Media Downloader pro — Export a report",
+          "width": 1680,
+          "height": 945
         }
       ],
-      "imageAltTexts": {
-        "screenshots/screenshot-1.png": "Media Downloader Pro main Windows app workspace"
-      },
       "keyFeatures": [
-        "Download media from YouTube links",
-        "Simple Windows interface for media-saving tasks",
-        "Save video or music content from supported links",
-        "Useful companion for later video optimization or subtitle work"
+        "Check a direct audio or video URL before saving",
+        "Select from available combined streams on supported public pages",
+        "Name a file and pick a destination",
+        "See progress and cancel active transfers",
+        "Save separate copies without overwriting existing files",
+        "Open the destination folder",
+        "Copy SHA-256 checksums for comparison",
+        "Export the session list to CSV without media links",
+        "Clear recent entries without deleting saved files",
+        "Choose light or dark mode"
       ],
-      "useCases": [
-        "Support Windows power users workflows",
-        "Support operations teams workflows",
-        "Support office and support staff workflows",
-        "Support media collectors workflows",
-        "Support content teams workflows"
-      ],
-      "targetUsers": [
-        "Windows users saving media links",
-        "Content teams",
-        "Media collectors"
-      ],
-      "supportedFormats": [
-        "YouTube media downloads"
-      ],
-      "offlineSupport": "",
-      "privacySummary": "App-specific privacy details should be reviewed in the Microsoft Store privacy link or the linked privacy policy.",
+      "privacySummary": "The session list clears on exit. Files you save and reports you export remain on your PC. Review CSV files before sharing file names.",
       "systemRequirements": [
         "Windows 10 version 14393.0 or higher",
         "Available on: PC, Mobile, Surface Hub, HoloLens"
       ],
       "faqItems": [
         {
-          "question": "What service does Media Downloader Pro focus on?",
-          "answer": "The product description describes it as a simple application for downloading media from YouTube."
+          "question": "Which links work?",
+          "answer": "Use an authorized direct link to a media file such as MP4, WAV or MP3. Site support can change. Playlists, sign-in and protected streams are unsupported."
         },
         {
-          "question": "Is Media Downloader Pro designed to be simple?",
-          "answer": "Yes. Its store description emphasizes a simple, user-friendly media download workflow."
+          "question": "Can I convert a file?",
+          "answer": "The app saves a format provided by the source. It does not convert or upscale media."
         },
         {
-          "question": "Which downloader app is related to Media Downloader Pro?",
-          "answer": "Video Downloader Pro is the closest related app for broader video, playlist, MP3, quality selection, and batch workflows."
+          "question": "Why did the transfer stop?",
+          "answer": "The source may have denied access or the link may have expired. Confirm your permission and request a fresh direct link from the creator."
         },
         {
-          "question": "Where can I install Media Downloader Pro?",
-          "answer": "Media Downloader Pro is available from the Microsoft Store listing linked on this page."
+          "question": "Where is my data?",
+          "answer": "The session list clears on exit. Files you save and reports you export remain on your PC. Review CSV files before sharing file names."
         }
       ],
       "relatedAppSlugs": [
@@ -4692,19 +4709,16 @@
         "voice-to-text-converter-pro",
         "audio-enhancer-pro"
       ],
-      "lastUpdated": "2023-08-02",
+      "lastUpdated": "2026-12-29",
       "publishedDate": "2023-08-02",
-      "ogTitle": "Media Downloader Pro - Save YouTube Media for Windows | Aria Vision",
-      "ogDescription": "Download YouTube media and organize saved audio or video files with a simple Windows desktop app from Aria Vision.",
-      "ogImage": "https://ariavisionapps.com/apps/media-downloader-pro/screenshots/screenshot-1.png",
-      "twitterTitle": "Media Downloader Pro - Save YouTube Media for Windows | Aria Vision",
-      "twitterDescription": "Download YouTube media and organize saved audio or video files with a simple Windows desktop app from Aria Vision.",
-      "schemaApplicationCategory": "Utilities & tools",
-      "storyHeading": "Save supported YouTube media from a simple Windows app.",
+      "ogTitle": "Media Downloader pro for Windows | Aria Vision",
+      "ogDescription": "Save one authorized media file at a time on Windows. Check the original format, choose a destination and compare the saved file with a checksum from its creator.",
+      "ogImage": "https://ariavisionapps.com/apps/media-downloader-pro/screenshots/guide-1.webp",
+      "schemaApplicationCategory": "UtilitiesApplication",
+      "storyHeading": "Check the format before saving",
       "icon": "icon.png",
-      "privacyUrl": "https://doc-hosting.flycricket.io/youtube-media-downloader-pro-privacy-policy/fe405901-3e33-45ee-a6ba-20c1361b8f6e/privacy",
-      "supportUrl": "mailto:sn.moosavi@gmail.com",
-      "approximateSizeInBytes": 99801896
+      "privacyUrl": "https://ariavisionapps.com/apps/media-downloader-pro/#privacy",
+      "supportUrl": "mailto:sn.moosavi@gmail.com?subject=Media%20Downloader%20pro"
     },
     {
       "slug": "flowvita",
