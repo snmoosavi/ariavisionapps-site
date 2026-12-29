@@ -7,7 +7,7 @@
     "Security"
   ],
   "shortDescription": "Explore offline verification codes with Authenticator Suite. Learn how to pair selected accounts, protect local vaults and check Android and browser availability.",
-  "description": "Windows preview with independent local vaults for selected time-based accounts.",
+  "description": "Generate time-based and counter-based codes on Windows. The free signed Android companion pairs with an activated Windows installation.",
   "storeUrl": "https://apps.microsoft.com/detail/9PLC71SV441C",
   "appWebsiteUrl": "https://ariavisionapps.com/apps/authenticator-suite/",
   "privacyUrl": "https://ariavisionapps.com/apps/authenticator-suite/#privacy",
@@ -18,5 +18,11 @@
   "previewVersion": "1.0.0.0",
   "icon": "icon.png",
   "screenshots": [],
-  "availability": "Preview"
+  "availability": "In certification",
+  "android": {
+    "version": "1.0.0",
+    "download": "https://github.com/snmoosavi/ariavisionapps-site/releases/download/authenticator-suite-android-v1.0.0/AuthenticatorSuite-1.0.0.apk",
+    "sha256": "37bdb470a608213aa1bb35c100476f852c5a862b8fb22a3412090d3b44b8542c",
+    "certificateSha256": "e7d2bc1e85202726af0288acbad9bc009de0152f2e5844e4ace49bb5dde91e8b"
+  }
 }

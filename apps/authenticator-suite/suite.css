@@ -11,3 +11,11 @@ header,.hero{background:var(--night);color:white}header nav,.brand,.navlinks,.wo
 @media(max-width:900px){.hero .split{gap:12px}.wrap{width:91%}.vault{width:91%}.features,.choices{gap:12px}.navlinks{gap:18px}.device{right:0;bottom:5%}.pairing,.faq{gap:4%}.choices h3{font-size:21px}.support{padding:26px}.navbutton{padding:8px 15px}}
 @media(max-width:750px){.split,.features,.pairing,.faq,.choices{grid-template-columns:1fr;gap:24px}.hero .split{padding:46px 0 60px;gap:40px}.wrap{width:88%}.navlinks{display:none}.brand,.wordmark{font-size:17px;gap:8px}.navbutton{font-size:13px}.wordmark img{width:38px;height:38px}header nav{height:68px}h1{font-size:clamp(45px,12vw,70px)}.illustration{min-height:0;width:min(100%,405px);margin:auto}.vault{padding:16px;width:87%}.entry{padding:13px 15px}.device{bottom:0;padding:9px 11px;font-size:12px}.numbers{font-size:26px}.features,.downloads,.pairing,.privacy,.faq{padding:54px 0}.cta{gap:16px}.primary{font-size:14px;gap:9px;padding:12px 17px}.guide{font-size:14px}.support{align-items:flex-start;flex-direction:column}.choices article{padding:26px}.features article{padding:0}.choices svg{margin:0 0 12px}.pills a{padding:8px 13px;font-size:14px}footer span{margin-left:0}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+.choices article,#guides,.pairing article{min-width:0}
+.release small{margin-top:10px;font:12px/1.5 Consolas,monospace;color:#475f72}
+.release a{text-align:center;font-weight:600}
+.release a:hover,.release a:focus-visible{background:#014e46}
+#guides code{font-size:.875em;overflow-wrap:anywhere}
+#guides details{margin-top:.7rem;font-size:.95em}
+#guides summary{color:#006e64;cursor:pointer}
+#edge-privacy{margin:2rem 0 1rem;scroll-margin-top:6rem}
