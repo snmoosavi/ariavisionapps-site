@@ -142,6 +142,7 @@
       "h1": "Productivity Windows apps",
       "description": "Productivity apps from Aria Vision help Windows users manage focus sessions, downloads, gaming profiles, and everyday task control with practical desktop utilities.",
       "appSlugs": [
+          "duplicate-file-remover-pro",
         "pdf-creator-pro",
         "gaming-mode",
         "internet-downloader-pro",
@@ -218,6 +219,73 @@
     }
   ],
   "apps": [
+    {
+      "slug": "duplicate-file-remover-pro",
+      "appName": "Duplicate File Remover Pro",
+      "shortName": "Duplicate File Remover Pro",
+      "category": "Productivity",
+      "primaryKeyword": "duplicate file finder for Windows 11",
+      "secondaryKeywords": [
+        "duplicate file finder",
+        "remove duplicate files",
+        "similar photo finder",
+        "compare folders",
+        "duplicate picture cleaner",
+        "disk space analyzer",
+        "duplicate video finder"
+      ],
+      "seoTitle": "Duplicate File Remover Pro | Duplicate File Finder for Windows 11",
+      "metaDescription": "Find identical files, compare similar photos side by side and keep originals protected. Review duplicate files before moving them to local Recovery on Windows 11.",
+      "h1": "Keep the original. Review the copies.",
+      "shortDescription": "Find duplicate files, protect your originals and compare similar photos side by side. Review every move and restore copies locally. Pay once. No subscription.",
+      "fullDescription": "Find identical files, compare similar photos side by side and keep originals protected. Review duplicate files before moving them to local Recovery on Windows 11.",
+      "operatingSystem": "Windows 11 x64",
+      "appVersion": "1.0.0.0",
+      "microsoftStoreUrl": "https://apps.microsoft.com/detail/9NWGS2S3B2D8",
+      "canonicalUrl": "https://ariavisionapps.com/apps/duplicate-file-remover-pro/",
+      "heroImage": "01-original.webp",
+      "icon": "icon.png",
+      "keyFeatures": [
+        "Protect a reference folder so its files stay out of cleanup selections.",
+        "Find byte-for-byte duplicates even when filenames are different.",
+        "Compare similar JPEG, PNG and BMP images with paired zoom.",
+        "Check folder coverage in both directions, counting each copy once.",
+        "Review exact copies of videos, audio files and documents.",
+        "See your largest files and a breakdown of storage by file type.",
+        "Filter by name, extension, size or date and save a scan setup.",
+        "Choose a keeper and preview every destination before confirming a move.",
+        "Restore from local Recovery without overwriting an existing file.",
+        "Export a CSV, HTML or JSON inventory with optional full paths."
+      ],
+      "faqItems": [
+        {
+          "question": "Can I undo a move?",
+          "answer": "Yes. Restore each copy in Recovery under the same Windows account. The original folder must still exist. Choose a new name if the old one is in use. Permanent removal cannot be undone."
+        },
+        {
+          "question": "Can I use a second drive?",
+          "answer": "Scan folders on local fixed NTFS drives. You can move eligible copies on your Windows profile drive only. Files on other drives are for comparison."
+        },
+        {
+          "question": "What does Similar photos check?",
+          "answer": "JPEG, PNG and BMP files up to 48 MiB and 32 megapixels, subject to dimension and comparison limits. Scoring uses visual samples and rotations. It can miss matches or flag unrelated files. These results have no removal controls."
+        },
+        {
+          "question": "Does this compare songs and video clips?",
+          "answer": "The video, audio and document modes check for identical files. They do not match separate encodings or excerpts."
+        },
+        {
+          "question": "What does one purchase include?",
+          "answer": "Every tool in the app, with no subscription, account sign-in inside the app or paid add-ons. See the Store for your regional price."
+        }
+      ],
+      "privacyUrl": "https://ariavisionapps.com/apps/duplicate-file-remover-pro/#privacy",
+      "supportUrl": "https://ariavisionapps.com/apps/duplicate-file-remover-pro/#support",
+      "lastUpdated": "2026-12-30",
+      "publishedDate": null,
+      "ogImage": "https://ariavisionapps.com/apps/duplicate-file-remover-pro/01-original.webp",
+      "schemaApplicationCategory": "UtilitiesApplication"
+    },
     {
       "slug": "pdf-creator-pro",
       "appName": "PDF Creator Pro",
