@@ -142,6 +142,7 @@
       "h1": "Productivity Windows apps",
       "description": "Productivity apps from Aria Vision help Windows users manage focus sessions, downloads, gaming profiles, and everyday task control with practical desktop utilities.",
       "appSlugs": [
+        "pdf-creator-pro",
         "gaming-mode",
         "internet-downloader-pro",
         "pomodoro-pro"
@@ -217,6 +218,73 @@
     }
   ],
   "apps": [
+    {
+      "slug": "pdf-creator-pro",
+      "appName": "PDF Creator Pro",
+      "shortName": "PDF Creator Pro",
+      "category": "Productivity",
+      "primaryKeyword": "PDF creator for Windows 11",
+      "secondaryKeywords": [
+        "compress pdf",
+        "merge pdf files",
+        "split pdf",
+        "image to pdf",
+        "pdf size reducer",
+        "scan to pdf",
+        "offline pdf maker"
+      ],
+      "seoTitle": "PDF Creator Pro for Windows 11 | Split, merge and compress PDFs",
+      "metaDescription": "Create PDFs offline, split a stack into named files and check each file against a size limit before uploading. Compare compressed pages on your Windows 11 PC.",
+      "h1": "Get every PDF ready to upload.",
+      "shortDescription": "Create, merge and split PDFs offline. Set a size limit for each file and check the results before you upload.",
+      "fullDescription": "Create PDFs offline, split a stack into named files and check each file against a size limit before uploading. Compare compressed pages on your Windows 11 PC.",
+      "operatingSystem": "Windows 11 x64",
+      "appVersion": "1.0.0.0",
+      "microsoftStoreUrl": "https://apps.microsoft.com/detail/9N2B80FH1CTJ",
+      "canonicalUrl": "https://ariavisionapps.com/apps/pdf-creator-pro/",
+      "heroImage": "01-proof.png",
+      "icon": "icon.png",
+      "keyFeatures": [
+        "Set individual PDF size limits and a total limit for the full set.",
+        "Split by page counts, source boundaries, fixed intervals or individual pages.",
+        "Combine PDFs and images in order without rebuilding the project.",
+        "Compare source and compressed pages side by side before saving.",
+        "Reopen each generated PDF to check page count and rendering, then verify the saved bytes.",
+        "Start with named output templates for applications, portfolios and expenses.",
+        "Create pages with headings, tables, illustrations and optional page numbers.",
+        "Rotate, duplicate, delete and drag pages between files with undo and redo.",
+        "Extract text with Windows OCR or save a page as a PNG or JPEG.",
+        "Save a project for your Windows account and reopen it with the original files in place."
+      ],
+      "faqItems": [
+        {
+          "question": "What if my upload portal says “under 4 MB”?",
+          "answer": "Choose Less than, enter 4 and select MB. The app checks for fewer than 4,000,000 bytes. It also supports inclusive limits and binary units such as MiB."
+        },
+        {
+          "question": "Can I always meet a file size limit?",
+          "answer": "Some files cannot fit without losing important detail. When a file is too large, the app flags it. Increase the limit, split your file or choose an image copy and review the result. Pages are never discarded to reach a target."
+        },
+        {
+          "question": "Can I keep a single PDF as well?",
+          "answer": "Yes. Save your set and choose Save one combined PDF. It uses the same page order and keeps your groups intact."
+        },
+        {
+          "question": "Does it edit the existing words in a PDF?",
+          "answer": "You can reorder and rotate pages, add text labels and edit pages created in the app. Labels do not redact or replace the underlying content. Interactive forms, encrypted and signed PDFs need a separate unrestricted static copy. Rebuilding can remove links, annotations and document structure."
+        },
+        {
+          "question": "What do I need?",
+          "answer": "Windows 11 on an x64 PC. No account with Aria Vision or recurring subscription is required. OCR uses the languages installed in Windows. Direct scanning requires a WIA scanner. You can import scans saved as files."
+        }
+      ],
+      "privacyUrl": "https://ariavisionapps.com/apps/pdf-creator-pro/#privacy",
+      "supportUrl": "https://ariavisionapps.com/apps/pdf-creator-pro/#support",
+      "lastUpdated": "2026-12-30",
+      "publishedDate": null,
+      "ogImage": "https://ariavisionapps.com/apps/pdf-creator-pro/01-proof.png",
+      "schemaApplicationCategory": "BusinessApplication"
+    },
     {
       "slug": "authenticator-suite",
       "appName": "Authenticator Suite",
