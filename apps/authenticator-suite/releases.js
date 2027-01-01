@@ -6,6 +6,6 @@ window.suiteReleases = Object.freeze({
   },
   "chrome": null,
   "edge": null,
-  "firefox": null,
+  "firefox": "https://addons.mozilla.org/en-US/firefox/addon/authenticator-suite/",
   "chromiumCompatible": false
 });
